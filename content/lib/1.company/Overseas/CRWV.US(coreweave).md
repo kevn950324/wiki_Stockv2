@@ -114,8 +114,11 @@ CoreWeave 是提供 GPU 雲端與 AI 基礎設施的雲端服務商，核心成�
 - 財務指引：2026 年營收 US$13.0–13.3bn、調整後營業利益 US$1.275–1.375bn、CapEx US$37–39bn、4Q26 利息費用 US$1.05–1.15bn；3Q26 調整後營益率提前一季突破 10%。
 - 其他：Ampere／Hopper 舊世代需求仍強（SLM 與 Physical AI）；Microsoft 占 Backlog 由 IPO 時約 85% 降至 10% 以下，已服務約 10% Fortune 500，金融服務業占 Backlog 約 10%。
 - 來源：[[活動_CoreWeaveCRWV_凱基CallMemo_20261119]]（凱基 call memo，2026-11-19，依逐字稿與公開資訊整理）。
+- 兆豐（2026-11-26）：CoreWeave 2026-08 取得 26 億美元設備融資（DDTL 5.5），原租約到期後新合約須使債務償付覆蓋率達 1.35 倍、合約價值達剩餘貸款 2.4 倍；以剩餘貸款 10 億美元、新合約價值 20 億美元試算，可維持貸款僅 8.3 億美元、須提前償還 1.7 億美元。兆豐對 NeoCloud 持中性。[[報告_兆豐_GPU租賃價格與NeoCloud融資_20261126]]
 
 ## 來源
+
+- [[報告_兆豐_GPU租賃價格與NeoCloud融資_20261126]] — 兆豐投顧，2026-11-26；設備融資條件與 NeoCloud 風險。
 - [[報告_Bernstein_OpenAI算力承諾_20261103]] — Bernstein，2026-11-03，既有 OpenAI 合約與續約風險，券商估計／中。
 - [[報告_Bernstein_北美資料中心可信容量_20261110]] — Bernstein，2026-11-10，開發商及場址權重模型。
 - [[活動_CoreWeaveCRWV_凱基CallMemo_20261119]]：凱基 call memo，2026-11-19；DDTL 融資成本、交付瓶頸、2028 轉盈
@@ -141,6 +144,7 @@ CoreWeave 是提供 GPU 雲端與 AI 基礎設施的雲端服務商，核心成�
 
 ## 相關頁面
 
+- [[3665_貿聯-KY（市）]] — 貿聯：Dell 主要終端客戶含 CoreWeave（富邦 2026-11-27）
 - [[分析_Anthropic與OpenAI_PreIPO_TokenEconomics算力ASIC估值]]
 - [[供應鏈_AI伺服器PCB]]
 - [[供應鏈_AI光互聯]]
