@@ -9,11 +9,16 @@ tags:
   - 產業/雲端運算
   - 主題/AI平台
   - 環節/雲端服務
-updated: 2026-11-23
+updated: 2026-11-29
 aliases:
   - Microsoft
   - 微軟
 related_companies:
+  - "[[NVDA.US(nvidia)]]"
+  - "[[AMD.US(amd)]]"
+  - "[[CRWV.US(coreweave)]]"
+  - "[[NBIS.US(nebius)]]"
+  - "[[Anthropic（未）]]"
   - "[[OpenAI（未）]]"
   - "[[ORCL.US(oracle)]]"
   - "[[3665_貿聯-KY（市）]]"
@@ -71,6 +76,10 @@ Microsoft 以 Azure、Microsoft 365、Copilot、Windows、企業資安與開發�
 | 2027（預估） | Maia200 約120萬顆；Cobalt200 20／60萬顆分歧待驗證 | 量產／模型驗證 | ⭐⭐⭐ | Aletheia 2026-09-22／中低，[[報告_Aletheia_創意電子首次覆蓋_20260922]]；[[時程_2026-2028十月券商催化劑]] |
 | 2026-10-12 | 發表 Maia 300 機櫃；2027 年量產部署，目標擴展至多 GW 級、成為自家產品主要推論平台 | 新平台 | ⭐⭐⭐ | 公司發表（MS 轉述），[[261019_ms_OCP-MGX]]；[[時程_2026Q3Q4_AI網通與硬體催化劑]] |
 | 2027 年中（待核） | Maia 300 外部提供與 Copilot 混合計費 | 商用驗證 | ⭐⭐ | 匿名渠道，低信心；[[memo_Notion_AceCamp_Microsoft_Maia與Copilot計費_70569355_20261118]]、[[時程_Notion歷史訪談的2026-2031驗證窗口_20261113]]。 |
+| 2027-01 中下旬（待核） | FY27 預算檢討窗口：若三項條件達成，capex 可再加約 US$100 億 | Capex | ⭐⭐⭐ | 匿名專家，低至中；[[memo_Notion_AceCamp_Microsoft_FY27資本支出與Maia300_70569696_20261127]] |
+| CY1Q27（待核） | Maia 300 萬顆級集群測試部署；CY3Q27 起對外銷售（較原訂提前至少一季） | 量產／商用驗證 | ⭐⭐⭐ | 同上；2027 出貨 30–60 萬顆、可能約 45 萬顆 |
+| CY2027 年中（待核） | M365 Copilot「席位＋API token」複合計費；Essential 版以 Maia 300＋自研模型運行 | 商業模式 | ⭐⭐ | 匿名專家，低至中；[[memo_Notion_AceCamp_Microsoft_AI對SaaS與Neocloud融資_70569695_20261127]] |
+| FY28（2027-07～2028-06，待核） | 365 Copilot 年營收 US$220–230 億門檻；CY2028 年中 capex 戰略拐點 | 需求驗證 | ⭐⭐⭐ | 專家測算，低至中；FY27 低於 US$200 億為警訊 |
 
 
 | 時間 | 事件 | 類型 | 重要性 | 備註 |
@@ -116,6 +125,10 @@ Microsoft 以 Azure、Microsoft 365、Copilot、Windows、企業資安與開發�
 | [[META.US(meta)]] | 同業／客戶生態 | AI 基礎設施與模型需求 |
 | [[MMM.US(3m)]] | EBO 連接器供應商 | Azure 2026-07 部署 3M EBO；招商證券（2026-10-13）稱 Azure 與 3M 戰略合作，為首個公開部署 EBO 的 hyperscaler（[[報告_招商證券_FAU與MPO在ScaleUp時代的價值通脹_20261013]]，券商整理／中） |
 | [[ANET.US(arista)]] | 交換器供應商 | Azure 的 Spine 與 DCI 層以 Arista 為主，TOR／Leaf 另用 Cisco、Dell（[[報告_福邦_PCB載板產業展望_20260401]]，引 650 Group，2026-04-01） |
+| [[NVDA.US(nvidia)]] | AI 加速器 Tier 1 供應商 | Azure 專家稱 NVIDIA 約占 FY27 AI 加速卡採購 87%（原規劃 90–91%），B300 與 Rubin 為主（[[memo_Notion_AceCamp_Microsoft_FY27資本支出與Maia300_70569696_20261127]]，匿名專家／低至中） |
+| [[AMD.US(amd)]] | AI 加速器供應商 | 同一專家稱 AMD 份額穩定約 4%，與 AI PC 端側晶片的年度框架協議綁定（低至中） |
+| [[CRWV.US(coreweave)]]、[[NBIS.US(nebius)]] | 第三方算力（Neocloud）供應商 | 專家稱 FY27Q1 capex 未達標主因為 Neocloud 與 Nebius 交付延遲，總部對 Neocloud 合作轉趨收緊（低至中） |
+| [[Anthropic（未）]] | Azure 算力客戶／Maia 潛在客戶 | 專家稱若成功轉化 Anthropic 等前沿實驗室，Maia 300 出貨可高於 60 萬顆（情境，低） |
 
 ## 風險與注意事項
 
@@ -163,8 +176,42 @@ Maia 2027E 約120萬顆（p2／15），Cobalt 2026E 24萬、2027E p2／15 20萬�
 
 完整口徑與反證：[[分析_功率漲價與AI晶片出貨部署落差_日期待確認_收錄20261114]]；跨公司時程：[[時程_2026-2029功率調價與AI平台驗證]]。
 
+## 2026-11-27 Azure 專家調研（二）（三）：FY27 capex、晶片配比與 Copilot 計費
+
+來源：[[memo_Notion_AceCamp_Microsoft_FY27資本支出與Maia300_70569696_20261127]]、[[memo_Notion_AceCamp_Microsoft_AI對SaaS與Neocloud融資_70569695_20261127]]（AceCamp Notion 儲存本，Notion 日期 2026-11-27；受訪者任職未揭露，主體高度指向 Microsoft。以下除另註外皆為專家說法，未外部查證，信心低至中。）
+
+**資本支出規劃**
+
+- FY27（至 2027-06-30）執行 Plan C 中的 CA 方案，預算 US$2,200–2,300 億。若三項條件達成，可從預算池備用金再加約 US$100 億：各產品年度營收目標達成、Maia 300 於 2027 年初放量並完成萬顆級集群部署、自研 Base 3.0 基礎模型於 2027 上半年發布。決策窗口為 2027 年 1 月中下旬，上調若成真落在 FY27 第三、四季。
+- 約 35–37%（上限 38%）用於 AI 加速卡：NVIDIA 約 87%（原規劃 90–91%），Maia 由約 6% 提高至 8% 以上，AMD 約 4%。AMD 份額來自 AI PC 端側晶片的年度框架協議要求一併採購資料中心 GPU。
+- FY27Q1 capex 未達標，主因 Neocloud 與 Nebius 交付延遲。公司選擇順延，不接受臨時補算力的高單價。這與法說「部分第三方產能延遲交付」方向一致（[[活動_MicrosoftMSFT_國泰CallMemo_20261029]]）。
+- 美國本土由 0→1 新建轉向既有園區 1→99 擴容（德州、北卡、俄亥俄審批較快）。海外以加拿大、北歐、南歐為主，西歐受電力限制。專家稱 Microsoft 已終止與 Nscale 的部分合作，原因是其電力接入由 2030 年前延到 2031–2032 年。
+- Capex KPI 容忍偏差由 ±3% 放寬到 3–5%，每月追蹤、每季重審基線。
+
+**Maia 300**
+
+- 訓練能力弱於 B300，與 Rubin 差距更大；優勢在推論效率與 Azure 原生架構。CY2027 年初開始萬顆級集群測試部署。
+- 2027 出貨目標 30–60 萬顆，可能約 45 萬顆；目前仍在 Alpha 版本，專家認為 2027 年 100 萬顆不現實。對外銷售原訂 CY2027 年底至 2028 年初，高層要求至少提前一季，改為 CY3Q27。
+
+**Copilot 與 SaaS**
+
+- 365 Copilot（不含 365 本體）FY28 年營收門檻 US$220–230 億。專家拆算：企業端約 4 億多用戶 × 67.5% 合格 × 17.5% 滲透 × US$30 × 12 × 75% 折扣，約 US$150–160 億；個人端約 6.2 億 × 57.5% 雲端化 × 7.5% 滲透 × US$20 × 12，約 US$70 多億，合計約 US$223 億。FY27 低於 US$200 億為警訊，低於 US$180 億為高風險。對照值：2025 年約 US$70 多億，2026 年原目標 US$130 億。
+- Azure 從 FY27Q1 到 FY28Q4 共八季，若連續兩季未達指引且差距 2–3 個百分點，或年增率連續數季低於約 43%，為高風險訊號。專家判斷 capex 戰略拐點（ROI 真正承壓）落在 CY2028 年中，財務部早期模型為 CY2027 年底。
+- Copilot 數量由 2025 年的 80–90 個在 FY27 內縮減至 30 個。原負責人退休後，接手 Office／M365 的 Charles Lamanna 計畫把「席位＋API token」複合計費由 CY2027 年底提前至年中；Premium 版必須採複合計費，另推以 Maia 300 與自研模型運行的 Essential 版，按 token 用量計費。
+- 專家稱 Microsoft Cloud 第一季 US$639 億營收中 AI 相關約 US$130 多億；US$639 億與法說一致，AI 拆分未經公司揭露。
+- 定價分層：IaaS 與標準化 MaaS 進入價格戰（MaaS 預估一年內大幅降價），PaaS／SaaS 仍由北美 CSP 掌握定價權。
+- 以 OPEX 抵銷 CAPEX：正式員工由 2023 年底 24 萬餘人降到 2026-06 的 21 萬餘人，專家認為 2027 年後最多再撐一年。
+
+> [!warning] FY27 capex 口徑並列
+> 專家稱 FY27（2026-07～2027-06）預算 US$2,200–2,300 億。[[報告_開源證券_海外AI巨頭財報總結_20261101]] 記 FY2027 約 US$170bn，法說轉述則為「日曆年度約 US$1,700 億」（[[活動_MicrosoftMSFT_國泰CallMemo_20261029]]）。[[報告_富邦_2027-2028半導體展望CoWoS模型_20261022]] 估 CY2026E／27E 為 US$175.0／275.8bn。差異可能來自財年與日曆年、融資租賃是否計入，未裁定。
+
+> [!warning] Maia 300 量體再並列
+> 本篇：2027 年 30–60 萬顆、可能約 45 萬顆，否定 100 萬顆。11-18 同源紀要：30–60 萬顆，NVIDIA 缺口時可上調至 60–80 萬顆。M報：至少 100 萬顆。Aletheia：Maia 2027E 約 120 萬顆。富邦：Maia 300 2027／2028 年 17.3／59.6 萬顆。各家口徑不同，未裁定。
+
 ## 來源
 
+- [[memo_Notion_AceCamp_Microsoft_FY27資本支出與Maia300_70569696_20261127]] — Azure 調研（三），Notion 日期 2026-11-27；FY27 capex、晶片配比、Maia 300 時程、365 Copilot 門檻。匿名專家，低至中。
+- [[memo_Notion_AceCamp_Microsoft_AI對SaaS與Neocloud融資_70569695_20261127]] — Azure 調研（二），Notion 日期 2026-11-27；Copilot 整併與複合計費、SaaS 定價分層、Neocloud 融資風險。匿名專家，低至中。
 - [[報告_Bernstein_OpenAI算力承諾_20261103]] — Bernstein，2026-11-03，Azure 採購承諾與 Abilene 付款安排，券商轉述／中。
 
 - [[memo_Notion_AceCamp_Microsoft_Maia與Copilot計費_70569355_20261118]] — 2026-11-18（Notion 日期），Microsoft 主體推定。Maia 外部容量與 Copilot 計量規則為待核情境。判讀見 [[分析_AI商業化從交付到變現的五項檢查_20261118]]。

@@ -9,7 +9,7 @@ tags:
   - 產業/AI雲端
   - 產業/AI伺服器
   - 環節/GPU雲端
-updated: 2026-11-16
+updated: 2026-11-29
 aliases:
   - Nebius
   - Nebius Group
@@ -147,7 +147,16 @@ Nebius Group N.V. 為阿姆斯特丹掛牌（NASDAQ: NBIS）AI 雲端公司，20
 - 融資：當季協議預付款覆蓋相關資本支出 100% 以上，逾 90% 新簽合約附預付款，預付款與融資可覆蓋 2027 年資本支出 75%–85%（股東信）。Daiwa 另引其重申 2026 年底簽約電力 5GW、併網 0.8–1GW，2027 年起每年部署逾 1GW（見 [[報告_Daiwa_技嘉2376_20261113]]）。
 - 來源：[[報告_國金證券_通訊週報Anthropic路演與平頭哥分拆_20261115]]。
 
+## 2026-11-27 Azure 專家：交付延遲與軟體堆疊
+
+- 匿名 Azure 專家（低至中，未外部查證）稱，[[MSFT.US(microsoft)]] FY27Q1 capex 實際執行未達目標，主因之一是 Nebius（原文作 Nebulus）與其他 Neocloud 交付延遲；Microsoft 選擇順延開支，不以高單價臨時補算力。專家另稱總部對 Neocloud 合作轉趨收緊，Neocloud 中期將整併。
+- 同系列另一篇稱 Nebius（原文作 Nebula）2026 年花費逾 US$6 億升級核心並引入 Clarifai 核心工程團隊，但效果有限（thesis，未核對公司公告）。
+- 來源：[[memo_Notion_AceCamp_Microsoft_FY27資本支出與Maia300_70569696_20261127]]、[[memo_Notion_AceCamp_Microsoft_AI對SaaS與Neocloud融資_70569695_20261127]]。
+
 ## 來源
+
+- [[memo_Notion_AceCamp_Microsoft_FY27資本支出與Maia300_70569696_20261127]] — Azure 調研（三），Notion 日期 2026-11-27；Microsoft 第三方交付延遲，匿名專家／低至中。
+- [[memo_Notion_AceCamp_Microsoft_AI對SaaS與Neocloud融資_70569695_20261127]] — Azure 調研（二），Notion 日期 2026-11-27；Neocloud 軟體堆疊與融資，匿名專家／低至中。
 
 - [[報告_國金證券_通訊週報Anthropic路演與平頭哥分拆_20261115]] — 國金證券通訊週報，2026-11-15；3Q26 財報與 2027 指引。
 - [[memo_Notion_AceCamp_NeoCloud算力與電力交付_70569079_20261112]] — 2026-11-12日期欄，匿名專家；電力轉換與租金幣別待核。

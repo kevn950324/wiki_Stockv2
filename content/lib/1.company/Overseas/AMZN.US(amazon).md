@@ -255,6 +255,8 @@ FOMOSoc 引 Business Insider（10 月中）稱 AWS 內部「早期機櫃接收�
 
 - [[活動_良維6290_國泰CallMemo_20261127]]（2026-11-27）
 
+- [[memo_Notion_AceCamp_Microsoft_AI對SaaS與Neocloud融資_70569695_20261127]]（2026-11-27）
+
 ## 相關頁面
 
 - [[6290_良維（櫃）]] — 良維：AI 資料中心大電流電源線，看好 AWS AI 成長（2026-11-27）

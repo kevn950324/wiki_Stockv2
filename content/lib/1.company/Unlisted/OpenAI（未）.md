@@ -10,7 +10,7 @@ tags:
   - 產業/AI半導體
   - 環節/AI軟體平台
   - 環節/AI軟體平台
-updated: 2026-11-23
+updated: 2026-11-29
 aliases:
   - OpenAI
   - Codex Security
@@ -127,6 +127,7 @@ flowchart LR
 
 ## 來源
 
+- [[memo_Notion_AceCamp_Microsoft_FY27資本支出與Maia300_70569696_20261127]]（Azure 調研（三），Notion 日期 2026-11-27；Microsoft 編 capex 時，會單獨分析分配給 OpenAI 的特定批次 GPU 利用率，匿名專家／低至中）
 - [[報告_國金證券_機器人週報GPT6.2Astra與Optimus量產_20261121]]（國金，2026-11-21；GPT-6.2 Astra／Sol 發布，控制雙臂機器人成功率 41.2%）
 - [[報告_Bernstein_OpenAI算力承諾_20261103]] — Bernstein，2026-11-03，合約與付款模型。
 - [[報告_Bernstein_北美資料中心可信容量_20261110]] — Bernstein，2026-11-10，租戶權重及場址模型。

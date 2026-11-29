@@ -14,7 +14,7 @@ tags:
   - 環節/IC設計
   - 產業/半導體
   - 產業/AI伺服器
-updated: 2026-11-24
+updated: 2026-11-29
 aliases:
   - NVIDIA
   - 輝達
@@ -541,7 +541,17 @@ Aletheia 估 2027 生產 950 萬顆 NVIDIA 加速器；單位是 production，�
 - NVIDIA 供應與產能採購承諾由 2,790 億美元增至 3,900 億美元（FY28 為 2,030 億），最大潛在擔保責任 1,180 億美元（其中 1,050 億為 SB Energy 專案，FY29 生效）。兆豐維持買進，FY27／FY28 non-GAAP EPS 9.6／17.1 美元，18x FY28E PE，目標價 319 美元（estimate）。
 - 來源：[[報告_兆豐_GPU租賃價格與NeoCloud融資_20261126]]。
 
+## 2026-11-27 Azure 專家與 H200 退租評論：CSP 配比與 Neocloud 信用背書
+
+- **[[MSFT.US(microsoft)]] 採購配比（匿名專家，低至中）：** FY27 預算約 35–37% 用於 AI 加速卡。NVIDIA 約占 87%（原規劃 90–91%），重點為 B300 及 2026 年底起、2027 年放量的 Rubin。讓出的約 3 個百分點轉給 Maia；CY2026 至 2027 年初的 B300 與少量 Rubin 供應不受 CEO 交接影響，2027 年中後期存不確定性。來源 [[memo_Notion_AceCamp_Microsoft_FY27資本支出與Maia300_70569696_20261127]]。
+- **Neocloud 信用背書（專家轉述，rumor／低）：** 專家認為 Neocloud 的 GPU 配額與融資優勢高度依附前任 CEO，代理 CEO Colette Kress 自 2025 年起質疑擔保估值與 ROI；新管理層資源分配趨嚴，中小 Neocloud 融資壓力最大，中期可能整併為 1–3 家。管理層內部互動與個人租約細節無公開佐證。公司在 11-18 法說稱擔保在客戶完成土地、電力、廠房與融資後才生效、未來支援「有紀律、有選擇」，兩者方向可並看。來源 [[memo_Notion_AceCamp_Microsoft_AI對SaaS與Neocloud融資_70569695_20261127]]。
+- **H200 退租與租價（作者評論，低至中）：** Anthropic 退租 SpaceX 5 萬張 H200 被解讀為汰換高價舊卡與 Hopper 訓練性價比落後，不代表總需求轉弱。FUNDA 至 2026-11-25 的 H100／H200／B200／B300 現貨指數近兩周全數上漲，H200 預留實例約 US$5.34／卡時。來源 [[memo_Notion_AceCamp_Anthropic退租H200與SpaceX降價_70569676_20261127]]。
+
 ## 來源
+
+- [[memo_Notion_AceCamp_Microsoft_FY27資本支出與Maia300_70569696_20261127]] — Azure 調研（三），Notion 日期 2026-11-27；Microsoft AI 加速卡採購配比。匿名專家，低至中。
+- [[memo_Notion_AceCamp_Microsoft_AI對SaaS與Neocloud融資_70569695_20261127]] — Azure 調研（二），Notion 日期 2026-11-27；Neocloud 信用背書與融資風險。專家轉述，低。
+- [[memo_Notion_AceCamp_Anthropic退租H200與SpaceX降價_70569676_20261127]] — AceCamp 評論，Notion 日期 2026-11-27；H200 退租解讀與 GPU 租價指數。
 
 - [[報告_兆豐_GPU租賃價格與NeoCloud融資_20261126]] — 兆豐投顧，2026-11-26；GPU 轉售、租賃價格與 NeoCloud 設備融資風險，買進 TP 319 美元。
 

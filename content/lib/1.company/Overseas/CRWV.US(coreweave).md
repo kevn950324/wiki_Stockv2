@@ -8,7 +8,7 @@ tags:
   - 公司/CoreWeave
   - 環節/雲端服務
   - 產業/AI伺服器
-updated: 2026-11-23
+updated: 2026-11-29
 aliases: [CoreWeave]
 related_companies:
   - "[[MSFT.US(microsoft)]]"
@@ -116,7 +116,18 @@ CoreWeave 是提供 GPU 雲端與 AI 基礎設施的雲端服務商，核心成�
 - 來源：[[活動_CoreWeaveCRWV_凱基CallMemo_20261119]]（凱基 call memo，2026-11-19，依逐字稿與公開資訊整理）。
 - 兆豐（2026-11-26）：CoreWeave 2026-08 取得 26 億美元設備融資（DDTL 5.5），原租約到期後新合約須使債務償付覆蓋率達 1.35 倍、合約價值達剩餘貸款 2.4 倍；以剩餘貸款 10 億美元、新合約價值 20 億美元試算，可維持貸款僅 8.3 億美元、須提前償還 1.7 億美元。兆豐對 NeoCloud 持中性。[[報告_兆豐_GPU租賃價格與NeoCloud融資_20261126]]
 
+## 2026-11-27 Azure 專家：Neocloud 整併與 CSP 收緊合作
+
+- 匿名 Azure 專家（低至中，未外部查證）稱：Microsoft FY27Q1 capex 未達標，主因是 Neocloud 與 Nebius 交付延遲；總部對 Neocloud 合作轉趨收緊。全球約 200–300 家 Neocloud 預期在 2–3 年內整併，最終剩 1–3 家頭部。
+- 專家認為 Neocloud 本質是金融工程：簽 3–5 年長約、證券化融資、購買伺服器。融資成本與 NVIDIA 信用背書是存續關鍵；CoreWeave 這類持有頂級長約者短中期仍可持續。
+- 專家稱 CoreWeave 2025 年以十幾億美元收購 Weights & Biases 與 OpenPipe 以補軟體堆疊，但營收仍以三年長約為主，整合效益有限（thesis）。
+- 與既有資料對照：凱基 call memo 稱 CoreWeave 算力承購 Backstop 已於 1Q26 終止，Microsoft 占 Backlog 降至 10% 以下（[[活動_CoreWeaveCRWV_凱基CallMemo_20261119]]），可與「依附 NVIDIA 背書」的說法並看。
+- 來源：[[memo_Notion_AceCamp_Microsoft_AI對SaaS與Neocloud融資_70569695_20261127]]、[[memo_Notion_AceCamp_Microsoft_FY27資本支出與Maia300_70569696_20261127]]。
+
 ## 來源
+
+- [[memo_Notion_AceCamp_Microsoft_AI對SaaS與Neocloud融資_70569695_20261127]] — Azure 調研（二），Notion 日期 2026-11-27；Neocloud 融資與整併觀點，匿名專家／低至中。
+- [[memo_Notion_AceCamp_Microsoft_FY27資本支出與Maia300_70569696_20261127]] — Azure 調研（三），Notion 日期 2026-11-27；第三方交付延遲與 CSP 合作態度，匿名專家／低至中。
 
 - [[報告_兆豐_GPU租賃價格與NeoCloud融資_20261126]] — 兆豐投顧，2026-11-26；設備融資條件與 NeoCloud 風險。
 - [[報告_Bernstein_OpenAI算力承諾_20261103]] — Bernstein，2026-11-03，既有 OpenAI 合約與續約風險，券商估計／中。
