@@ -164,6 +164,7 @@ FOMOSoc 引 Business Insider（10 月中）稱 AWS 內部「早期機櫃接收�
 
 ## 來源
 
+- [[報告_GF_CPO加速與個股影響_20260929]]（GF Securities (HK)，2026-09-29；Trainium 4 tape-out 能見度低，上市延到 1Q28；AWS 6.4T NPO OE 用量 2H27E／2028E 為 0／12M 個，estimate／中）
 - [[報告_BofA_超大型雲端業者債務供給與資本支出_20261117]]（BofA 信用研究，2026-11-17；US$80bn 供應商融資、資本支出與發債預估）
 - [[報告_ShentonResearch_Anthropic上市前首評_20261027]]（Shenton Research，2026-10-27；Amazon 對 Anthropic 可轉債與 Series H）
 - [[報告_UBS_台灣CCL產業首次覆蓋_20261123]]（UBS，2026-11-23；Trainium 2/3 M8 → Trainium 4 M9）

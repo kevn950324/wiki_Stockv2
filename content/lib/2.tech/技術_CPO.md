@@ -5,7 +5,7 @@ tags:
   - 產業/AI伺服器
   - 環節/光通訊
 maturity: developing
-updated: 2026-11-24
+updated: 2026-12-01
 aliases:
   - ELSFP
   - 雙極隔離器
@@ -707,6 +707,7 @@ Goldman Sachs「The next mega trend in AI infrastructure」深入分析 GB300→
 - 國金同週觀察：OCP 峰會聚焦 XPO、NPO、CPO，光互聯標準化加速；9 月中國光模組出口金額年增 131.35%、1–9 月累計年增 56.62%（[[報告_國金證券_通訊週報算力管制與AnthropicIPO_20261122]]）。
 
 ## 來源
+- [[報告_GF_CPO加速與個股影響_20260929]] — GF Securities (HK)，2026-09-29（NVIDIA CPO 交換器 4Q26–2027 出貨、NVL576／Feynman 的 CPO 與 NPO 配置、scale-up NPO OE 下修至 6.5M／42M、LITE／貿聯／Semtech／大立光的個股影響）。
 - [[活動_高明鐵4573_技術論壇Memo_20261021]] — 高明鐵技術論壇 memo，2026-10-21（GC 主流判斷、精度世代、Insertion 1–4 地點與 RCP 瓶頸）。
 - [[報告_開源證券_通訊週報AI巨頭財報與CPO_20261122]]（開源證券，2026-11-22；CPO 供應鏈與無源光器件）
 - [[memo_康和論壇_AI光互連新賽局_20261119]] — 康和投顧論壇 call memo，2026-11-19；四層網路、光引擎介面演進、FAU 耦合與慢而寬路線。
@@ -1003,6 +1004,18 @@ Goldman Sachs「The next mega trend in AI infrastructure」深入分析 GB300→
 - 受惠零組件：FAU、CW 雷射、ELSFP、shuffle box、PIC、TIA／driver。GF 估波若威（3163，無公司頁）在 CPO shuffle box 市占約 55%、ASP US$5–6k、2H26 放量；Corning 為第二家 shuffle box 與 MMC 連接器主要供應商。
 - Google 可能把 TPU 互連由 3D torus 改為 6D torus，64 顆晶片單元的外部光鏈路由 96 增至 384，每顆晶片光埠由 1.5 增至 6；帶動 coherent lite 模組與 OCS 需求。
 - 來源：[[報告_GF_科技產業10月版_20261015]]（GF Securities (HK)，2026-10-15）。
+
+**GF 9-29 原始報告「CPO Accelerates, Yet Stock Implications Vary」（estimate／中）**：上方 10 月版的交換器台數與 NPO OE 預估即出自此報告，原文另補以下細節。
+- **Scale-out CPO 比預期快**：NVIDIA 8-14 宣布後，Spectrum-X CPO 交換器已進入量產；台積電為此擴充 CPO 測試／檢測產能，特別是加裝 Insertion 2／3 設備；FAU 因多次插拔良率改善而進展順利；主要零組件商 9 月初已進駐現場，做無塵室等級的系統整合。
+- **NVL576 scale-up 配置**：2H27E 開始導入；每個 NVSwitch tray 兩片 switch board，每片 4 顆 ASIC，每顆 ASIC 配 4 個 3.2T OE。CPO（QM5＋4 OE）與 NPO（QM5＋4 OE 上 socket）並行開發；GF 與市場看法一致，認為 NVL576 推出時因 NPO 較成熟而全面採 NPO。
+- **Feynman**：同樣開發 CPO 與 NPO 兩種版本；封裝端能見度顯示 CPO 版（QM6 配 6 個 6.4T OE）仍照計畫進行。
+- **NPO OE 下修**：因 AWS Trainium 4 tape-out 能見度低，上市延到 1Q28，AWS OE 用量 2H27E／2028E 為 0／12M 個；全球 scale-up OE 需求 2027E／2028E 下修為 6.5M／42M（NVIDIA 3.2T 6／19.7M、AWS 6.4T 0／12M、AMD 6.4T 0.5／1.7M、其他 CSP 2028E 9M）。
+- **個股結論**：看好 [[LITE.US(lumentum)]]（CPO／NPO 營收占比 CY27／28 為 12%／26%）、波若威（3163，無公司頁）與 [[3665_貿聯-KY（市）]]（CPO 的 shuffle box 價值量約為 NPO 的 8 倍，1Q27E 加速生產）、[[SMTC.US(semtech)]]（NPO TIA／driver，供給吃緊）；不看好 [[3008_大立光（市）]]（CY27／28 EPS 貢獻 NT$20／97，隱含 CY28 約 20 倍，不算便宜，且市占有風險）。
+- 來源：[[報告_GF_CPO加速與個股影響_20260929]]（GF Securities (HK)，2026-09-29）。
+
+> [!warning] GF 自身口徑前後不一（並列保留）
+> - **NPO OE 量**：[[memo_廣發海外電子通信月度電話會議_20260814]]（2026-08-14）估 2027／2028 年 OE 約 1,100 萬／4,000 萬顆；9-29 報告把 2027E 下修為 6.5M、2028E 維持約 42M，主因是 AWS Trainium 4 延到 1Q28。
+> - **Feynman 每顆 NVSwitch 的 OE 數**：10 月版轉述為「Feynman 3 個」，9-29 原文則寫 CPO 版 QM6 配 6 個 6.4T OE。兩者可能是 NPO 版與 CPO 版的差別，也可能是計數單位不同，原文沒有交代，待後續來源確認。
 
 > [!warning] NPO／CPO 量產時點口徑
 > GF 預期 CPO／NPO 自 2H27 開始放量、NVL576 全面採 NPO；MS 轉述 OCP 與會者「CPO 與 NPO 並行」。本頁既有段落另有 Citi「交換器級先行、封裝級較晚」與 Coherent 專家 2027H2 擴產的說法。各來源對平台與口徑（scale-up／scale-out、交換器／光引擎）不同，並列保留，不合併成單一時程。

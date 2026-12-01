@@ -9,7 +9,7 @@ tags:
   - 產業/AI伺服器
   - 技術/CPO
   - 環節/光纖與光通訊
-updated: 2026-11-13
+updated: 2026-12-01
 aliases:
   - Lumentum
   - LITE
@@ -177,6 +177,17 @@ FY26 GAAP net loss $6.9bn 不代表本業同幅度惡化：Q4 債券換股使公
 
 匿名專家會議將 NPO 拆為兩條仍在並行驗證的路線：NVIDIA 的 350–400mW 外置 ELS、近似把 CPO 光引擎改為可插拔的近封裝方案；以及 AWS／Meta 偏向的 120–150mW 內置 CW 方案。該來源估計後者最快 2027H2 才小量試產、2028 才可能放大，與公司所稱「NPO 尚未有正式 design win」並不衝突，但所有客戶、數量與時程均未獲公開文件確認。[[memo_Lumentum_高功率CW與NPO專家會議_日期不詳]]
 
+GF（2026-09-29，Buy）把 Lumentum 列為 CPO 加速的首選受惠股，估 CPO／NPO 雷射營收（estimate／中）如下：
+
+| 項目（US$m） | 2027E | 2028E |
+|---|---|---|
+| CPO 雷射營收 | 427 | 750 |
+| NPO 雷射營收 | 501 | 2,550 |
+| 合計 | 928 | 3,300 |
+| 占總營收 | 12% | 26% |
+
+2028E 的 NPO 營收約為 CPO 的 3.4 倍，與 GF 預期 NVL576 推出時全面採 NPO 的看法一致；同份報告也因 AWS Trainium 4 延到 1Q28，把全球 scale-up OE 需求下修為 2027E／2028E 6.5M／42M。[[報告_GF_CPO加速與個股影響_20260929]]
+
 ### 4. 50% 以上毛利是否可持續？
 
 偏多證據是 Q4 non-GAAP GM 50.4%，pricing、mix、yield、utilization 仍有改善空間；保守點是毛利高度依賴 mix，ELS 毛利低於純雷射，供給恢復或競爭擴產可能壓價。追蹤各產品 mix、ASP、yield、GAAP／non-GAAP GM 與 inventory。
@@ -262,6 +273,7 @@ Lumentum 的投資核心已由「傳統電信復甦」切換為「AI 把光從�
 
 ## 來源
 
+- [[報告_GF_CPO加速與個股影響_20260929]] — GF Securities (HK)，2026-09-29；Buy，CPO／NPO 雷射營收 2027E／2028E US$928m／3,300m（占營收 12%／26%）。
 - [[活動_AppliedOptoelectronicsAAOI_國泰CallMemo_20261112]] — AAOI 法說（國泰，2026-11-12）：Lumentum 採 ridge waveguide、可外包台灣代工，300mW 雷射效率不到 20%；Marvell 併購 Lumentum 意在雷射。
 
 - [[報告_招商證券_FAU與MPO在ScaleUp時代的價值通脹_20261013]]（招商證券，2026-10-13；引 Lumentum 簡報「scale-up CPO 用量為 scale-out 的 10 倍」：Phase 0 交換器間 CPO、Phase 1 跨機櫃 3–4 倍、Phase 2 再 3–4 倍；並估 6.4T NPO 光引擎 CW 價值為 1.6T 模組的 10 倍，券商轉述，信心中）

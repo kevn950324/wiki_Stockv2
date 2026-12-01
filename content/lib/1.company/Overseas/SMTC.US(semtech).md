@@ -9,7 +9,7 @@ tags:
   - 產業/半導體
   - 環節/SerDes
   - 環節/AEC銅纜
-updated: 2026-10-04
+updated: 2026-12-01
 aliases:
   - Semtech
   - SMTC
@@ -51,6 +51,9 @@ Semtech 在 AI 資料中心連接的角色是 **AEC（主動電纜）SerDes 晶�
 | 來源 | 評等 | 說明 |
 |------|------|------|
 | TD Cowen（Sean O'Loughlin）| **Buy** ★ | 啟動覆蓋；AEC 和 LPO 場景受惠，多元化業務模型緩和直接衝擊；2025-09-30 |
+| GF Securities (HK) | **Buy** | NPO 的 TIA／driver 受惠；雖下修 NPO OE 預估，但因供給吃緊仍看好；2026-09-29 |
+
+GF（2026-09-29）估 Semtech 的 NPO EPS 貢獻（estimate／中）：NPO 市占 30%、ASP US$80，淨利率 30% 下，2027E／2028E 淨利 US$47m／305m，EPS 貢獻 US$0.47／3.03。背景是 GF 把全球 scale-up NPO OE 需求下修為 2027E／2028E 6.5M／42.4M，主因是 AWS Trainium 4 延到 1Q28。[[報告_GF_CPO加速與個股影響_20260929]]
 
 TD Cowen 評語：「Semtech 在 AECs 和 LPO 方面位置良好，雖多元化業務模型使單季 P&L 衝擊較有限。」
 
@@ -105,6 +108,7 @@ Semtech FY2Q27 營收為 US$341.9m（年增 33%、季增 17%）、non-GAAP EPS U
 
 ## 來源
 
+- [[報告_GF_CPO加速與個股影響_20260929]]（GF Securities (HK)，2026-09-29；Buy，NPO TIA／driver 的 EPS 貢獻 2027E／2028E US$0.47／3.03）
 - [[活動_Semtech_FY2Q27法說_20260826]]（國泰證期 FY2Q27 法說 Call Memo，2026-08-26）
 - [[報告_GoldmanSachs_Semtech_20260827]]（GF Securities，2026-08-28；FY2Q27、1.6T CopperEdge／FiberEdge、NPO 與產能瓶頸）
 - [[Datacenter Connectivity 250930 Bernstein ALAB MTSI SMTC CRDO]]（TD Cowen，2025-09-30；AEC／LPO 定位）
