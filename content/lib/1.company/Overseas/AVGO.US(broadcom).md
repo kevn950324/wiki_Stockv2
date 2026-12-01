@@ -14,7 +14,7 @@ tags:
   - 供應鏈/AI伺服器PCB
   - 環節/AI晶片設計
   - 產業/AI伺服器
-updated: 2026-11-13
+updated: 2026-12-01
 aliases:
   - Broadcom
   - 博通
@@ -238,8 +238,13 @@ v8i Sunfish、v8.5 Whalefish 與 v10 Merope 延續 Broadcom 方案；2027 TPU �
 - OpenAI Gen 2 Serrano 2029 年減 1GW、Gen 3 2030 年量大增；TPU 小幅下修，Anthropic 700MW TPU 因德州資料中心可能暫停由 2027 遞延至 2028（Crusoe／Goodnight 約 275MW 自 4Q27 遞延、Nexus Hubbard 330MW 未獲許可）；新創 MatX 需求下修。
 - 來源：[[報告_SemiAnalysis_加速器需求與出貨下修_20261113]]。
 
+## 2026-11-30 廣發證券（香港）：評價重設，TPU v10／OpenAI 驅動
+
+- 廣發維持 Buy：Broadcom 一年前瞻 P/E 約 16x、較三年平均低 37%；市場已反映其在 TPU 的份額壓力（聯發科 25x），廣發預期 v10 世代轉向有利 Broadcom，並受 OpenAI 專案推進驅動，FY27／FY28 對應 16x／9x P/E。另預估 Anthropic 11 月 ARR 自 10 月底 US$81bn 月增約 10%，4Q26 營收可達彭博共識 US$21.8bn（thesis／estimate）。[[報告_廣發證券_AI半導體超跌反彈策略_20261130]]
+
 ## 來源
 
+- [[報告_廣發證券_AI半導體超跌反彈策略_20261130]] — 2026-11-30。
 - [[報告_SemiAnalysis_加速器需求與出貨下修_20261113]] — SemiAnalysis，2026-11-13；ASIC 營收下修 11%、融資優勢。
 
 - [[報告_招商證券_FAU與MPO在ScaleUp時代的價值通脹_20261013]] — 招商證券，2026-10-13：稱 Broadcom 與 TE 相繼推出密度高於 Shuffle 的光背板；示意的 1,024 XPU scale-up 叢集為每顆 XPU 25.6 Tbps、交換器 204.8 Tbps，每機櫃 8,192（GPU 櫃）／32,768（交換器櫃）芯光纖。券商轉述，信心中；細節見 [[技術_MPO]]。
@@ -333,6 +338,9 @@ v8i Sunfish、v8.5 Whalefish 與 v10 Merope 延續 Broadcom 方案；2027 TPU �
 - [[報告_Citi_京元電子2449_20261125]]（2026-11-25）
 
 - [[活動_景碩3189_富邦CallMemo_20261127]]（2026-11-27）
+
+- [[報告_WilliamBlair_Anthropic首次覆蓋_20261119]]（2026-11-19）
+- [[報告_元皓_光聖松川與專家JeffPu晨會_20261127]]（2026-11-27）
 
 ## 相關頁面
 

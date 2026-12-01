@@ -14,7 +14,7 @@ tags:
   - 主題/Gemini
   - 主題/Waymo
   - 環節/雲端服務
-updated: 2026-11-14
+updated: 2026-12-01
 aliases:
   - Google
   - Alphabet
@@ -216,6 +216,20 @@ Alphabet Inc.（Google 母公司），全球最大數位廣告公司、全球第
 
 ## 近期營運與研究更新
 
+### 2026-11-26 SemiAnalysis GDPx：Gemini 4 仍落後兩大實驗室
+
+- Gemini 4 Carbon 以 10.9% 排第五、Gemini 4 Neon 以 10.1% 排第六，都低於 GPT-6.2 Astra（19.3%）與 Claude Fable 5.2（16.4%）。Neon 在生物領域得分最高，但 SemiAnalysis 認為主因是安全分類器較寬鬆（Neon 在資安領域的分類器反而比其他 Google 模型嚴格）；GPT-6.2 Astra 在 RSI、材料科學與硬體設計明顯優於 Neon。
+- SemiAnalysis 承認年初預測 Gemini／DeepMind 衰落是錯的，Neon 明顯優於 Gemini 3.8 Flash，DeepMind 近幾個月進展加速；但仍認為 Neon 受歡迎主要因為「好聊」（大量驚嘆號、像 GPT-4o），而非智能。整體排序為 Anthropic、OpenAI 自成一檔，Google 遠居第三。
+- 成本：Google 的 prompt caching 落後，SemiAnalysis 跑 Neon 花 US$15,286；若快取命中率比照 Opus 5.5 可降約 18%（US$12,536），比照 GPT-6.2 Astra 可降約 32%（US$10,403）。Google 當天推出快取更新，Neon 命中率再升 4.5%，約可降 17–18% 成本。
+- 來源：[[報告_SemiAnalysis_GDPx近期模型評測_20261126]]（評測 fact、解讀 thesis，信心中）。
+
+### 2026-11-17 BofA 信用研究：Overweight，2027 資本支出估 US$350bn
+
+- BofA 對 Alphabet 發行人／債券給 Overweight，理由是 AI 變現機會遍及各事業、可受惠避險資金，且 6 月提早增資顯示重視資產負債表；即使 AI 建置不如預期，其他事業的現金流也能支應義務。
+- 曆年總資本支出 2026 年 US$205bn（指引 US$195–205bn）、2027E US$350bn（前次 US$325bn）、2028E US$375bn；FCF 2026E −US$23.9bn、2027E −US$66.8bn；總槓桿 0.6x。發債 2026 年至今 US$96bn，2027E US$60bn、2028E US$30bn，累計至 2028 年較前次下修 US$7bn（含剩餘 ATM 增資）。
+- 另見 Anthropic Class N 私募：Google 以 IPO 價認購 US$10bn（William Blair 估 1.2 億股），Series H 也投入 US$10bn（[[報告_WilliamBlair_Anthropic首次覆蓋_20261119]]、[[報告_ShentonResearch_Anthropic上市前首評_20261027]]）。
+- 來源：[[報告_BofA_超大型雲端業者債務供給與資本支出_20261117]]（estimate，信心中）。
+
 ### 2026-11-10 第八代 TPU：新增 8tx 與 8i Max（官方）
 
 - **四款系統**：TPU 8t（大規模訓練，訓練效能最高為上一代 2.7 倍）、TPU 8i（推論，推論性價比提升最多 80%，晶片間通訊延遲減半，低延遲 Boardfly 網路），以及本次新增：
@@ -333,6 +347,10 @@ COT 路線保有核心 compute 設計，[[2454_聯發科（市）]] 提供部分
 
 ## 來源
 
+- [[報告_SemiAnalysis_GDPx近期模型評測_20261126]]（SemiAnalysis，2026-11-26；Gemini 4 Carbon／Neon 排第五／六、快取成本）
+- [[報告_BofA_超大型雲端業者債務供給與資本支出_20261117]]（BofA 信用研究，2026-11-17；Overweight、2027 資本支出 US$350bn）
+- [[報告_WilliamBlair_Anthropic首次覆蓋_20261119]]（William Blair，2026-11-19；Anthropic Class N 私募 Google US$10bn）
+- [[報告_ShentonResearch_Anthropic上市前首評_20261027]]（Shenton Research，2026-10-27；Series H Google 投入 US$10bn、Menlo 企業 API 支出 Google 占 21%）
 - [[報告_國金證券_機器人週報GPT6.2Astra與Optimus量產_20261121]]（國金，2026-11-21；Gemini 4 Neon 發布）
 - [[報告_國票_優群3217_20261123]]（國票，2026-11-23；優群 Google 伺服器連接器新案 1Q27 越南廠量產）
 - [[報告_UBS_台灣CCL產業首次覆蓋_20261123]]（UBS，2026-11-23；TPU v8 轉 M8、v9 可能 M9）

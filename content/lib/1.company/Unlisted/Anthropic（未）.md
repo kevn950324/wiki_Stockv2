@@ -11,7 +11,7 @@ tags:
   - 環節/AI訓練
   - 環節/API服務
 maturity: private
-updated: 2026-11-29
+updated: 2026-12-01
 aliases:
   - Anthropic
   - Claude
@@ -27,6 +27,11 @@ related_companies:
   - "[[META.US(meta)]]"
   - "[[AVGO.US(broadcom)]]"
   - "[[CRWD.US(crowdstrike)]]"
+  - "[[MSFT.US(microsoft)]]"
+  - "[[NVDA.US(nvidia)]]"
+  - "[[MU.US(micron)]]"
+  - "[[2330_台積電（市）]]"
+  - "[[OpenAI（未）]]"
 ---
 
 # Anthropic（未）
@@ -40,7 +45,7 @@ related_companies:
 | 總部 | 美國舊金山 |
 | 創辦人 | Dario Amodei（CEO）、Daniela Amodei（President） |
 | 主要產品 | Claude 系列 AI 模型、Claude Code、Claude API |
-| IPO 狀態 | 2026-06-01 機密申報（Confidential S-1 filing） |
+| IPO 狀態 | 2026-06-01 機密申報（Confidential S-1 filing）；2026-11-19 於 Nasdaq 掛牌（ANT），發行價 US$83 |
 
 Anthropic 是美國 AI 安全公司，旗下 **Claude** 模型系列為主力產品。2026 年上半年 **Claude Code** 爆發性成長（佔 GitHub 總 commit 數達 7.3%），驅動 ARR 從 2025 年底 $9B 快速攀升至 2026 年 7 月逾 **$60B**，是全球 B2B AI 服務最高成長速度之一。
 
@@ -297,7 +302,52 @@ SemiAnalysis 調查 >50 家企業（Databricks AI Summit，2026-06）：
 - 後續驗證：企業 ARR 是否重新加速、資安與 AI4S 等新場景能否帶來營收，以及模型自我改進壓低單位成本後 token 增量能否轉成營收。
 - 來源：[[memo_Notion_AceCamp_Anthropic退租H200與SpaceX降價_70569676_20261127]]。另見 Microsoft 專家稱若轉化 Anthropic 等前沿實驗室，Maia 300 出貨可高於 60 萬顆（情境，低）：[[memo_Notion_AceCamp_Microsoft_FY27資本支出與Maia300_70569696_20261127]]。
 
+## 2026-10-27 Shenton Research：上市前首評
+
+來源：[[報告_ShentonResearch_Anthropic上市前首評_20261027]]（Shenton Research ECM Research，2026-10-27；公司揭露數字為 fact，市占與觀點為第三方，信心中高）。報告當時列預計 4Q26 於 Nasdaq 掛牌、承銷商 GS 與 MS、規模約 US$100bn。
+
+- **營收結構**：FY2025 營收 US$4,585m（年增 1,087.8%），用量計費占 82.8%、美國帳單地址占 73.3%。1H26 用量計費 US$13,064m（年增 1,229%）、訂閱 US$3,222m（年增 1,690%，占 19.8%）。雲端市集占營收 11%（2023）→ 32%（2024）→ 47%（2025）→ 48%（1H26）。年付逾 US$100k 客戶由 2025 年底 1,500 家增至 1H26 逾 6,000 家、2026-09-30 逾 11,900 家，貢獻 1H26 約 74% 營收。
+- **市占**：Menlo Ventures（Anthropic 投資人）調查估 2025 年美國企業 LLM API 支出 Anthropic 占 40%、OpenAI 27%、Google 21%，三家合計 88%。Ramp AI Index 顯示 2026-09 有 43.8% 的 Ramp 美國企業付費使用 Anthropic，OpenAI 為 40.6%，差距 3.2 個百分點；但 9 月 OpenAI 採用率上升 1.1ppt，高於 Anthropic 的 0.2ppt。
+- **單價下滑風險**：Gundlach 等人估計，同一 benchmark 表現下前沿模型價格每年下降 5–10 倍；Shenton 認為用量成長必須快於降價，否則營收成長會放緩。
+- **主要疑慮：固定算力承諾遠大於營收**。2026-06-30 固定或最低保證算力承諾約 US$265.6bn（期限 1–20 年），已簽未起租租約另約 US$321.4bn；2025-12-31 後新簽或修訂的算力與資料中心合約最低付款約 US$417bn，另估 2028–2031 年交付的額外容量付款 US$125–150bn。逐年明細只揭露到 2025-12-31：不可取消採購承諾 US$54.6bn（2026 年 7,059m、2027 年 11,128m、2028 年 10,832m、2029 年 8,304m、2030 年 5,428m、之後 11,808m）。三家算力供應商 Amazon、Alphabet、Microsoft 同時是通路與競爭者。
+- **損益**：1H26 淨損 US$80,748m 中 US$72,388m 為可轉債、衍生性負債與 SAFE 的公允價值損失；Shenton 估扣除後 1H26 淨利率 −51.3%（1H25 −174.3%）。
+- **股東與股權**：Series H（2026-05～06）募 US$65.2bn，Shenton 推算隱含估值 US$800.7–964.1bn；Amazon、Google 在該輪分別投入 US$5.0bn、US$10.0bn。Amazon 可轉債 US$6,203m 於 IPO 時按固定價與 IPO 價孰低轉為 Class N，以持股 12% 為上限，超過部分每季轉換、到期未轉則現金償還。Public Benefit Fund 持有 8.468 億股 Class N（完全稀釋 5%）。Shenton 認為公益基金可捐贈或出售持股，會增加上市後股票供給。
+
+## 2026-11-19 William Blair 首次覆蓋：Outperform
+
+來源：[[報告_WilliamBlair_Anthropic首次覆蓋_20261119]]（William Blair，2026-11-19；發行條件為 fact，財測與估值為 estimate，信心中）。
+
+- **發行條件**：IPO 定價 US$83，比原區間 US$70–78 中值高約 12%；主發行加大近 20% 至 9.56 億股 Class A（原 8.01 億股）。Class N 私募不變，以 US$83 計發行 3.13 億股、募 US$26bn：Google、NVIDIA 各 US$10bn（各 1.2 億股）、AMD US$2.5bn、Broadcom／Micron／Microsoft 各 US$1bn、台積電 US$0.5bn。綠鞋 1.47 億股全數行使時，IPO 加私募淨募資約 US$123bn；創辦人約出售 2,400 萬股舊股。完全稀釋股數 181.05 億股（含 Amazon 轉換票據 15.64 億股、選擇權 17.12 億股、公益基金 8.47 億股）。
+- **估值**：市值 US$1,502.7bn，扣 2026 年底淨現金 US$252.2bn 後 EV US$1,250.4bn，對 2027E／2028E／2029E／2030E 營收為 9.2x／5.6x／4.0x／3.0x。WB 認為 17–20 倍營收合理，對應每股 US$130–150；即使股價 US$120，也只有 14 倍 2027 年營收，低於 Snowflake、Palo Alto Networks、Palantir 與 CrowdStrike。
+- **三個理由**：AI TAM 達數兆美元且很早期（自下而上估至少 US$5T，只算先進經濟體，2030E 營收 US$414bn 約占 8%）；Anthropic 在企業端商業化領先，ARR 在首個商用產品後約 3 年已逾 US$80bn；商業模式具獲利潛力。WB 估單一模型家族（Opus 4）扣訓練成本後貢獻毛利率 48%。
+- **獲利與現金流**：2023–2025 年累計僅燒約 US$10bn，2026 年前九個月 FCF US$3.6bn；扣推論成本後毛利率約 85%，含全部算力與 SG&A 的調整後營益率 2Q26 19%、3Q26 15%。
+- **WB 財測（estimate）**：營收 2026E US$54.66bn（4Q26E US$21.42bn）、2027E US$135.68bn、2028E US$223.28bn、2030E US$414.0bn、2035E 約 US$1.01T（非 GAAP 營益率 30%）。調整後 EPS 2026E／2027E／2028E 為 US$0.59／0.76／1.38。訓練與其他算力占營收 2026E 44.0%、2027E 46.4%、2030E 39.2%。Anthropic Direct 擴大後資本支出由 2026E US$6.1bn 升至 2027E US$29.5bn、2028E US$40bn、2030E US$54bn，FCF 2027E −US$23.6bn、2028E −US$20.1bn，2029–2030 年轉正。
+- **風險**：市場變化快、競爭與 token 定價、AI 與資料中心監管。
+
+![[報告_WilliamBlair_Anthropic首次覆蓋_20261119_p02.png]]
+*圖（William Blair，2026-11-19，第 2 頁）：上半為發行條件與估值說明，下方圖表比較 Anthropic 在不同股價下的 2027E EV/營收（淺藍柱）與同業（深藍柱）。股價 US$83 時為 9.2x，與 Microsoft 相同；股價 US$120 時為 14.1x，仍低於 Snowflake 14.6x、Palo Alto 20.5x、Palantir 31.8x、CrowdStrike 36.1x。菱形為 2027E 營收成長率（右軸），Anthropic 約 150%，同業多在 50% 以下。*
+
+> [!warning] 財測口徑差異（未裁定）
+> - 2027 年營收：WB US$135.68bn（9.2x EV/S）vs [[報告_富邦_AnthropicIPO事件分析_20261116]] US$125.1bn（17x EV/S）。
+> - Series H 估值：Shenton 推算 US$800.7–964.1bn vs 本頁融資表 US$965bn（SemiAnalysis）。
+> - 2026 年資本支出：WB 估 US$6.1bn，對照 Shenton 揭露的固定算力承諾 US$265.6bn 與新簽合約 US$417bn，Anthropic 算力仍以租用為主、自建（Anthropic Direct）2027 年起才明顯放大。
+
+## 上市後股價與第三方能力評測（2026-11 下旬）
+
+- **跌破發行價（fact）**：元皓晨會記錄掛牌第四天（11-24）跌破發行價 US$83，盤中最多跌 13.7% 至 US$75.61，收 US$81.9（−6.54%）。同日 NVIDIA 收 −5.86%、費半 −7.88%。來源：[[報告_元皓_光聖松川與專家JeffPu晨會_20261127]]。
+- **SemiAnalysis GDPx（2026-11-26）**：Fable 5.2 以 16.4% 排第二，僅次 OpenAI GPT-6.2 Astra 19.3%；Opus 5.5 11.9%、Fable 5.1 8.5%、Sonnet 5.5 8.2%。剔除安全分類器常介入的資安、生物、對齊三領域並改用部分給分後，差距縮小為 29.9% 對 32.2%。Fable 5.2 是最貴的模型：每任務 US$88、123 萬輸出 token，成本為 GPT-6.2 Astra 的 1.9 倍、輸出 token 3.9 倍，主因更持久、常派生子代理做測試與審查。
+- **分領域**：軟體工程 24.4% 最強（Opus 5.5 8.9%、次佳 GPT-6.2 Sol 15.6%），成本為 GPT-6.2 Sol 的 17 倍；晶片設計與量化交易也居首。金融部分給分 53.6%，與 Opus 5.5（54.6%）、GPT-6.2 Astra（53.5%）相當，但輸出 token 為 Astra 的 12 倍；材料科學 21.8% 遠低於 Astra 的 41.3%；RSI（遞迴自我改進）24.13% 對 Astra 33.22%，SemiAnalysis 認為主因 Anthropic 刻意削弱公開模型的 AI 研究能力（與 11-09 官方「部分 AI 研發能力壓在 Opus 5.5 水準」一致）。
+- **SemiAnalysis 定位（thesis）**：Anthropic 與 OpenAI 仍自成一檔、Google 遠居第三，Meta、SpaceX、Moonshot、Alibaba 爭第四；三家前沿實驗室收緊資安／生物安全分類器後，這些領域的用戶會更依賴其他廠商的領域專用模型。來源：[[報告_SemiAnalysis_GDPx近期模型評測_20261126]]（信心中；評測為 SemiAnalysis 自建 benchmark）。
+
+> [!warning] GDPx 排名變化
+> 11-01 首發時 [[memo_SemiAnalysis_GDPx前沿模型能力基準_20261101]] 稱 Opus 5.5 為最佳全能模型（12%）；11-26 更新後 GPT-6.2 Astra 與 Fable 5.2 超越 Opus 5.5。兩者為不同時點的排行榜，不是衝突。
+
 ## 來源
+
+- [[報告_ShentonResearch_Anthropic上市前首評_20261027]] — Shenton Research，2026-10-27；上市前首評：營收結構、Menlo／Ramp 市占、算力承諾 US$265.6bn＋US$321.4bn、Series H 與股權。
+- [[報告_WilliamBlair_Anthropic首次覆蓋_20261119]] — William Blair，2026-11-19；Outperform、合理價 US$130–150、發行條件、十年財測與資本支出。
+- [[報告_SemiAnalysis_GDPx近期模型評測_20261126]] — SemiAnalysis，2026-11-26；GDPx 更新：Fable 5.2 第二、成本最高、軟體工程最強。
+- [[報告_元皓_光聖松川與專家JeffPu晨會_20261127]] — 元皓內部晨會，2026-11-27；掛牌第四天跌破發行價。
 
 - [[memo_Notion_AceCamp_Anthropic退租H200與SpaceX降價_70569676_20261127]] — AceCamp 評論，Notion 日期 2026-11-27；H200 退租解讀、75% 訓練／內部算力、作者模型。
 - [[memo_Notion_AceCamp_Microsoft_FY27資本支出與Maia300_70569696_20261127]] — Azure 調研（三），Notion 日期 2026-11-27；Anthropic 作為 Maia 300 潛在客戶，匿名專家／低。

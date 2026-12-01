@@ -10,7 +10,7 @@ tags:
   - 產業/AI半導體
   - 環節/AI軟體平台
   - 環節/AI軟體平台
-updated: 2026-11-29
+updated: 2026-12-01
 aliases:
   - OpenAI
   - Codex Security
@@ -23,6 +23,7 @@ related_companies:
   - "[[MSFT.US(microsoft)]]"
   - "[[AMZN.US(amazon)]]"
   - "[[CRWV.US(coreweave)]]"
+  - "[[Anthropic（未）]]"
 ---
 
 # OpenAI（未）
@@ -88,6 +89,7 @@ flowchart LR
 | [[MSFT.US(microsoft)]] | Azure 算力供應商與投資方 | Bernstein 引述新增 2,500 億美元 Azure 採購承諾。報告稱部分早期 Abilene 訓練容量經 Microsoft 雲端點數支付。 |
 | [[AMZN.US(amazon)]] | AWS 算力供應商 | Bernstein 列出 380 億美元七年期及追加 1,000 億美元八年期容量協議，新協議涉及最多 2 GW Trainium。 |
 | [[CRWV.US(coreweave)]] | Neocloud 算力供應商 | Bernstein 估現有合約分批延伸至 2030 年，續約與長期需求仍待驗證。 |
+| [[Anthropic（未）]] | 前沿模型主要競爭者 | SemiAnalysis GDPx（2026-11-26）認為兩家自成一檔；Menlo 估 2025 年企業 LLM API 支出 Anthropic 40%、OpenAI 27% |
 
 > [!warning] 風險與注意事項
 > - 未上市，財務資訊不完整；客戶資訊來自供應商揭露
@@ -114,6 +116,18 @@ flowchart LR
 
 [[memo_AlexKrentsel_權重空間程式設計測試_20261102]]（11-02）在權重空間程式設計評測中，將 GPT 6.1 Sol 與 GPT 6 Astra 標為 PPO 基準的 18 倍及 22 倍。圖示只涵蓋特定測試，結果為社群作者自報（信心低）。
 
+### 2026-11-26 SemiAnalysis GDPx：GPT-6.2 Astra 登頂
+
+來源：[[報告_SemiAnalysis_GDPx近期模型評測_20261126]]（SemiAnalysis 自建 benchmark，涵蓋晶片設計、資安、生物、金融、法律、量化交易、RSI、硬體設計、材料科學、對齊、軟體工程 11 個領域、206 項任務；評測結果為 fact，解讀為 thesis，信心中）。
+
+- **總榜**：GPT-6.2 Astra 19.3% 第一、GPT-6.2 Sol 11.5% 第四；Anthropic Fable 5.2 16.4% 第二，Google 最佳的 Gemini 4 Carbon 10.9% 第五。成本與分數的 Pareto 前沿完全由 OpenAI 模型占據，只有 DeepSeek v4.1 Flash 勉強擠進低端。
+- **分領域**：Astra 強在需要複雜推理的晶片設計、硬體設計、材料科學（41.3%）與 RSI（33.22%），是第一個在法律領域得分高於 0% 的模型，金融也為業界最佳；但軟體工程只有 Fable 5.2 的一半。SemiAnalysis 舉例 Astra 在併購任務中主動搜尋資料室裡日期晚於模型的文件，找到改變既有付款的已簽函件，是該任務第一個正確答案。對齊得分也極高，SemiAnalysis 認為 OpenAI 在 Hugging Face 事件後的安全承諾並非做樣子。
+- **口碑落差**：X 上對 Astra 評價很差（有人稱為「OpenAI 最差模型」），SemiAnalysis 認為多數用戶的問題不夠難，看不到它的推理能力；Astra 指令遵循過於字面、不會推斷用戶意圖。SemiAnalysis 歸因於 OpenAI 強化學習（RL）做得很重、但監督微調（SFT）資料品質不佳。6.2 Astra 的基礎模型 log-perplexity 也大幅下降，OpenAI 近期揭露此指標是衡量預訓練智能與樣本效率的最佳代理之一。
+- **安全分類器**：6.2 Astra 的分類器比 6 Astra 弱，但模型本身會拒絕過去被 6 Astra 分類器攔下的任務。剔除資安、生物、對齊三領域並改部分給分後，Astra 32.2%、Fable 5.2 29.9%。
+
+![[報告_SemiAnalysis_GDPx近期模型評測_20261126_2.png]]
+*圖（SemiAnalysis GDPx，2026-11）：GDPx 總榜。彩色為 11-01 之後發布的模型：GPT-6.2 Astra 19.3%、Claude Fable 5.2 16.4%、GPT-6.2 Sol 11.5%、Gemini 4 Neon 10.1%、Qwen4-Max 7.4%、Kimi K3.1 Pro 6.3%；灰色為既有模型，Opus 5.5 11.9% 仍居第三。分數為 11 個領域等權平均、每任務在最高推理設定下跑三次。*
+
 ## 產業筆記補充（2026-11-14 收錄；原日期未提供）
 
 [[memo_使用者_Analog載板資料中心與AI晶片_日期待確認_收錄20261114]]（使用者彙整，機構未具名；原日期未知，未外部查證）估 OpenAI ASIC 2027 小量出貨 70 萬顆、2028 加速（estimate／低）。未說明型號、出貨主體或設計供應商，不由此新增合作關係。
@@ -127,6 +141,8 @@ flowchart LR
 
 ## 來源
 
+- [[報告_SemiAnalysis_GDPx近期模型評測_20261126]]（SemiAnalysis，2026-11-26；GDPx 更新，GPT-6.2 Astra 19.3% 第一、Pareto 前沿由 OpenAI 占據）
+- [[報告_ShentonResearch_Anthropic上市前首評_20261027]]（Shenton Research，2026-10-27；Menlo 估 2025 年企業 LLM API 支出 OpenAI 占 27%、Anthropic 40%；Ramp 2026-09 企業採用率 OpenAI 40.6%、Anthropic 43.8%）
 - [[memo_Notion_AceCamp_Microsoft_FY27資本支出與Maia300_70569696_20261127]]（Azure 調研（三），Notion 日期 2026-11-27；Microsoft 編 capex 時，會單獨分析分配給 OpenAI 的特定批次 GPU 利用率，匿名專家／低至中）
 - [[報告_國金證券_機器人週報GPT6.2Astra與Optimus量產_20261121]]（國金，2026-11-21；GPT-6.2 Astra／Sol 發布，控制雙臂機器人成功率 41.2%）
 - [[報告_Bernstein_OpenAI算力承諾_20261103]] — Bernstein，2026-11-03，合約與付款模型。

@@ -10,7 +10,7 @@ tags:
   - 技術/CPO
   - 環節/晶圓代工
   - 產業/光通訊
-updated: 2026-10-25
+updated: 2026-11-30
 aliases:
   - Tower Semiconductor
   - TSEM
@@ -147,3 +147,16 @@ PhotonCap 查核 Tower 自 2021 年以來的揭露，量子公司以合作夥伴
 - [[memo_PhotonCap_量子晶圓代工與隔離產線_20261024]]（PhotonCap，2026-10-24；量子曝險僅 Xanadu）
 
 - [[memo_CPO無源器件_ELS_FAU_Shuffle專家觀點_日期不詳]] — 匿名專家訪談，日期不詳（2026-10-30 收錄；CPO 無源器件與 OCS 供應鏈，判讀見 [[分析_CPO無源器件ELS_FAU與Shuffle專家訪談_20261030]]，低信心）
+
+- [[報告_BofA_矽光子代工競爭_20261127]]（2026-11-27）
+
+## 2026-11-27 BofA：矽光子代工之爭，Tower 維持領先（BUY，PO $310）
+
+- 定位：BofA 認為 Tower 仍是最大的獨立（merchant）SiPho 代工廠，客戶基礎最廣、可插拔模組地位最強，具整合雷射能力與 NPO 路線，目前聚焦可插拔與 NPO，也與領先 CPO 平台合作 CPO 專案。主要客戶：中際旭創（Innolight）、新易盛（Eoptolink）、[[COHR.US(coherent)]]、[[MRVL.US(marvell)]] 等。
+- 營收能見度（公司揭露／BofA 整理）：3Q26 SiPho 年化營收約 US$960mn，4Q26 目標約 US$1.1bn；2027 年已簽約營收至少 US$1.3bn，有約 US$290mn 客戶預付款支持。日本 Track 1+2 擴產使 300mm 產能增為四倍至 40k 片／月（300mm 約當）。另生產 SiGe EIC，200mm 內建雷射 SiPho 晶圓已量產。
+- 競爭：BofA 預期 Tower 與 STMicro 憑高稼動、300mm 規模與單一光引擎較高的零件含量，在獨立供應商中毛利最佳；2028 年起新產能大量開出、新進者增加，商品化風險上升。
+- 評等：BUY，PO US$310（18x 2028E EV/EBITDA），11-27 股價 US$121.74。
+- 來源：[[報告_BofA_矽光子代工競爭_20261127]]（BofA Global Research，2026-11-27）。
+
+> [!warning] 市占口徑並列
+> 既有資料記 Tower 全球 SiPh 市占 60–70%（Latitude／Yuanta）與 2025 年約 42%（開源證券）；BofA 2026-11-27 僅稱其為最大獨立代工廠，並指出因產品範圍不同與台積電自用 CPO 模式，市占難以明確界定。三者並列，不裁定。

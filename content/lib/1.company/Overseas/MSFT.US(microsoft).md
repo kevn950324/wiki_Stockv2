@@ -9,7 +9,7 @@ tags:
   - 產業/雲端運算
   - 主題/AI平台
   - 環節/雲端服務
-updated: 2026-11-29
+updated: 2026-12-01
 aliases:
   - Microsoft
   - 微軟
@@ -91,6 +91,12 @@ Microsoft 以 Azure、Microsoft 365、Copilot、Windows、企業資安與開發�
 - AI 雲端平台與企業應用層；與 GPU、伺服器、資料中心及資安供應鏈相連。
 
 ## 近期營運與研究更新
+
+### 2026-11-17 BofA 信用研究：唯一 AAA，但發債仍可觀
+
+- BofA 對 Microsoft 發行人／債券給 Marketweight：債券（價格調整後）相對 Apple 30 年債明顯偏寬，反映預期發債與仍在成形的 AI 策略。Microsoft 是唯一 AAA 的超大型雲端業者、資產負債表最強，M365 龐大用戶基礎提供 Copilot 整合空間；但「模型中立」的 Copilot 策略在此資本支出規模下仍不清楚，24% OpenAI 持股的長期規劃也是不確定因素。
+- 曆年總資本支出 2026 年 US$169bn（含融資租賃 US$17bn，帳列 US$152bn）、2027E US$254bn、2028E US$280bn。BofA 財測（FY27／FY28）：營收 US$397.2bn／478.8bn、EBITDA US$243.0bn／298.0bn、資本支出 US$199.4bn／250.0bn（FY28 前次 US$220bn）、FCF US$25.4bn／18.2bn。預估至 2028 年發債 US$100bn（已發 US$25bn），累計較前次上修 US$25bn。
+- 來源：[[報告_BofA_超大型雲端業者債務供給與資本支出_20261117]]（estimate，信心中）。另見 Anthropic Class N 私募 Microsoft 認購 US$1bn（[[報告_WilliamBlair_Anthropic首次覆蓋_20261119]]）。
 
 ### 2026-11-03 M報 #349：優退與財報
 
@@ -210,6 +216,8 @@ Maia 2027E 約120萬顆（p2／15），Cobalt 2026E 24萬、2027E p2／15 20萬�
 
 ## 來源
 
+- [[報告_BofA_超大型雲端業者債務供給與資本支出_20261117]] — BofA 信用研究，2026-11-17；Marketweight、資本支出與 FCF 財測、至 2028 年發債 US$100bn。
+- [[報告_WilliamBlair_Anthropic首次覆蓋_20261119]] — William Blair，2026-11-19；Anthropic Class N 私募 Microsoft US$1bn。
 - [[memo_Notion_AceCamp_Microsoft_FY27資本支出與Maia300_70569696_20261127]] — Azure 調研（三），Notion 日期 2026-11-27；FY27 capex、晶片配比、Maia 300 時程、365 Copilot 門檻。匿名專家，低至中。
 - [[memo_Notion_AceCamp_Microsoft_AI對SaaS與Neocloud融資_70569695_20261127]] — Azure 調研（二），Notion 日期 2026-11-27；Copilot 整併與複合計費、SaaS 定價分層、Neocloud 融資風險。匿名專家，低至中。
 - [[報告_Bernstein_OpenAI算力承諾_20261103]] — Bernstein，2026-11-03，Azure 採購承諾與 Abilene 付款安排，券商轉述／中。
@@ -293,6 +301,8 @@ Maia 2027E 約120萬顆（p2／15），Cobalt 2026E 24萬、2027E p2／15 20萬�
 - [[活動_宏碁資訊6811_元大CallMemo_20261124]]（2026-11-24）
 
 - [[報告_Citi_台光電2383_20261125]]（2026-11-25）
+
+- [[報告_ShentonResearch_Anthropic上市前首評_20261027]]（2026-10-27）
 
 ## 相關頁面
 

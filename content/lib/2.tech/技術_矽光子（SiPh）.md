@@ -6,7 +6,7 @@ tags:
   - 產業/AI伺服器
   - 環節/光電晶片
 maturity: developing
-updated: 2026-11-24
+updated: 2026-11-30
 aliases:
   - 光電同測
   - 自動光纖耦合
@@ -374,3 +374,21 @@ Tower Semiconductor（[[TSEM.US(tower semiconductor)]]）是目前全球最重�
 *圖（高盛 BOM 口徑，智璞 2026-09-21 整理 p22）：每模組雷射成本差距由 800G 的 6 倍擴大至 1.6T 的 10 倍，EML 成本翻倍而 CW 雷射維持 4 顆 70mW 不變。*
 
 來源：[[報告_永豐_智璞專家分享會_矽光子與CPO趨勢_20260921]]（永豐證券／智璞產業趨勢研究所，2026-09-21）。
+
+## 2026-11-27 BofA：矽光子代工六強比較與 PIC 晶圓面積模型
+
+- 結論：SiPho 代工是光通訊中具吸引力的高附加價值環節。[[TSEM.US(tower semiconductor)]] 維持龍頭；STMicro 以 AWS 合作（多年期、數十億美元協議）切入；[[2330_台積電（市）]] 以 COUPE 主導 CPO；[[GFS.US(globalfoundries)]] 強於可插拔；[[2303_聯電（市）]] 與 [[005930.KR(samsung)]] 屬較早期進入者；Intel 已開發整合雷射的 300mm SiPho 晶圓；中國業者建置 12 吋產能，但中期製程技術落後歐美。BofA 偏好 Tower 與 STMicro，台積電為長期受惠者。
+
+| 業者 | 定位 | 客戶 | 營收／產能 | CPO |
+|---|---|---|---|---|
+| Tower | 最廣客戶、可插拔最強、整合雷射、NPO 路線 | 中際旭創、新易盛、Coherent、Marvell | 3Q26 年化 US$960mn → 4Q26 約 US$1.1bn；2027 已簽 ≥US$1.3bn（預付約 US$290mn）；300mm 產能增為四倍至 40k 片／月 | 聚焦可插拔與 NPO，參與 CPO 專案 |
+| STMicro | 可同時供應 PIC、EIC、控制器；300mm 平台 2026 年初量產 | AWS（錨定客戶）、中際旭創 | 資料中心相關營收目標 2026／27E US$1.3bn／US$2.6bn+；BofA 估光學（PIC、EIC、MCU）營收 2026／27／28E US$195mn／1.5bn／2.5bn；產能 2027 年前增為四倍；SiPho PIC 市占由 5% 目標 30%+ | 未給時程 |
+| GlobalFoundries | 可插拔主力，Tower 營收已超越；美國政府資金支持 | Broadcom、Cisco、Lightmatter、Ranovus，服務前五大模組廠中 4 家；部分早期 CPO 客戶轉向台積電 | 2025 年 SiPho 營收略高於 US$200mn，2026 約 US$500mn，目標 2027 年底年化 US$1bn | 推出晶片間 CPO 平台，2028 年前貢獻小；雷射合作服務 2H27 提供 |
+| 台積電 | 不做可插拔，以先進封裝內含 SiPho 銷售 | NVIDIA、Broadcom（CPO 交換器）、Ayar Labs、Celestial AI（Marvell） | 未揭露（含在封裝營收），瓶頸在封裝與測試產能 | 交換器 CPO 已量產；GPU 旁光學約 2028 年 |
+| 聯電 | imec 授權製程，2028 年起可能成主要替代供應商 | SILITH（平台已獲大型雲端客戶驗證） | 2026-07 首批量產晶圓出貨，2027 年開放所有客戶，2H27–2028 新加坡放量 | 有路線，仍早期 |
+| 三星 | 記憶體、邏輯、封裝、SiPho 一站式 | 一家未具名模組廠下單，傳 Broadcom 為潛在客戶 | 2027 年起 300mm 代工服務 | 約 2029 年 turnkey CPO |
+
+- PIC 晶圓面積模型（BofA estimate）：總光通訊 PIC 晶圓面積 2026E 2,208.6 平方公尺 → 2030E 14,326.6 平方公尺（CY26–30E CAGR 59.6%），AI 資料中心內部占比由 2026E 80% 升至 2030E 93%；SiPho 滲透率（總光通訊）2026E 40% → 2030E 65%。光埠數 CAGR：CPO 272.8%、NPO 239.4%、1.6T 82.6%。
+- 競爭動態：需求快速成長與長約限制近期價格壓力；2028 年起新產能與新進者增加，商品化風險升高。Tower 與 STMicro 預期在獨立供應商中毛利最佳，台積電透過先進封裝在 CPO 取得最高價值份額。
+- 來源：[[報告_BofA_矽光子代工競爭_20261127]]（BofA Global Research，2026-11-27）。
+- 待建頁：STMicroelectronics（STM US）目前無公司頁。

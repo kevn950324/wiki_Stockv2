@@ -9,7 +9,7 @@ tags:
   - 產業/雲端
   - 產業/AI伺服器
   - 環節/雲端服務
-updated: 2026-11-23
+updated: 2026-12-01
 aliases:
   - Amazon
   - Amazon.com
@@ -122,6 +122,13 @@ FOMOSoc 引 Business Insider（10 月中）稱 AWS 內部「早期機櫃接收�
 
 ## 近期營運與研究更新
 
+### 2026-11-17 BofA 信用研究：US$80bn 供應商融資
+
+- Amazon 10-Q 揭露最高 US$80bn 的供應商融資貸款額度，用於 1Q27–3Q28 採購技術基礎設施資產，有擔保、5 年期，列入長期負債。BofA 估 2027 年 US$46bn、2028 年 US$35bn；設備以供應商融資取得時，PP&E 與負債同時增加，不計入資本支出與發債現金流。
+- 曆年總資本支出 2026 年 US$225bn（指引 US$220bn）、2027E US$325bn、2028E US$360bn；扣供應商融資後帳列 2027E US$280bn、2028E US$326bn。BofA 財測：2026E 營收 US$829.4bn、EBITDA US$171.6bn、FCF −US$67.1bn；2027E 營收 US$962.2bn、FCF −US$31.1bn（前次 −US$46.7bn，因納入供應商融資）。
+- 發債：3Q26 動用 US$17.5bn 定期貸款，原預期 4Q26 提前的發債改移至 2027 年；2026 年至今 US$116bn，2027E、2028E 各 US$60bn，累計至 2028 年上修 US$7bn（不含供應商融資）。評等 Marketweight：資產負債表與業務多元抵銷較弱的 FCF 與零售薄利，US$80bn 供應商融資可減輕長天期利差壓力。
+- 來源：[[報告_BofA_超大型雲端業者債務供給與資本支出_20261117]]（10-Q 額度為 fact，其餘 estimate，信心中）。另見 Anthropic：Amazon 可轉債 US$6,203m 於 IPO 轉為 Class N（上限持股 12%），Series H 投入 US$5bn（[[報告_ShentonResearch_Anthropic上市前首評_20261027]]）。
+
 ### 2026-11-09 Bedrock 首日上架 Claude Fable 5.2、推出 Nitro Sandboxes（官方）
 
 - [[Anthropic（未）]] 發表 Claude Fable 5.2 當天，AWS 即在 Amazon Bedrock、Claude Platform on AWS 與 AWS GovCloud (US) 上架；Mythos 5.2 在 GovCloud 只開放給經 Anthropic Cyber Verification Program 列入允許名單的機構。延續 AWS 作為 Anthropic 主要雲端與 Trainium 算力夥伴的關係。
@@ -157,6 +164,8 @@ FOMOSoc 引 Business Insider（10 月中）稱 AWS 內部「早期機櫃接收�
 
 ## 來源
 
+- [[報告_BofA_超大型雲端業者債務供給與資本支出_20261117]]（BofA 信用研究，2026-11-17；US$80bn 供應商融資、資本支出與發債預估）
+- [[報告_ShentonResearch_Anthropic上市前首評_20261027]]（Shenton Research，2026-10-27；Amazon 對 Anthropic 可轉債與 Series H）
 - [[報告_UBS_台灣CCL產業首次覆蓋_20261123]]（UBS，2026-11-23；Trainium 2/3 M8 → Trainium 4 M9）
 - [[報告_UBS_台光電2383_20261123]]（UBS，2026-11-23；台光電為 Trainium CCL 主要供應商之一）
 - [[報告_Bernstein_OpenAI算力承諾_20261103]] — Bernstein，2026-11-03，OpenAI 的 AWS 容量協議，券商轉述／中。
@@ -256,6 +265,8 @@ FOMOSoc 引 Business Insider（10 月中）稱 AWS 內部「早期機櫃接收�
 - [[活動_良維6290_國泰CallMemo_20261127]]（2026-11-27）
 
 - [[memo_Notion_AceCamp_Microsoft_AI對SaaS與Neocloud融資_70569695_20261127]]（2026-11-27）
+
+- [[報告_WilliamBlair_Anthropic首次覆蓋_20261119]]（2026-11-19）
 
 ## 相關頁面
 
