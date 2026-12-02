@@ -182,8 +182,28 @@ Aletheia p6–7把 Microsoft Maia200 描述為客戶自主架構、Marvell／[[2
 - Marvell 股價 10/28 251.65 美元 → 11/9 154.60 美元（累計 -38.6%），隱含企業價值縮至約 700 億美元；傳聞至宣布三日跌 31.9%，同期費半約 -10%。
 - 作者論點：Marvell 以三分之一股權換 InP 雷射產能與 CPO 架構定義權（Control），而 NVIDIA 以 20 億美元投資鎖產能（Access）；CPO 外接 CW Laser 門檻低於 EML，雷射利潤率可能被壓縮。判斷標準：Lumentum 營業利益是否達 Marvell 一半。（thesis，[[memo_FOMOSoc_Marvell併購Lumentum_20261111]]，信件版截斷）
 
+## FY3Q27 法說（國泰 Call Memo，2026-12-02）
+
+- **實績（fact／高）：** FY3Q27 營收 US$31.55 億（QoQ +15%、YoY +52%，創高），Non-GAAP 毛利率 58.4%、營益率 37.5%、EPS US$1.11；Data Center US$26.5 億（QoQ +22%、YoY +75%），Communications 及其他 US$5.05 億（YoY −9%）。季末庫存 US$16.4 億（QoQ +21%），FY2027 預計支付供應商約 US$10 億產能預付款。
+- **光互連：** scale-across 營收已接近年化 US$10 億（早於原訂 FY2028）；scale-out 800G 強、1.6T 顯著放量，FY2027 interconnect 約翻倍、FY2028 類似成長。scale-up optics（NPO＋Celestial AI CPO）目前實質為零，預計 FY2028 底年化逾 US$10 億、FY2029 數十億美元。
+- **交換器路線轉向（⚠️ 路線）：** 主要客戶轉向 Ethernet-based scale-up，公司認為專用 UAL 交換器已無市場，UAL 團隊轉投 Ethernet；102.4T TeraLynx T100 可能 FY2028 底前放量，FY2028 switching 營收顯著超過 US$10 億。
+- **Custom：** FY2028 年增逾一倍、FY2029 年增逾 2 倍至逾 US$120 億；新 Tier 1 XPU 2H28 放量，XPU attach 已在美國所有 hyperscaler 取得 design win。
+- **財測（guidance／高）：** FY4Q27 營收 US$39 億 ±5%、Non-GAAP 毛利率 59–60%、EPS US$1.38–1.56；FY2028 營收上修至逾 US$220 億（YoY 逾 +80%，較投資人日多逾 US$20 億）、EPS 接近 US$9。
+- **併購 Lumentum：** 合併後 FY2031 營收約 US$1,150 億、EPS 逾 US$35；交割由原 1H28 力拚提前至 2027 年底前（視監管）。產能仍非常緊張，上修來自預付款與供應商支持；兩家 CY2027 合併年化營收約 US$330 億。
+- 來源：[[活動_MarvellMRVL_國泰CallMemo_20261202]]（2026-12-02；公司說法／高）。
+
+### 富邦法人業務處財報會議整理（2026-12-02）
+
+- 補充口徑：Data Center 占營收 84%；FY27 Scale-out Interconnect 翻倍、Scale-out Switch 成長逾 100%；51.2T Teralynx 10 今年分析師估逾 US$6 億、明年約 US$12 億，102.4T T100 最快 2027 年底量產，並推進 200T／400T roadmap。Scale-up optics 產品含 NPO 用 Broadband Analog 晶片、自研 NPO 方案與 Celestial AI CPO，2027 年開始貢獻；維持 2030 年 Interconnect 營收約 US$370 億長期目標。
+- 併購綜效：合併 TAM 約 US$5,500 億（新增約 US$600 億），FY31 成本綜效逾 US$30 億、營益率有機會逾 50%（Marvell 獨立目標 44–46%）；Lumentum 2027 年營收預期上修至逾 US$105 億。供應商已依 FY31 營收 US$700–900 億目標準備產能。
+- 光模組約 85–90% 最終流向美國四大 hyperscaler 或美國市場，Neocloud 約 10–15%。
+- 富邦模型（estimate）：FY27F／FY28F／FY29F 營收 US$120.59 億／196.59 億／315.32 億、Non-GAAP EPS US$4.22／7.34／12.63；附表券商目標價 US$175（TD Cowen）至 US$450（Jefferies）。
+- 來源：[[報告_富邦_MarvellMRVL財報會議_20261202]]（富邦，2026-12-02；公司說法＋法人整理／中高）。
+
 ## 來源
 
+- [[報告_富邦_MarvellMRVL財報會議_20261202]] — 富邦法人業務處 FY3Q27 財報會議整理，2026-12-02。
+- [[活動_MarvellMRVL_國泰CallMemo_20261202]] — FY3Q27 法說（國泰，2026-12-02）：FY28 營收逾 US$220 億、Ethernet scale-up 轉向、Lumentum 交割提前。
 - [[活動_AppliedOptoelectronicsAAOI_國泰CallMemo_20261112]] — AAOI 法說（國泰，2026-11-12）：800G DSP 缺貨，AAOI 與 Marvell、Broadcom 協商並認證 Credo；Marvell 併購 Lumentum 後成為 AAOI 競爭對手。
 
 - [[web_Marvell_加入XPOMSA_20260316]] — Marvell 官方部落格，2026-03-16（創始成員、12.8T 與重定時／線性配置）。
@@ -238,6 +258,10 @@ Aletheia p6–7把 Microsoft Maia200 描述為客戶自主架構、Marvell／[[2
 
 - [[報告_國泰_晶技3042_20261119]]（2026-11-19）
 - [[報告_永豐_智璞專家分享會_矽光子與CPO趨勢_20260921]] — 永豐證券／智璞產業趨勢研究所，2026-09-21（NVIDIA 2026-03-31 投入 US$2B 合作 NVLink Fusion／SiPh／Celestial AI；1.6T 矽光引擎宣稱 <5 pJ/bit 換算約 8W／模組；2026-05 強調單通道失效即報廢高價組件，推升早期 KGD 測試需求）
+
+- [[活動_CredoCRDO_國泰CallMemo_20261202]]（2026-12-02）
+
+- [[報告_陽明交大陳智弘_OCP2026分享_20261130]]（2026-11-30）
 
 ## 相關頁面
 

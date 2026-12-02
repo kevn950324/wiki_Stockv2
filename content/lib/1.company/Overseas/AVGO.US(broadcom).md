@@ -242,6 +242,14 @@ v8i Sunfish、v8.5 Whalefish 與 v10 Merope 延續 Broadcom 方案；2027 TPU �
 
 - 廣發維持 Buy：Broadcom 一年前瞻 P/E 約 16x、較三年平均低 37%；市場已反映其在 TPU 的份額壓力（聯發科 25x），廣發預期 v10 世代轉向有利 Broadcom，並受 OpenAI 專案推進驅動，FY27／FY28 對應 16x／9x P/E。另預估 Anthropic 11 月 ARR 自 10 月底 US$81bn 月增約 10%，4Q26 營收可達彭博共識 US$21.8bn（thesis／estimate）。[[報告_廣發證券_AI半導體超跌反彈策略_20261130]]
 
+## 2026-12-01 廣發證券（香港）轉移覆蓋：Buy，TP US$467
+
+- 公司指引（fact／高）：FY2026 AI 半導體營收約 US$58bn（+186%），已確保供給使 FY2027 約翻倍至 US$115bn、FY2028 約 US$230bn（Non-GAAP EPS 逾 US$30 路徑）；Anthropic 預期成為最大 XPU 客戶（2026 年 1GW Ironwood、2027 年 +5GW TPU v8i、2028 年 +10GW），OpenAI 第二（FY2027 約 1.3GW Jalapeño、FY2028 逾 5GW），Meta 至 2028 年 MTIA 合計約 3GW；網通約占 AI 營收 30%，成長與 XPU 相當，Tomahawk 7（200Tb/s）已 tape-out。
+- TPU v10 判斷（thesis／中）：聯發科 v9（Humufish／Triggerfish）已為市場熟知；廣發預期 Broadcom 拿下 v10i Merope（16x reticle、16 顆 N2P 運算核心，1Q29），並以較早的 448G SerDes（目標 2027 年中 tape-out、2H28 量產）競爭 v10t Quillfish；聯發科 SerDes 團隊人員流動為不利因素。
+- OpenAI Jalapeño：SemiAnalysis 測試多個推論情境優於 Blackwell，但以 MXFP4 為主、精度彈性受限；廣發估 1Q27 量產、2027 年約 150 萬顆，下一代 Serrano 改善製程、HBM 與 FP8／BF16 支援。OpenAI 11 月以 US$1.25tn 估值完成首筆 US$11bn，融資仍為觀察點。
+- 廣發模型（estimate）：FY26E／27E／28E EPS US$11.80／18.68／29.27，TP 以 25x FY27E。
+- 來源：[[報告_廣發證券_博通AVGO_20261201]]（2026-12-01）。
+
 ## 來源
 
 - [[報告_廣發證券_AI半導體超跌反彈策略_20261130]] — 2026-11-30。
@@ -341,6 +349,10 @@ v8i Sunfish、v8.5 Whalefish 與 v10 Merope 延續 Broadcom 方案；2027 TPU �
 
 - [[報告_WilliamBlair_Anthropic首次覆蓋_20261119]]（2026-11-19）
 - [[報告_元皓_光聖松川與專家JeffPu晨會_20261127]]（2026-11-27）
+
+- [[報告_廣發證券_博通AVGO_20261201]]（2026-12-01）
+
+- [[報告_陽明交大陳智弘_OCP2026分享_20261130]]（2026-11-30）
 
 ## 相關頁面
 

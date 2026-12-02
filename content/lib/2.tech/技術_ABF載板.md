@@ -7,7 +7,7 @@ tags:
   - 產業/半導體
   - 產業/AI伺服器
 maturity: mature
-updated: 2026-11-18
+updated: 2026-12-02
 aliases:
   - BT
   - BT載板
@@ -578,6 +578,21 @@ Morgan Stanley（2026-02-22）首次升評欣興至 OW（from EW）、南電至 
 - [[報告_中信_欣興3037_20261106]] — 中信投顧，2026-11-06；GPU／ASIC 載板規格、EMIB、T-glass
 - [[報告_MorganStanley_ABF載板ATS財報影響_20261105]] — Morgan Stanley，2026-11-05；AT&S 財報對 ABF 同業意涵
 - [[報告_Daiwa_南電8046_20261105]] — Daiwa，2026-11-05；南電 4Q26 ABF 漲價
+
+## 2026-12-02 元大論壇：BT／ABF／Glass 載板規格與 ABF 材料路線
+
+| 項目 | BT 載板（中低階） | ABF 載板（中高階） | Glass 載板（未來） |
+|---|---|---|---|
+| 用途 | 手機／消費性 IC、MCU、PMIC | AI GPU／HPC／高階 CPU、Networking | Advanced CoWoS／Hybrid Bonding 平台 |
+| 最小 L/S | 25/25–40/40μm | 8/8–15/15μm | 0.5/0.5–2/2μm |
+| 層數 | 4–10 | 10–20+ | 10–30+ |
+| CTE（ppm） | 12–17 | 10–30 | 0.5–2 |
+| 良率 | 高 | 中高 | 低 |
+
+- AI 伺服器 ABF 規格：via 直徑 <15→10μm、L/S 由 >20/20 往 2/2μm 推進；ABF 材料路線三方向為低 Df／Dk（Df <0.0023）、低 CTE 高剛性（CTE 約 15ppm，降低大尺寸翹曲）、細填料（SiO₂ <0.1μm）以做細孔細線。講者稱味之素 ABF 市占 99%、他社能力約 1μm 等級（講者說法，信心中）。
+- 微孔加工：ABF via 已超出機械鑽孔極限，UV（355nm，30–100μm）為主力，Excimer／皮秒／飛秒雷射做 5–20μm 級；講者列台廠東捷（ABF UV 微鑽孔）與鈦昇（Pico／Femto／UV）。
+- BT 端註記：T-glass 缺貨使 BT 材料成本上升。
+- 來源：[[報告_元大論壇_先進封裝材料市場與展望_20261202]]。
 
 ## 相關頁面
 

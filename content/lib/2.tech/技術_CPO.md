@@ -5,7 +5,7 @@ tags:
   - 產業/AI伺服器
   - 環節/光通訊
 maturity: developing
-updated: 2026-12-01
+updated: 2026-12-02
 aliases:
   - ELSFP
   - 雙極隔離器
@@ -706,7 +706,16 @@ Goldman Sachs「The next mega trend in AI infrastructure」深入分析 GB300→
 - CPO 交換機內部大量光訊號傳輸，衍生內部光纖布線需求，帶動連接器、MPO 光纖跳線等無源光器件；TrendForce 預估 CPO/NPO 市場由 2025 年約 US$100mn 升至 2030 年 US$39bn 以上。
 - 國金同週觀察：OCP 峰會聚焦 XPO、NPO、CPO，光互聯標準化加速；9 月中國光模組出口金額年增 131.35%、1–9 月累計年增 56.62%（[[報告_國金證券_通訊週報算力管制與AnthropicIPO_20261122]]）。
 
+## 2026-11-30 Nomura：2027–28 光互連出貨與 InP 供需
+
+- 出貨預估（estimate）：800G 光模組 FY27F／28F 9,100 萬／1.12 億支、1.6T 6,050 萬／1.045 億支，2.4T 300 萬／800 萬、3.2T FY28F 200 萬；NPO 光引擎 500 萬／2,000 萬、CPO 光引擎 220 萬／2,020 萬。
+- 路線：NVIDIA Rubin／Rubin Ultra scale-up 仍以 DAC 為主，2027 年可能以 NPO 作過渡，CPO 大規模商用約在 Feynman；SiPh＋CW 雷射在 scale-out／scale-up 取代 EML，VCSEL／MicroLED「慢而寬」方案切入 NPO／CPO；Google TPU 8i Boardfly 拓樸帶動 OCS 需求。
+- 供需：800G+／NPO／CPO 光晶片出貨由 2026F 4.8 億顆增至 2028F 15.42 億顆，供給缺口由 17% 收斂至 7%；資料中心 InP 基板供給 2026F 85.6 萬片增至 2028F 249 萬片（CAGR 70%）。InP 基板與光纖兩年內有供過於求風險；中國掌握逾 70% 銦、80% 磷，若 FCC 限制中國光通訊業者，可能以 InP 出口許可反制。見 [[技術_InP磷化銦]]。
+- 來源：[[報告_Nomura_中國AI產業展望2027_20261130]]（Nomura，2026-11-30；estimate／中）。
+
 ## 來源
+
+- [[報告_Nomura_中國AI產業展望2027_20261130]] — Nomura，2026-11-30；800G／1.6T／NPO／CPO 出貨、光晶片與 InP 供需、PCB／CCL 規格、中國 CSP 資本支出。
 - [[報告_GF_CPO加速與個股影響_20260929]] — GF Securities (HK)，2026-09-29（NVIDIA CPO 交換器 4Q26–2027 出貨、NVL576／Feynman 的 CPO 與 NPO 配置、scale-up NPO OE 下修至 6.5M／42M、LITE／貿聯／Semtech／大立光的個股影響）。
 - [[活動_高明鐵4573_技術論壇Memo_20261021]] — 高明鐵技術論壇 memo，2026-10-21（GC 主流判斷、精度世代、Insertion 1–4 地點與 RCP 瓶頸）。
 - [[報告_開源證券_通訊週報AI巨頭財報與CPO_20261122]]（開源證券，2026-11-22；CPO 供應鏈與無源光器件）
@@ -1150,6 +1159,24 @@ Goldman Sachs「The next mega trend in AI infrastructure」深入分析 GB300→
 - **耦合路線**：台積架構下 GC 與 EC 並存，公司判斷 GC 仍是主流；長期以 3.2T、6.4T CPO 為主，第二階段難點從單點對位轉向多通道耦合與清潔、plasma 等前後段製程整合。
 - **精度世代**：對位精度由早期約 300 nm、1.6T 約 100 nm，到 3.2T 可能 50 nm；1.6T 為設備世代分界，400G 機台最多改到 800G。
 - **測試流程地點**：Insertion 1、2 在晶圓廠端，3 在 OSAT，4 現仍在台積電、之後應移往 OSAT；各段設備多由 NVIDIA 指定。RCP（receptacle）貼片是 Insertion 3 前段、目前最大瓶頸，詳見 [[供應鏈_光測試設備]] 與 [[技術_FAU]]。
+
+## 2026-11-30 陽明交大陳智弘：OCP／ECOC 2026 四大主題與 NVIDIA CPO 測試瓶頸
+
+來源：[[報告_陽明交大陳智弘_OCP2026分享_20261130]]（陽明交通大學陳智弘教授整理 OCP 2026 Global Summit 與 ECOC 2026 Symposium，2026-11-30；會議轉述與學者觀點，信心中）。
+
+- **四大主題**：(1) scale-up 光互連「快而窄」（400G PAM4 SerDes＋DR8／LPO／CPO，約 4 pJ/bit）vs「慢而寬」（8:1 inverse gearbox＋8×50G NRZ，約 1 pJ/bit）；(2) 封裝大戰 CPO／NPO／XPO；(3) VCSEL 復興與光纖瓶頸；(4) 量產與可靠度，四家大廠（Lumentum、Coherent、Marvell、Ciena）共識是「未來十年沒有技術革命，只有量產戰爭」，可插拔、CPO、NPO、慢而寬長期共存。
+- **CPO 已量產、賣點轉為可靠度**：Broadcom TH6（Davisson，102.4T）功耗比可插拔低 70%、可靠度高 10 倍、累積 100 萬小時無 link flap，第 4 代 CPO 2028 年；NVIDIA Spectrum-6 CPO 為 512×200G＝32 顆 3.2T 光引擎，TSMC COUPE（FinFET EIC＋SOI N65 PIC，以 SoIC 接合）、微環調變器、外部雷射，含雷射 <4 pJ/bit；Meta 24K 叢集 CPO 使訓練效率提升約 90%。
+- **XPO**：MSA 2026-03-20 成立、07-31 公布 1.0 規格、成員約 150 家；單顆 12.8T（64×200G），204.8T 交換器由 OSFP 128 顆／4U 壓到 XPO 16 顆／1U，2027Q1 量產出貨、年底放量；400G/lane 下一步與鴻海 FIT 模擬 448G 卡緣連接器（Arista、Nokia、Acacia 說法）。
+- **光纖瓶頸**：1,024 顆 XPU 單層 all-to-all 需 131,072 條光纖（Broadcom Tomahawk 7 204.8T 2026Q2 tape-out）；NVIDIA 慢而寬概念設計一顆 GPU 需 2,304 條光纖、機房約 6 萬條，NVIDIA 因光纖成本暫停該專案，並提案 26/80μm、1060nm 新光纖。Lumentum 1060nm VCSEL 在 115°C 烤箱跑 5,000 小時零失效，850nm 1,600 小時災難性失效；1060nm 8 Tb/s 陣列沿用 6 吋 GaAs 3D 感測產線、避開 InP 瓶頸。
+- **時程疊圖（講者整理）**：2026 TH6／Spectrum-6 CPO、XPO 1.0；2027 XPO 量產；2028 首批 400G SerDes 交換晶片與 Broadcom 第 4 代 CPO；2029–30 慢而寬量產窗口；2031 CPO／NPO 埠出貨超越可插拔。
+- **NVIDIA CPO 測試與產能（講者參訪二林後轉述，信心中低）**：TSMC 每月約 500 片晶圓、每片約 600 顆 3.2T 光引擎，月產約 30 萬顆（約 9,000 台交換機），準備擴到每月 1,200 萬顆，主要新需求為超大型機櫃光互連。Insertion 1 由 TSMC 以 Advantest＋FormFactor 測試（年底裝機 58 台）；Insertion 2 EIC＋PIC 雙面測試由 ficonTEC＋Teradyne 負責但速度太慢、目前多數未測；Insertion 3 ficonTEC 4 台、每台每天 500 顆（月約 6 萬顆）為瓶頸，[[2360_致茂（市）]] 為第二供應商；Insertion 4 由 [[7769_鴻勁精密（市）]]＋致茂、與交換晶片封在一起上電測試；FAU 原由 ADS Tech 供應，正認證 [[6187_萬潤（市）]] 與 MRSI（Mycronic）。
+
+![[報告_陽明交大陳智弘_OCP2026分享_20261130_p125.png]]
+
+圖說：Advantest 的 PIC／光引擎／CPO 四段測試定義，講者在下方加註各段供應商（Insertion 1 FormFactor＋Advantest、2 ficonTEC＋Teradyne、3 ficonTEC＋致茂、>3 鴻勁＋致茂），目標是在與 SoC 整合前確認光引擎良品（shift test left）。
+
+> [!warning] Insertion 3 產能與 NVIDIA 光引擎產能口徑
+> 講者稱光引擎月產 30 萬顆，但 Insertion 3 測試月產能約 6 萬顆、Insertion 2 多數未測，兩者落差顯示測試段才是現階段瓶頸；「擴至每月 1,200 萬顆」為講者轉述的準備裝機目標，未見 NVIDIA／TSMC 正式揭露，與既有券商 CPO 出貨預估不可直接相加比較。
 
 ## 相關頁面
 

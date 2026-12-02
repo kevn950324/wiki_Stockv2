@@ -281,8 +281,19 @@ SpaceX 與 Tesla、Intel 戰略合作打造全球最大晶片製造廠（Terafab
 - 作者的 Anthropic 模型（estimate，非公司指引）：SpaceX 費用占總算力與基礎設施費用由 2026 年 43.4% 降至 2027 年 15.0%，2028 年起歸零。作者對此事件判斷中性：空置與重新定價風險回到出租方。
 - 來源：[[memo_Notion_AceCamp_Anthropic退租H200與SpaceX降價_70569676_20261127]]（AceCamp 作者評論，Notion 日期 2026-11-27；原文 3 張圖表未下載，信心低至中）。跨公司時程：[[時程_Notion歷史訪談的2026-2031驗證窗口_20261113]]。
 
+## 2026-12-01 Morgan Stanley：NVIDIA Kyber Galaxy 軌道運算供應鏈
+
+![[報告_MorganStanley_KyberGalaxy太空AI供應鏈_20261201_p02.png]]
+*圖：Kyber Galaxy 軌道運算機櫃（前 10 compute＋4 NVSwitch、後 8 compute＋5 NVSwitch，中間 midplane PCB）與 compute board（4 GPU、2 CPU、16 SOCAMM、4 SSD）佈局。來源：Morgan Stanley，2026-12-01。*
+
+- NVIDIA 與 SpaceX 合作的 Kyber Galaxy 軌道資料中心機櫃：18 個 compute tray、9 個 switch tray 分置前後；compute board 取消 GPU socket（較 Cordelia 改良）。
+- 84 層 midplane PCB 取代 cable cartridge，採 M10 級 CCL，板 ASP 可達 US$5k 以上（VR200 NVL72 Bianca 板約 US$1.1k）；液冷採 OCP 2026 發表的 ZQD 快接頭。
+- MS 供應鏈調查（channel_check／中，公司未證實）：鴻海／FII 可能為 SpaceX 軌道運算系統唯一組裝夥伴，部署放量約在 2027 年底。
+- 來源：[[報告_MorganStanley_KyberGalaxy太空AI供應鏈_20261201]]。
+
 ## 來源
 
+- [[報告_MorganStanley_KyberGalaxy太空AI供應鏈_20261201]] — Morgan Stanley，2026-12-01；Kyber Galaxy 機櫃與主板佈局、受惠供應鏈。
 - [[memo_Notion_AceCamp_Anthropic退租H200與SpaceX降價_70569676_20261127]] — AceCamp 評論，Notion 日期 2026-11-27；每 GW 租金換算、合約取消窗口、作者模型中的 SpaceX 費用占比。
 
 - [[報告_兆豐_GPU租賃價格與NeoCloud融資_20261126]] — 兆豐投顧，2026-11-26；Blackwell 租價調降、Anthropic 合約條件。

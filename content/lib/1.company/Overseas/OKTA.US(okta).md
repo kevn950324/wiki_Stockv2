@@ -165,8 +165,18 @@ Oktane 的重點是 Okta 不再只在登入時授權，而是用 Agent Gateway �
 
 ---
 
+## FY3Q27 法說（國泰 Call Memo，2026-12-02）
+
+- **實績（fact／高）：** FY3Q27 營收 US$8.34 億、Non-GAAP 毛利率 82.00%、營益率 26.74%、EPS US$1.04；總 RPO 突破 US$50 億，ACV 逾 US$100 萬客戶數年增逾 20%；新產品占 bookings 逾 30%（OIG 最大），納入任一新產品的交易平均 ACV 約 +40%。
+- **大單：** 簽下公司史上前兩大合約——Fortune 100 零售業新 workforce identity 客戶（汰換地端舊系統），以及既有 Fortune 100 客戶擴約並新增 Okta for AI Agents、ISPM，ACV 約 +60%。
+- **AI 代理身分：** AI 客戶數季增逾一倍，首度拿下未以 Okta 為身分提供者的客戶；Okta for AI Agents 自 4 月 30 日上市，目前對整體業績尚不具重要性，管理層認為成為代理身分 system of record 的長期規模可能超越現有業務。Auth0 for UCP 進入 early access，並成為 Personal Agent Protocol 設計夥伴；近期納入 S&P 500。
+- **通路：** 合作夥伴來源業務成長逾 130%，夥伴參與交易規模約為直銷 4 倍，前 20 大交易皆有夥伴；AWS Marketplace 累計銷售不到兩年由 US$10 億增至 US$20 億。美國聯邦前 10 大交易占 3 筆，後量子加密法規帶動舊系統升級。
+- **財測（guidance／高）：** FY4Q27 營收年增 10–11%、cRPO 年增 12–13%、Non-GAAP 營益率 24–25%（重啟銷售產能擴充與研發投資）、FCF margin 28–30%；FY27 營收年增 11%、營益率 26%、FCF margin 30%。
+- 來源：[[活動_OktaOKTA_國泰CallMemo_20261202]]（2026-12-02；公司說法／高）。
+
 ## 來源
 
+- [[活動_OktaOKTA_國泰CallMemo_20261202]] — FY3Q27 法說（國泰，2026-12-02）：RPO 破 US$50 億、史上前兩大合約、AI 代理身分客戶倍增。
 - [[research_Zscaler_Okta_Agent防護_20261005]] — 網路搜尋（Okta 新聞稿、SiliconANGLE、Auth0），Agent 身份與 Cross App Access，2026-10-05 擷取。
 - [[research_Okta_Zscaler_Agent防護更新_20261005]] — 網路搜尋，2026-10-05 擷取：Oktane 2026 產品公告 PDF（Okta IR，2026-09）、SiliconANGLE（2026-09-22、09-28）。
 - [[research_Rubrik_Agent防護_20261005]] — 網路搜尋，2026-10-05 擷取：Rubrik Agent Identity 整合 Okta（2026-08）。

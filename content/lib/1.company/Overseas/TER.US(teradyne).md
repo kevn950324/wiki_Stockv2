@@ -107,6 +107,8 @@ flowchart LR
 - [[memo_Notion_AceCamp_CPO電光測試與耗材壽命_70560925_20260416]]（2026-04-16）
 - [[活動_高明鐵4573_技術論壇Memo_20261021]] — 高明鐵技術論壇 memo，2026-10-21（設備商口述：CPO Insertion 1 EIC／PIC tester 為 Teradyne、Advantest；Insertion 2 布局「已定」為 ficonTEC＋Teradyne 與 Advantest＋MPI 兩組；Insertion 4 handler 供應商亦列 Teradyne；thesis／中）
 
+- [[報告_陽明交大陳智弘_OCP2026分享_20261130]]（2026-11-30）
+
 ## 相關頁面
 
 - [[分析_CPO電光測試的接觸次數與合格吞吐量_20260416]]
