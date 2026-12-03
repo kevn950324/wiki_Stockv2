@@ -200,7 +200,18 @@ flowchart LR
 > [!warning] ZeroFlap 放量年度口徑並列
 > 本次國泰 memo：ZeroFlap 預期 FY4Q27 達十億美元規模、首波以 800G 為主、1.6T FY28 明顯放量；[[活動_Credo_凱基CallMemo_20261005]] 逐字稿為「FY28 下半年開始放量」。兩者並列，待官方逐字稿確認。
 
+## 2026-12-02 中信投顧首評買進（TP US$198）與 Morgan Stanley 讀後
+
+- 中信投顧首次評等「買進」，目標價 US$198（FY2028 EPS US$9.91 × 20 倍）；估 FY2027／FY2028 EPS US$6.45／9.91（estimate／中）。
+- FY2Q27：Non-GAAP EPS US$1.36（QoQ +13.3%、YoY +103.0%），優於市場預期 US$1.30；中信點名單一大客戶 xAI 大規模部署提前拉貨、占本季營收約 50%，為 800G AEC 採用最積極客戶（券商說法／中；國泰 memo 未點名）。FY1Q27 揭露四大客戶 Amazon、Microsoft、xAI、Meta 合計占 84%。
+- 產品線（中信整理）：1.6T AEC 最長 6.5 公尺、FY2027 下半年開始出貨；ZeroFlap 光模組已量產出貨；矽光子 PIC（源自 DustPhotonics）FY1Q27 首度認列；ALC 以微型發光元件陣列＋低速 NRZ 並行，最長約 30–50 公尺、每端約 12W（比同類 AEC 低約 30%）、重量輕 10 倍、MTBF 1 億小時，補 7–50 公尺缺口，FY2027 送樣、FY2028 貢獻；OmniConnect 首家客戶 Positron，FY2028 起貢獻。
+- Morgan Stanley（貿聯讀後）：三家客戶各逾 10%、其中一家約 50%；1.6T AEC 自 FY2027 末導入、FY2028 放量，客戶部署計畫含 AMD Helios 機櫃；ALC 自 FY2028 貢獻。MS 對 Credo 不評等（NC），收盤 US$117.02。
+- 來源：[[報告_中信_CredoCRDO_20261202]]（中信投顧，2026-12-02）、[[報告_MorganStanley_貿聯3665_20261202]]（Morgan Stanley，2026-12-02）。
+
 ## 來源
+
+- [[報告_中信_CredoCRDO_20261202]] — 中信投顧，2026-12-02；首次評等買進 TP US$198，AEC／ALC／ZeroFlap 產品線整理。
+- [[報告_MorganStanley_貿聯3665_20261202]] — Morgan Stanley，2026-12-02；Credo FY2Q27 對貿聯讀後。
 
 - [[活動_CredoCRDO_國泰CallMemo_20261202]] — FY2Q27 法說（國泰，2026-12-02）：營收 US$5.402 億、FY3Q27 財測、ZeroFlap／ALC／OmniConnect 節點。
 - [[活動_貿聯3665_3Q26會後_日期待確認]] — 3Q26 會後筆記，2026-11-18 收錄，Credo ALC 打樣與量產估計。

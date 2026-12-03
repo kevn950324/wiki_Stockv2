@@ -107,7 +107,19 @@ Salesforce（CRM.US）是全球最大的 CRM（客戶關係管理）SaaS 廠商�
 - Agentic 使用量季增約 6 倍、Slackbot 用戶季增 150% 為管理層指標；Claudeforce／AIforce 預計 9 月推出，仍屬產品展望。
 - 來源：[[活動_Salesforce_FY2027Q2法說_20260826]]。
 
+## FY3Q27 法說（國泰 Call Memo，2026-12-02）
+
+- **實績（fact／高）：** 3QFY27 營收 US$116 億（YoY +13%）、訂閱及支援 US$111 億（+14%），cRPO US$336 億（固定匯率 YoY +15%，高於財測 1ppt）；Non-GAAP／GAAP 營益率 36.4%／22.8%；FCF US$15 億；完成 US$250 億加速回購，流通股數累計減少約 14%。新增訂單逾 US$100 萬客戶數 YoY +27%、逾 US$1,000 萬達 8 家（YoY +167%）。
+- **AI 指標：** AI 產品訂單 YoY +180%、Flex Credits 用量 QoQ 近 +150%；Headless 平台 MCP 呼叫量 2QFY27 增 6 倍、3QFY27 再增 6 倍；Slackbot 月活逾 200 萬（QoQ +75%）、Slack 新增客戶 YoY +41%；Max 方案滲透率 4.4% → 5.7%，升級原因約 80% 為員工生產力、約 60% 涉及產品整合採購；AWS Marketplace 累計銷售逾 US$80 億。
+- **三大主軸與產品：** AI CRM、Agentic Infrastructure（Headless、Guardian、MuleSoft Agent Fabric）、Salesforce Intelligence（專用模型、Mission Force Foundry 主權 AI）。與 [[OpenAI（未）]] 推出 ChatGPT Force、與 [[MSFT.US(microsoft)]] 推 Copilot Force、與 [[AMZN.US(amazon)]] 推 Quick Force；Claude Force（[[Anthropic（未）]]）Beta 客戶逾 2,600 家（含 [[CRWD.US(crowdstrike)]]）。[[META.US(meta)]] 3QFY27 以 Slack 為標準協作平台。
+- **併購：** Intercom Fin（導入 16 天、處理 100% 客服網站流量、解決率 76%）、同意收購 Cresta（AI 語音）與 Braze（個人化行銷）、Qualified（Piper，原持股約 10%）、Listen Labs、完成 Rune Technologies；Informatica 整合後部分季度成長達原先 2–3 倍。
+- **定價轉向：** 個人 Agent 使用既有訂閱額度、超額升級 Max；跨企業工作流程 Agent 以 Flex Credits 依完成工作量計價，cRPO 未必完整反映用量型收入。
+- **財測（guidance／高）：** FY27 營收上修至 US$462.5–464 億（中位數名目上修 US$0.75 億、固定匯率 US$1.75 億，已含新增約 US$1 億匯率不利）、訂閱及支援 YoY 略高於 12%、Non-GAAP 營益率 34.3%、GAAP 20%；4QFY27 cRPO 固定匯率 YoY 約 10%（Informatica 基期約 4ppts、匯率不利約 US$3 億）。FY28 新增約 US$2.5–3 億匯率不利；FY28 營收進入 US$500 多億規模，FY30 目標 US$630 億不變；2027 年 2 月約 US$20 億合約到期可續約（約 US$12 億集中於前 15 天）。
+- 來源：[[活動_SalesforceCRM_國泰CallMemo_20261202]]（國泰證期，2026-12-02；公司說法／高）。
+
 ## 來源
+
+- [[活動_SalesforceCRM_國泰CallMemo_20261202]]（國泰證期 call memo，2026-12-02；FY3Q27、FY27 營收財測 US$462.5–464 億、AI Force 與用量計價）
 
 - [[報告_中信證券_Salesforce_20250618]]（中信，2025-06-18；OW TP $296.6，FY1Q26 財報回顧）
 

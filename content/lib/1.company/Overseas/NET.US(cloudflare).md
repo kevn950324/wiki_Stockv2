@@ -10,7 +10,7 @@ tags:
   - 環節/基礎建設
   - 主題/SASE
   - 主題/AI基礎建設
-updated: 2026-11-13
+updated: 2026-12-03
 aliases:
   - Cloudflare
   - NET
@@ -97,7 +97,16 @@ Truist（2026-06-08）的 Agentic Security Stack 中，NET 是「AI Gateway & Ed
 
 既有競爭關係仍以[[ZS.US(zscaler)]]、[[PANW.US(palo alto networks)]]等平台為比較；內部AI程式碼審查與token優化不視為已新增付費產品。來源漏洞與模型名稱未有一致識別，不據此提供修補或產品規格。驗證與反證見[[分析_零信任與WAF需求到付費轉換_20261104]]、[[技術_SASE]]。
 
+## 2026-11-30 SemiAnalysis：RSA 傳聞與憑證遷移
+
+- SemiAnalysis 引用 Cloudflare 統計：新簽發 TLS 憑證約 **40%** 仍使用 RSA（fact，經 SemiAnalysis 轉述）。
+- 市場傳聞 RSA-2048 與 NIST PQC 標準 ML-KEM／ML-DSA 可能被 AI 輔助的數學結果削弱（rumor，待驗證）。若成真，TLS 憑證、DNSSEC、DKIM 需在短期內更換，路徑為 RSA → ECC → PQC。
+- 投資含義（本頁判讀，低～中信心）：Cloudflare 作為大規模 TLS 終端與 DNS 業者，可承接憑證與加密遷移的流量和服務，WAF 也受 PHP2Shell 類漏洞的緊急修補需求帶動；但倉促遷移造成當機或錯誤設定，也是邊緣平台的營運風險。
+- 來源：[[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]]；框架見 [[分析_AI驅動資安支出2026]]。
+
 ## 來源
+
+- [[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]] — SemiAnalysis 電子報，2026-11-30；新 TLS 憑證約 40% 為 RSA、RSA／PQC 傳聞與遷移風險。
 
 - [[memo_Notion_AceCamp_匿名_Agent資安零信任與用量收費_70569192_20261114]] — 2026-11-14（Notion 日期），資安產業專家比較。多雲邊緣防護與實際合約消耗仍待驗證。判讀見 [[分析_AI商業化從交付到變現的五項檢查_20261118]]。
 

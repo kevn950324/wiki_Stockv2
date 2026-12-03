@@ -9,7 +9,7 @@ tags:
   - 產業/雲端運算
   - 主題/AI平台
   - 環節/雲端服務
-updated: 2026-12-01
+updated: 2026-12-03
 aliases:
   - Microsoft
   - 微軟
@@ -91,6 +91,12 @@ Microsoft 以 Azure、Microsoft 365、Copilot、Windows、企業資安與開發�
 - AI 雲端平台與企業應用層；與 GPU、伺服器、資料中心及資安供應鏈相連。
 
 ## 近期營運與研究更新
+
+### 2026-11-30 SemiAnalysis：agent-framework 套件投毒與 M365 當機
+
+- 2026 年 11 月，Microsoft agent-framework 套件（每月約 19.5 萬次下載）有兩個版本被植入在 Python 啟動時執行的憑證竊取程式，手法與 LiteLLM 兩次被入侵相同；SemiAnalysis 同期列出 Microsoft 365 全球當機（fact，經 SemiAnalysis 轉述，未見官方細節）。
+- 含義：開源 agent 套件成為 API key 與雲端憑證的竊取入口；供應鏈安全與套件簽章是 Microsoft agent 平台推廣的風險項。若 RSA code signing 受影響（rumor），Windows／更新簽章也需遷移。
+- 來源：[[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]]；框架見 [[分析_AI驅動資安支出2026]]。
 
 ### 2026-11-17 BofA 信用研究：唯一 AAA，但發債仍可觀
 
@@ -216,6 +222,7 @@ Maia 2027E 約120萬顆（p2／15），Cobalt 2026E 24萬、2027E p2／15 20萬�
 
 ## 來源
 
+- [[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]] — SemiAnalysis 電子報，2026-11-30；agent-framework 套件投毒、M365 全球當機（轉述）。
 - [[報告_BofA_超大型雲端業者債務供給與資本支出_20261117]] — BofA 信用研究，2026-11-17；Marketweight、資本支出與 FCF 財測、至 2028 年發債 US$100bn。
 - [[報告_WilliamBlair_Anthropic首次覆蓋_20261119]] — William Blair，2026-11-19；Anthropic Class N 私募 Microsoft US$1bn。
 - [[memo_Notion_AceCamp_Microsoft_FY27資本支出與Maia300_70569696_20261127]] — Azure 調研（三），Notion 日期 2026-11-27；FY27 capex、晶片配比、Maia 300 時程、365 Copilot 門檻。匿名專家，低至中。
@@ -305,6 +312,10 @@ Maia 2027E 約120萬顆（p2／15），Cobalt 2026E 24萬、2027E p2／15 20萬�
 - [[報告_ShentonResearch_Anthropic上市前首評_20261027]]（2026-10-27）
 
 - [[報告_中信投顧_華碩2357_20261202]]（2026-12-02）
+
+- [[報告_中信_CredoCRDO_20261202]]（2026-12-02）
+
+- [[活動_SalesforceCRM_國泰CallMemo_20261202]]（2026-12-02）
 
 ## 相關頁面
 

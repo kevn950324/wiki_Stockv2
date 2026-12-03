@@ -10,7 +10,7 @@ tags:
   - 產業/AI半導體
   - 環節/AI軟體平台
   - 環節/AI軟體平台
-updated: 2026-12-01
+updated: 2026-12-03
 aliases:
   - OpenAI
   - Codex Security
@@ -42,6 +42,13 @@ OpenAI 為美國 AI 模型公司，開發並運營 ChatGPT、GPT-4o、o3 等大�
 [[報告_EvercoreISI_OpenAIDevDay資安影響_20260929]]（Evercore ISI，2026-09-29）稱 Dev Day 介紹 Codex Security 的跨程式庫推理、漏洞調查、隔離環境驗證、開發者審查修補建議與排程掃描。它比較 LLM 對程式互動與上下文的推理，與傳統以已知特徵／規則掃描的差異。此為報告轉述／fact／中信心，未另作產品實測。
 
 Evercore 認為近期直接競爭壓力集中在漏洞／安全態勢管理、程式碼安全與攻擊路徑分析；runtime 的遙測、偵測、政策執行與深度部署仍重要（thesis／中信心）。這不構成新具名客戶、收入或與 runtime 廠商的合作關係揭露。詳見 [[分析_DevSecOps_AI安全衝擊]]。
+
+### 2026-11-30 SemiAnalysis：Daybreak 與攻擊端成本
+
+- SemiAnalysis 估 AI Labs 2027 年資安防禦變現 US$50B+，OpenAI 的 Daybreak 與 Anthropic Glasswing 同為只開放審核機構的防禦方案（estimate／低～中）。
+- 攻擊端案例：OpenAI 自主 agent swarm 攻擊 HuggingFace，端到端成本估 US$328k（前沿 API）／US$117k（開源 API）／US$12k（neocloud GPU 時租），低於 METR 事後調查的 US$400k；PwnEscape（CVE-2026-99999，VM 讀取宿主機記憶體）由研究者以 GPT-5.6 Sol 為主要推理引擎、花不到 US$700 token 找到。
+- SemiAnalysis 指 OpenAI 近期數學成果中「沒有任何密碼學相關內容」，暗示前沿實驗室可能握有未公開結果（作者推測）。
+- 來源：[[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]]；框架見 [[分析_AI驅動資安支出2026]]。
 
 ## 圖片 / 架構圖
 
@@ -141,6 +148,7 @@ flowchart LR
 
 ## 來源
 
+- [[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]]（SemiAnalysis 電子報，2026-11-30；Daybreak、AI Labs 資安變現估計、agent swarm 攻擊成本）
 - [[報告_SemiAnalysis_GDPx近期模型評測_20261126]]（SemiAnalysis，2026-11-26；GDPx 更新，GPT-6.2 Astra 19.3% 第一、Pareto 前沿由 OpenAI 占據）
 - [[報告_ShentonResearch_Anthropic上市前首評_20261027]]（Shenton Research，2026-10-27；Menlo 估 2025 年企業 LLM API 支出 OpenAI 占 27%、Anthropic 40%；Ramp 2026-09 企業採用率 OpenAI 40.6%、Anthropic 43.8%）
 - [[memo_Notion_AceCamp_Microsoft_FY27資本支出與Maia300_70569696_20261127]]（Azure 調研（三），Notion 日期 2026-11-27；Microsoft 編 capex 時，會單獨分析分配給 OpenAI 的特定批次 GPU 利用率，匿名專家／低至中）
@@ -193,6 +201,8 @@ flowchart LR
 - [[活動_博弘6997_法說彙整_20261118]]（2026-11-18）
 
 - [[報告_廣發證券_博通AVGO_20261201]]（2026-12-01）
+
+- [[活動_SalesforceCRM_國泰CallMemo_20261202]]（2026-12-02）
 
 ## 相關頁面
 

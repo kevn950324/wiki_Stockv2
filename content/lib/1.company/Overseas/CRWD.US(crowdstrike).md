@@ -9,7 +9,7 @@ tags:
   - 產業/資安
   - 環節/SaaS平台
   - 主題/AI驅動資安
-updated: 2026-11-10
+updated: 2026-12-03
 aliases:
   - CrowdStrike
   - CRWD
@@ -157,6 +157,13 @@ CRWD 的主張是「端點是 AI agent 推理、規劃與執行的地方」，�
 - 意義（事實層）：CRWD 的 agent 產品從「防護」延伸到「可觀測性」，與 [[DDOG.US(datadog)]] 等可觀測性廠商的邊界開始重疊。
 - 來源：[[research_產業合作技術發表_2026-11-10_2]]（CrowdStrike 新聞稿，fact）。
 
+## 2026-11-30 SemiAnalysis：CVE 暴增與 AI Labs 直接切入資安預算
+
+- **需求面**：NVD 每月 CVE 自 2026-01 至 10 月成長 4 倍、CVSS ≥ 9.0 成長 2.6 倍，2026 年累計破 10 萬件；PHP2Shell 等新漏洞迫使政府與大型機構緊急修補（fact，SemiAnalysis 整理）。CrowdStrike 對 PHP2Shell 的評估被引用為「尚未見完整武器化 exploit」。
+- **競合面**：SemiAnalysis 估 AI Labs 2027 年資安防禦變現 US$50B+，並稱為純增量（estimate／低～中）。若部分預算實際由傳統資安廠商移轉，對 CRWD 屬競爭壓力；CRWD 以 Glasswing 創始成員、QuiltWorks 與 Claude Cowork 整合站在 Labs 合作端，較可能分到修補與 runtime 執行的工作。
+- **新瓶頸**：SemiAnalysis 認為找漏洞已非瓶頸，變更管理與快速 rollback 才是；這與 CRWD 2024 年更新事故的歷史風險直接相關，客戶對大規模推送修補的容錯度是觀察點（本頁判讀）。
+- 來源：[[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]]；框架見 [[分析_AI驅動資安支出2026]]。
+
 ## 相關公司
 
 | 關係 | 公司 | 備註 |
@@ -205,6 +212,7 @@ gantt
 
 ## 來源
 
+- [[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]] — SemiAnalysis 電子報，2026-11-30；CVE 4 倍、AI Labs 資安變現 US$50B+（2027E）、CrowdStrike 對 PHP2Shell 武器化程度的評估。
 - [[memo_Notion_AceCamp_匿名_Agent資安零信任與用量收費_70569192_20261114]] — 2026-11-14（Notion 日期），資安產業專家比較。端點業務與 Agent 身分及邊緣安全分開追蹤。判讀見 [[分析_AI商業化從交付到變現的五項檢查_20261118]]。
 
 - [[research_產業合作技術發表_2026-11-10_2]] — CrowdStrike 新聞稿官方彙整，2026-11-03；Claude Cowork 整合 Falcon Guardian、收購 Fiddler（Falcon Observe）。
@@ -237,6 +245,8 @@ gantt
 - [[memo_國泰證期_晨會日月光台達電譜瑞廣達AMZN_INTC_20261030]]（2026-10-30）
 
 - [[活動_OktaOKTA_國泰CallMemo_20261202]]（2026-12-02）
+
+- [[活動_SalesforceCRM_國泰CallMemo_20261202]]（2026-12-02）
 
 ## 相關頁面
 

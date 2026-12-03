@@ -1,8 +1,8 @@
 ---
 title: "Anthropic（未）"
-ticker: 未上市
+ticker: "ANT"
 market: US
-exchange: 未上市（IPO 籌備中）
+exchange: NASDAQ
 sector: AI模型 / AI Lab
 tags:
   - 公司/Anthropic
@@ -10,9 +10,10 @@ tags:
   - 環節/AI推理
   - 環節/AI訓練
   - 環節/API服務
-maturity: private
-updated: 2026-12-02
+maturity: public
+updated: 2026-12-03
 aliases:
+  - ANT
   - Anthropic
   - Claude
   - Anthropic PBC
@@ -45,7 +46,7 @@ related_companies:
 | 總部 | 美國舊金山 |
 | 創辦人 | Dario Amodei（CEO）、Daniela Amodei（President） |
 | 主要產品 | Claude 系列 AI 模型、Claude Code、Claude API |
-| IPO 狀態 | 2026-06-01 機密申報（Confidential S-1 filing）；2026-11-19 於 Nasdaq 掛牌（ANT），發行價 US$83 |
+| IPO 狀態 | 2026-06-01 機密申報（DRS）；2026-11-18 定價 US$83、2026-11-19 Nasdaq 掛牌（ANT，CIK: `0002130357`）、2026-11-20 交割完成（公開發行 11.27 億股含 1.47 億股綠鞋＋同期私募 US$26bn，合計毛募資約 US$119.5bn）；首份 FY2026 10-K 預計 2027 年初申報 |
 
 Anthropic 是美國 AI 安全公司，旗下 **Claude** 模型系列為主力產品。2026 年上半年 **Claude Code** 爆發性成長（佔 GitHub 總 commit 數達 7.3%），驅動 ARR 從 2025 年底 $9B 快速攀升至 2026 年 7 月逾 **$60B**，是全球 B2B AI 服務最高成長速度之一。
 
@@ -199,6 +200,14 @@ SemiAnalysis 調查 >50 家企業（Databricks AI Summit，2026-06）：
 
 ## 近期營運與研究更新
 
+### 2026-11-30 SemiAnalysis：資安變現與潛在密碼學揭露
+
+- **資安營收**：SemiAnalysis 估 AI Labs 2027 年資安防禦變現 **US$50B+**，前沿實驗室已與 Fortune 500／G2000 簽多筆 8～9 位數美元合約，並稱資安是下一段 ARR 的純增量動能（estimate／低～中；方法論在付費筆記，未拆分各家）。
+- **潛在重大揭露（rumor）**：Steve Weis 以 Claude 在 2k H100 分解 RSA-896；7 月 Anthropic 披露 Claude 協助找到 PQC 候選簽章 HAWK 弱點。MIT Lattice Frontier Workshop 11/17「Understanding the Anthropic results」場次 11/29 改名，出席者成立 CIRG 並預告聲明。SemiAnalysis 推測 Anthropic 依 Nasdaq Rule 5250(b)(1) 與加州 TFAIA 重大安全事件通報義務，正準備上市後第一次重大揭露；RSA-2048／ML-KEM／ML-DSA 是否受影響仍為傳聞。
+- **反蒸餾與 API key 黑市**：Anthropic 9 月威脅報告稱竊取 AI key 已成多個犯罪集團的唯一目標；8 月底後新帳號的 chain of thought 加密，使舊帳號 key 更值錢。OpenCode、Railway 的 key 外洩與 Cursor 市集被放惡意 Claude Code 擴充（10/29，最多 5,000 人）都與此相關。
+- 投資含義：資安是 Mythos／Glasswing 之後第一個完整企業預算週期的 ARR 上行選項；若密碼學結果屬實，同時帶來需求與監管／聲譽風險。詳見 [[分析_AI驅動資安支出2026]]。
+- 來源：[[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]]（SemiAnalysis，2026-11-30）。
+
 ### 2026-12-02 元大投顧：S-1 算力承諾與無資金缺口門檻
 
 - 元大整理 S-1：算力承諾合計約 **US$9,009 億**，2030 年底前累計付款 US$4,516 億；以 4Q26 ARR 起算，營收年複合成長 24.9% 即無資金缺口，嚴苛參數（以 2026 年營收估計值推算）需 37.4%；逾 80% 的 3Q26 營收來自前六個月內推出的模型版本（estimate／中）。
@@ -351,7 +360,62 @@ SemiAnalysis 調查 >50 家企業（Databricks AI Summit，2026-06）：
 > [!warning] GDPx 排名變化
 > 11-01 首發時 [[memo_SemiAnalysis_GDPx前沿模型能力基準_20261101]] 稱 Opus 5.5 為最佳全能模型（12%）；11-26 更新後 GPT-6.2 Astra 與 Fable 5.2 超越 Opus 5.5。兩者為不同時點的排行榜，不是衝突。
 
+## 2026-11-18～12-01 SEC 官方一手申報（424B4／8-K／S-1MEF／Form 3&4）
+
+> 本節全數取自 SEC EDGAR（CIK `0002130357`）官方一手申報文件，claim 類型為 `fact／高信心`。目前尚未申報 Form 10-K／10-Q（FYE 12/31，首份 FY2026 10-K 預計 2027 年初申報）。
+
+### 1. 最終 IPO 條件、交割與募資淨額（424B4／S-1MEF／8-K）
+
+- **S-1MEF 追加註冊（2026-11-18）**：依 Rule 462(b) 追加註冊 178,250,000 股 Class A（含 23,250,000 股選擇權股），每股 US$83.00，對應追加額度 US$14.795bn（原 S-1 註冊額度 US$74.003bn）。來源：[[報告_SEC_Anthropic_S1MEF追加發行註冊_20261118]]。
+- **IPO 交割完成（2026-11-20，8-K Item 8.01）**：公開發行共 **1,127,000,000 股** Class A（公司發行 1,103,351,354 股、老股出售 23,648,646 股，含承銷商全額行使 147,000,000 股超額配售權），發行價 **US$83.00**（承銷商買進價 US$82.43878，綠鞋無承銷折讓）。
+- **同期策略私募（2026-11-20，8-K Item 3.02）**：以 US$83.00 發行 **313,253,007 股** Class N 無表決權普通股，募資約 **US$26.0bn**（無承銷費），認購方為 [[AMD.US(amd)]]、[[AVGO.US(broadcom)]]、[[GOOGL.US(alphabet)]]、[[MU.US(micron)]]、[[MSFT.US(microsoft)]]、[[NVDA.US(nvidia)]]、[[2330_台積電（市）]]（TSMC Partners）。
+- **總募資與淨所得**：IPO（含老股）加同期私募合計毛募資約 **US$119.5bn**；424B4 估計公司淨所得約 **US$117.0bn**（綠鞋全額行使口徑；未行使為 US$104.8bn）。
+- **發行後流通股數（424B4，綠鞋全額行使後）**：Class A 7,730,103,996 股、Class N 5,636,538,278 股、Class T 1 股、Class F 1 股、Class E 0 股，合計 **13,366,642,276 股**。另 11-19 申報 Form S-8 員工股權激勵註冊額度約 US$309.55bn 及 S-8 Resale 約 US$10.12bn。
+
+### 2. 424B4 官方合併財務摘要（單位：百萬美元，除每股金額外）
+
+| 項目 | FY2023 | FY2024 | FY2025 | 9M2025 | 9M2026 |
+|------|--------|--------|--------|--------|--------|
+| 營收（Revenue） | 41 | 386 | 4,585 | 2,545 | 33,242 |
+| 算力與基礎設施費用 | 433 | 2,522 | 7,326 | 4,381 | 18,808 |
+| 人事費用 | 95 | 454 | 1,839 | 1,027 | 4,863 |
+| 銷售、行銷與合作夥伴費用 | 2 | 43 | 568 | 322 | 5,529 |
+| 其他營業與管理費用（FY25 另含 Bartz 和解 1,500） | 62 | 347 | 2,912 | 2,039 | 5,302 |
+| GAAP 營業利益（虧損） | (551) | (2,980) | (8,060) | (5,224) | (1,260) |
+| 可轉債／衍生負債／SAFE 公允價值變動 | (1,045) | (5,434) | (34,308) | (20,107) | (94,324) |
+| GAAP 淨利（損） | (1,531) | (8,309) | (41,965) | (25,107) | (104,039) |
+| **Adjusted Operating Income（Non-GAAP）** | (522) | (2,788) | (4,854) | (3,133) | **4,081** |
+| **Adjusted Operating Margin** | (1,273)% | (722)% | (106)% | (123)% | **12%** |
+| **Adjusted Net Income（Non-GAAP）** | (457) | (2,683) | (4,455) | (2,911) | **5,591** |
+
+- **營運現金流與 RPO（424B4）**：9M2026 營業現金流入 **US$6.6bn**；截至 2026-09-30 剩餘履約義務（RPO）為 **US$13.8bn**（約 75% 預計於未來 12 個月認列）。來源：[[報告_SEC_Anthropic_424B4最終招股書_20261119]]。
+
+### 3. 公司治理、章程與股東協議重點（2026-11-25 8-K Exhibits 3.1／3.2／10.1）
+
+- **Class F 超級表決權與日落條款**：2026-11-20 以 US$7.00 向 `Anthropic Founders, LLC` 發行 1 股 Class F，享有一般股東會 **50.1%** 表決權（不含 Class T 董事選舉）。若 Founder LLC 連續 90 日少於 3 名合格成員（Membership Triggering Event），於其後 450 日觸發 Class F 日落（Class F Sunset Time），屆時董事會轉為三年分期改選制（Class I/II/III），章程重要條款修訂門檻由過半數升至 66 2/3%。
+- **Class T 與 LTBT（Long-Term Benefit Trust）**：持 1 股 Class T，可單獨選任與罷免董事會最小多數席次（Class T Directors），並指定 **Chris Liddell** 為首任 Specified Class T Director（Exhibit 10.1 Section 2.8）。公司進行清算事件或移轉超過董事會門檻之高能力 AI 模型控制權前，須提前至少 5 日書面通知 Trust（Section 3.6）。
+- **Class E 員工投票股**：公司須於 **2027-03-31 前**完成 Class E 發行與贖回文件（Exhibit 10.1 Section 4.1）。
+- **2027 年首屆股東會提案窗口**：依修訂後公司細則（Exhibit 3.2 Section 2.4），股東提案與董事提名通知須於 **2027-02-01 至 2027-03-03** 間送達。
+- **Reg FD 官方揭露管道（8-K Item 7.01）**：SEC EDGAR、`investors.anthropic.com`、`www.anthropic.com` 官方部落格與新聞稿、X（`@AnthropicAI`、`@ClaudeAI`、`@DarioAmodei`）、LinkedIn 等。來源：[[報告_SEC_Anthropic_8K交割與治理章程_20261125]]。
+
+### 4. 上市後內部人交易（Form 3／Form 4，截至 2026-12-01）
+
+| 申報日 | 交易日 | 姓名（職稱） | 交易摘要（SEC Form 4） |
+|--------|--------|--------------|------------------------|
+| 2026-12-01 | 2026-11-27 | Krishna Rao（CFO） | 行使選擇權買進 83 萬股 @ US$1.299；公開出售 56.4 萬股 @ US$90.0016、26.6 萬股 @ US$91.8702 |
+| 2026-11-23 | 2026-11-20 | Christopher P. Liddell（Director） | 以 IPO 價 US$83.00 買進 60,240 股（約 US$5.0M） |
+| 2026-11-23 | 2026-11-20 | Vasant Narasimhan（Director） | 16,977 股 Series H-1 特別股轉換為 169,770 股普通股 |
+| 2026-11-23 | 2026-11-19 | Dario Amodei（CEO）／Daniela Amodei（President） | IPO 各出售 3,378,378 股 @ US$83.00（各約 US$280.4M），另分別扣稅 345,011 股／417,278 股 |
+
+來源：[[memo_SEC_Anthropic_IPO公開申報全集與內部人交易_20261203]]。
+
 ## 來源
+
+- [[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]] — SemiAnalysis 電子報，2026-11-30；AI Labs 資安變現 US$50B+（2027E）、RSA／PQC 揭露傳聞、反蒸餾與 API key 黑市（estimate／rumor，中低信心）。
+- [[報告_SEC_Anthropic_424B4最終招股書_20261119]] — SEC EDGAR，2026-11-19；最終版 IPO 招股說明書（官方損益表、Non-GAAP、現金流、RPO、流通股數與淨募資額，fact／高）。
+- [[報告_SEC_Anthropic_8K交割與治理章程_20261125]] — SEC EDGAR，2026-11-25；IPO 交割完成、US$26bn Class N 策略私募、Class F 發行、修訂後公司章程／細則／股東協議與 Reg FD 管道（fact／高）。
+- [[報告_SEC_Anthropic_S1MEF追加發行註冊_20261118]] — SEC EDGAR，2026-11-18；Rule 462(b) 追加發行 1.7825 億股（US$14.795bn）註冊聲明與會計師／律師意見書（fact／高）。
+- [[memo_SEC_Anthropic_IPO公開申報全集與內部人交易_20261203]] — SEC EDGAR（CIK 0002130357），2026-12-03；全部 38 份公開申報清冊、FWP 定價條款表、S-8 註冊額度與 Form 3／Form 4 內部人交易明細（fact／高）。
 
 - [[報告_ShentonResearch_Anthropic上市前首評_20261027]] — Shenton Research，2026-10-27；上市前首評：營收結構、Menlo／Ramp 市占、算力承諾 US$265.6bn＋US$321.4bn、Series H 與股權。
 - [[報告_WilliamBlair_Anthropic首次覆蓋_20261119]] — William Blair，2026-11-19；Outperform、合理價 US$130–150、發行條件、十年財測與資本支出。
@@ -437,6 +501,8 @@ SemiAnalysis 調查 >50 家企業（Databricks AI Summit，2026-06）：
 
 - [[報告_元大投顧_2027經濟與市場展望_20261202]]（2026-12-02）
 
+- [[活動_SalesforceCRM_國泰CallMemo_20261202]]（2026-12-02）
+
 ## 相關頁面
 
 - [[分析_AI驅動資安支出2026]]
@@ -474,7 +540,10 @@ Akamai（AKAM，未建頁）於2026-09-24公告與Anthropic擴大合作，提供
 |---|---|---|---|---|
 | 2026-09-24 | Akamai公告擴大Anthropic CPU基建合作 | 合作 | ⭐⭐⭐ | fact／高信心；追蹤後續服務交付，不推導GPU卡數 |
 
-| 2026-11 中旬 | Nasdaq 掛牌（代號 ANT，市場消息） | IPO | ⭐⭐⭐ | [[memo_大叔美股筆記_AnthropicS1七大重點_20261027]] |
+| 2026-11-19～20 | Nasdaq 掛牌（ANT，發行價 US$83）與交割完成（含綠鞋＋US$26bn 私募共 US$119.5bn） | IPO | ⭐⭐⭐ | [[報告_SEC_Anthropic_8K交割與治理章程_20261125]] |
+| 2027-02-01～03-03 | 2027 年度股東會股東提案與董事提名通知窗口 | 治理 | ⭐⭐ | 依 8-K Exhibit 3.2 Bylaws Section 2.4 |
+| 2027 年初 | 首份年度報告 FY2026 Form 10-K 預計申報 | 財報 | ⭐⭐⭐ | 上市後首份完整 10-K（FYE 12/31） |
+| 2027-03-31 前 | 完成 Class E 員工投票股發行與贖回文件 | 治理 | ⭐ | 依 8-K Exhibit 10.1 Stockholders' Agreement Section 4.1 |
 跨公司追蹤：[[時程_2026-2027高速互連與分散式算力]]。
 
 ## 2026-10-19 自有 ASIC 專案（券商調查）
