@@ -14,6 +14,14 @@ updated: 2026-12-03
 aliases:
   - OpenAI
   - Codex Security
+  - ChatGPT
+  - ChatGPT Go
+  - Dots
+  - Daybreak Red
+  - Daybreak Blue
+  - Business Agents
+  - Jalapeño
+  - Sarah Friar
 related_companies:
   - "[[GOOGL.US(alphabet)]]"
   - "[[CBRS.US(cerebras)]]"
@@ -36,6 +44,46 @@ OpenAI 為美國 AI 模型公司，開發並運營 ChatGPT、GPT-4o、o3 等大�
 - **算力採購**：Stargate 計畫（與 Microsoft、SoftBank）；向 Cerebras 採購推理算力
 - **供應鏈地位**：AI 推理算力需求方，驅動 NVIDIA GPU、Cerebras WSE 等需求
 - **資料來源**：報告_MS_Cerebras_CBRS_初始覆蓋_20260608（2026-06-08）；公開揭露
+
+## 2026-12-03 UBS 科技大會：CFO Sarah Friar 爐邊對談
+
+來源：[[活動_OpenAI_UBS科技大會CFO爐邊對談_20261203]]（使用者提供 Word memo，含英文語音逐字稿；主持人為 UBS 分析師 Carl）。數字都是 CFO 口述，未經財報或官方新聞稿核對，判讀為 company claim／中信心。逐字稿止於 31:34，融資題沒有講完。
+
+### 營運數字（CFO 口述）
+
+| 指標 | 數值 | 類型／信心 | 備註 |
+|---|---|---|---|
+| Q3 2026 核心營收成長 | 年增約 70% | fact（口述）／中 | 與野村轉述 CNBC「Q3 成長 77%（run-rate）」口徑不同，見下方 warning |
+| 年化營收 run-rate | 約 US$500 億 | fact（口述）／中 | 與本頁野村段「9 月 run-rate 約 US$500 億」一致 |
+| 企業營收成長 | 季增約 100% | fact（口述）／中 | 原話稱營收在消費者與組織間「大致各半」；memo 摘要寫成企業約占 50% |
+| ChatGPT 週活躍用戶 | 12 億，Q3 新增 2 億 | fact（口述）／中 | 美國用戶僅約 10%；約 90% 為免費用戶 |
+| 高頻用例 | 健康約 3 億人／週、個人理財約 2.5 億人／週 | fact（口述）／中 | 旅遊剛起步 |
+| 廣告 ARR | 2026-03～04 alpha；8 月 US$10 億（約 200 天）；約 3 個月後 US$20 億 | fact（口述）／中 | 約 10 萬廣告主、近 90 國上線 |
+| 資產負債表 | 約 US$1,300 億 | fact（口述）／中 | 2026-03 募資 US$1,220 億＋近 6 週一輪較小的機會型募資 |
+| 研究自動化 | 每 1 人工日對應 8 個 agent 工作日；前 10% 研究員同時跑 32 個以上 agent | fact（口述）／中 | 公司內部指標 |
+
+### 三支成長柱與廣告
+
+1. **Coding（Codex）**：CFO 承認 2026 年初在 coding 落後，Code Red 後靠 Codex 追回，帶動企業營收季增約 100%。業務從 API 為主轉向應用層。她認為 coding 仍很早期：引用 Anthropic 路演，滲透最深的客戶約 1% opex 花在 Anthropic，平均約 0.1%；一家北美大型企業拉出儀表板後發現 40% 工程師幾乎不用 token。Gartner coding TAM 由兩三年前約 US$240 億升至 US$360 億，她以此說明 TAM 常被低估（thesis／中）。
+2. **資安**：已是 coding 之後第二大用例，過去 4～6 週變成打進企業的楔子。產品分 Daybreak Red（最強模型、門檻高）與 Daybreak Blue（盡量交到資安廠商手上），並與 100 家以上生態系公司合作。詳見 [[分析_AI驅動資安支出2026]]。
+3. **虛擬同事 Dots**：大會當天開放給全部約 1 億付費訂閱戶（Plus 以上），英美先上線，目標推到全部 12 億用戶。先做企業端，因為任務價值高、隱私與對齊要先做對；消費端電商場景需先取得 Walmart 等夥伴信任（Walmart 無公司頁）。
+- **廣告**：約兩週前推出給中小企業的 Business Agents，類似 Facebook Pages。廣告用來負擔免費用戶成本，CFO 稱對毛利率是明顯順風；holdout 測試顯示對日活和週活零影響。含廣告的 Go 訂閱方案是今年超預期的上行。
+- **B2B2C**：UnitedHealth Group 等 B2C 企業想透過 ChatGPT 接觸自己的客戶（UNH 無公司頁）。
+
+### 模型分層與算力
+
+- 模型由低到高為 Luna → Terra → Sol → 前沿。CFO 引用 SemiAnalysis（對方沒用 OpenAI harness）稱 Luna 比同級開源／中國模型更具成本效益；Sol 服務成本比最接近的 Anthropic 模型低約 68%（company claim／低～中，未見第三方同口徑驗證）。
+- Astra 6 於 9 月推出；Astra 6-2 在 Humanity's Last Exam 多 5.1 分，服務成本低約三分之一。本頁 SemiAnalysis 段的命名為 GPT-6.2 Astra。
+- 自研推論晶片 Jalapeño 預計 2027 年底前實際跑推論。[[AVGO.US(broadcom)]] 頁記錄廣發估 1Q27 量產、Broadcom 稱 FY2027 約 1.3GW，CFO 說的是「開始服務推論」，與量產時點不同，並列保留。
+- CFO 認為 Jevons 悖論還沒結束：成本下降帶來更多需求。
+
+### 上市與融資
+
+- 對 Anthropic 上市的看法：證明公開市場想直接投資前沿實驗室，對 OpenAI 是強烈正面訊號。OpenAI 會「等市場準備好」再上市，沒有給時程。
+- 融資原則是「最好的資金來源是業務本身」，算力太少比太多更危險。資金可持續性的問答在逐字稿中斷處截止。
+
+> [!warning] Q3 成長率口徑
+> CFO 在 UBS 口述「core revenue 年增約 70%」；本頁 2026-10-21 野村段轉述 CNBC「Q3 成長 77%」為 run-rate 成長。兩者計算基礎不同，並列保留，不互相覆蓋。
 
 ## Codex Security 的資安工作流（2026-09-29 券商轉述）
 
@@ -116,6 +164,8 @@ flowchart LR
 
 | 時間 | 事件 | 類型 | 重要性 | 備註 |
 |---|---|---|---|---|
+| 2026-12-03 | Dots 開放全部約 1 億付費訂閱戶（英美先上線），目標推到 12 億用戶 | 產品上線 | ⭐⭐⭐ | CFO 於 UBS 大會口述，fact／中；[[活動_OpenAI_UBS科技大會CFO爐邊對談_20261203]] |
+| 2027 年底前（公司目標） | 自研晶片 Jalapeño 開始實際服務推論 | 算力自研 | ⭐⭐⭐ | company outlook／中；[[時程_2026-2027高速互連與分散式算力]] |
 | 2027／2028（預估） | ASIC 出貨 70 萬顆後加速 | 放量驗證 | ⭐⭐⭐ | estimate／低；[[時程_2026-2029功率調價與AI平台驗證]] |
 | 2028（券商估計） | Oracle 多數 OpenAI 合約容量可能上線 | 算力交付 | ⭐⭐⭐ | 須核對上電及驗收。[[時程_2026能源與AI電力設備]] |
 
@@ -148,6 +198,7 @@ flowchart LR
 
 ## 來源
 
+- [[活動_OpenAI_UBS科技大會CFO爐邊對談_20261203]]（UBS 科技大會 CFO 爐邊對談，2026-12-03；使用者提供 Word memo 與英文語音逐字稿，CFO 口述，信心中）
 - [[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]]（SemiAnalysis 電子報，2026-11-30；Daybreak、AI Labs 資安變現估計、agent swarm 攻擊成本）
 - [[報告_SemiAnalysis_GDPx近期模型評測_20261126]]（SemiAnalysis，2026-11-26；GDPx 更新，GPT-6.2 Astra 19.3% 第一、Pareto 前沿由 OpenAI 占據）
 - [[報告_ShentonResearch_Anthropic上市前首評_20261027]]（Shenton Research，2026-10-27；Menlo 估 2025 年企業 LLM API 支出 OpenAI 占 27%、Anthropic 40%；Ramp 2026-09 企業採用率 OpenAI 40.6%、Anthropic 43.8%）

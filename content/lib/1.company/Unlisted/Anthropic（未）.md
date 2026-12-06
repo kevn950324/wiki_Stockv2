@@ -200,6 +200,14 @@ SemiAnalysis 調查 >50 家企業（Databricks AI Summit，2026-06）：
 
 ## 近期營運與研究更新
 
+### 2026-12-03 OpenAI CFO 在 UBS 大會對 Anthropic 的表述
+
+- OpenAI CFO Sarah Friar 稱 Anthropic 成功上市，證明公開市場想直接投資前沿實驗室，對 OpenAI 也是正面訊號。
+- 她引用 Anthropic 路演資料：滲透最深的客戶約 1% opex 花在 Anthropic，平均約 0.1%，用來說明 coding 仍很早期。這與本頁 S-1 段「Fortune 500 客戶平均不到總支出 0.1%、前十大不到 1%」相符。
+- 她稱 OpenAI 的 Sol 對上最接近的 Anthropic 模型，服務成本低約 68%。這是競爭對手的自我宣稱（company claim／低～中），未見第三方同口徑驗證。
+- 資安上，OpenAI 以 Daybreak Red／Blue 加上 100 家以上生態系合作，與 Anthropic Glasswing 正面競爭，見 [[分析_AI驅動資安支出2026]]。
+- 來源：[[活動_OpenAI_UBS科技大會CFO爐邊對談_20261203]]（UBS 科技大會，2026-12-03；英文語音逐字稿）；OpenAI 端完整整理見 [[OpenAI（未）]]。
+
 ### 2026-11-30 SemiAnalysis：資安變現與潛在密碼學揭露
 
 - **資安營收**：SemiAnalysis 估 AI Labs 2027 年資安防禦變現 **US$50B+**，前沿實驗室已與 Fortune 500／G2000 簽多筆 8～9 位數美元合約，並稱資安是下一段 ARR 的純增量動能（estimate／低～中；方法論在付費筆記，未拆分各家）。
@@ -411,6 +419,7 @@ SemiAnalysis 調查 >50 家企業（Databricks AI Summit，2026-06）：
 
 ## 來源
 
+- [[活動_OpenAI_UBS科技大會CFO爐邊對談_20261203]] — UBS 科技大會 OpenAI CFO 爐邊對談，2026-12-03；引用 Anthropic 路演滲透率、Sol 對 Anthropic 成本比較（競爭對手口述，信心低～中）。
 - [[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]] — SemiAnalysis 電子報，2026-11-30；AI Labs 資安變現 US$50B+（2027E）、RSA／PQC 揭露傳聞、反蒸餾與 API key 黑市（estimate／rumor，中低信心）。
 - [[報告_SEC_Anthropic_424B4最終招股書_20261119]] — SEC EDGAR，2026-11-19；最終版 IPO 招股說明書（官方損益表、Non-GAAP、現金流、RPO、流通股數與淨募資額，fact／高）。
 - [[報告_SEC_Anthropic_8K交割與治理章程_20261125]] — SEC EDGAR，2026-11-25；IPO 交割完成、US$26bn Class N 策略私募、Class F 發行、修訂後公司章程／細則／股東協議與 Reg FD 管道（fact／高）。
