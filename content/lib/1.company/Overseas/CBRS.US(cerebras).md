@@ -10,7 +10,7 @@ tags:
   - 技術/晶圓級封裝
   - 產業/AI半導體
   - 環節/AI加速器
-updated: 2026-08-13
+updated: 2026-12-07
 aliases:
   - Cerebras
   - Cerebras Systems
@@ -32,6 +32,11 @@ Cerebras Systems（NASDAQ: CBRS）是美國 AI 加速器公司，以全球唯一
 - **現有客戶**：OpenAI（~80% 收入）、G42、MBZUAI（阿聯酋）、AWS（概念驗證）
 - **市值**：約 US$507 億（2026-06-05 股價 $201.01）
 - **資料來源**：報告_MS_Cerebras_CBRS_初始覆蓋_20260608（Morgan Stanley，2026-06-08，初始覆蓋）
+
+### 與 NVIDIA 多年期合作（GTC Washington, D.C.，2026-12）
+
+- 推論拆兩段：GB300 NVL72 負責 prefill、Cerebras CS-3 負責 decode；已在客戶資料中心部署，Cerebras Cloud 年底前推出，2027 年延伸至 Vera Rubin NVL72 與 CS-4、CS-5，並評估導入 NVLink Fusion 與 MGX 機櫃。由 NVIDIA 替代方案轉為合作夥伴不到半年；這是 NVIDIA 一年內第二度納入 SRAM 架構推論晶片（先前以約 US$20bn 取得 Groq 技術授權與團隊）。
+- 來源：[[報告_中信_NVIDIA_GTC華府評析_20261204]]
 
 ## 核心技術／競爭優勢
 
@@ -118,3 +123,5 @@ Cerebras Systems（NASDAQ: CBRS）是美國 AI 加速器公司，以全球唯一
 - 報告_MS_Cerebras_CBRS_初始覆蓋_20260608（Morgan Stanley，Joseph Moore，2026-06-08，評等：Overweight，PT $250，初始覆蓋）
 
 - [[CEREBRAS_20260608_0419]]（2026-06-08）
+
+- [[報告_中信_NVIDIA_GTC華府評析_20261204]]（2026-12-04）

@@ -13,7 +13,9 @@ tags:
   - 公司/Okta
   - 公司/SailPoint
   - 公司/CrowdStrike
-updated: 2026-10-05
+  - 公司/數聯資安
+  - 公司/中華資安
+updated: 2026-12-07
 ---
 
 # 時程_2026AI軟體與軍工AIoT催化劑
@@ -54,6 +56,20 @@ updated: 2026-10-05
 | Q4 CY26（公司目標） | Okta 閘道 kill switch、CrowdStrike 端點影子 agent 偵測 GA | [[OKTA.US(okta)]]、[[CRWD.US(crowdstrike)]] | 產品 GA | ⭐⭐ | 同上，estimate／中 |
 | FY27 Q3（公司預期） | SailPoint 完成收購 Entro | [[SAIL.US(sailpoint)]] | 併購 | ⭐⭐ | [[research_SailPoint_Agent防護_20261005]]，estimate／中 |
 
+## 台股資安與 PQC 遷移節點（2026-12-07 補）
+
+| 日期 | 事件 | 相關公司 | 類型 | 重要性 | 備註 |
+|---|---|---|---|---|---|
+| 2026-11-24 | CrowdStrike 宣布以約 439 億美元全股票收購 Zscaler（預計 2H FY28 完成） | [[CRWD.US(crowdstrike)]]、[[ZS.US(zscaler)]] | 併購 | ⭐⭐⭐ | [[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]]，官方公告摘要卡／中 |
+| 2026-12-01 | 數聯資安登錄興櫃（認購價 65 元） | [[7974_數聯資安（興）]] | 資本市場 | ⭐⭐ | 櫃買公告，fact／高 |
+| 2026-12-02 | NSA 要求國安系統「立即加速」PQC 遷移；8 家科技巨頭聯名支持 NIST PQC 標準 | [[PANW.US(palo alto networks)]]、[[NET.US(cloudflare)]]、[[Anthropic（未）]] | 政策／標準 | ⭐⭐⭐ | [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]，fact／高 |
+| 2026-12 | 中華資安啟動 PQC POC | [[7765_中華資安（市）]] | 驗證 | ⭐ | 同上，公司說法／中；尚無法遵驅動力 |
+| 2027Q1 | 中華資安推出 PQC WAF | [[7765_中華資安（市）]] | 新產品 | ⭐⭐ | 同上，公司說法／中；營收貢獻時點未定 |
+| 2027 | 美國要求政府新採購資通設備符合 PQC；商務部 PQC 試點年底前完成 | [[2344_華邦電子（市）]]、[[3529_力旺（市）]] | 法規／採購 | ⭐⭐ | 同上，fact／中 |
+| 2027 | 日本供應鏈資安法規上路、歐盟 CRA 適用，帶動網安硬體 SBOM 與漏洞防禦需求 | [[6416_瑞祺電通（市）]] | 法規 | ⭐⭐ | [[活動_瑞祺電通6416_3Q26法說Notion紀要_20261127]]，公司說法／中 |
+| 2028 | 台股 PQC 軟體（金鑰、憑證、HSM）營收較可能兌現 | [[7765_中華資安（市）]] | 營收 | ⭐⭐ | 研究筆記 thesis／中 |
+| 2030 年底／2031 年底 | EO 14412：聯邦高價值系統金鑰建立／數位簽章改用 PQC | [[PANW.US(palo alto networks)]]、[[CRWD.US(crowdstrike)]] | 法規期限 | ⭐⭐⭐ | 同上，fact／高 |
+
 ## Gantt 時程圖
 
 ```mermaid
@@ -81,6 +97,12 @@ gantt
     Okta Blueprint Alliance :milestone, 2026-09-22, 0d
     Okta Agent Gateway GA 目標（Q3） :2026-07-01, 2026-09-30
     Okta kill switch／端點偵測 GA 目標（Q4） :2026-10-01, 2026-12-31
+    section 台股資安與 PQC
+    CRWD 宣布收購 ZS :milestone, 2026-11-24, 0d
+    數聯資安登錄興櫃 :milestone, 2026-12-01, 0d
+    NSA 加速 PQC 遷移 :crit, milestone, 2026-12-02, 0d
+    中華資安 PQC WAF（2027Q1） :2027-01-01, 2027-03-31
+    台股 PQC 軟體營收兌現窗口 :2028-01-01, 2028-12-31
 ```
 
 ## 來源
@@ -90,6 +112,9 @@ gantt
 - [[報告_Jefferies_Zscaler_CRO交接_20260924]] — Jefferies，2026-09-24。
 - [[報告_Barclays_Zscaler_投資人日預覽_20260929]] — Barclays，2026-09-29。
 - [[research_SailPoint_Agent防護_20261005]]、[[research_CrowdStrike_Agent防護_20261005]]、[[research_Okta_Zscaler_Agent防護更新_20261005]] — 網路搜尋，2026-10-05 擷取。
+- [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]] — Notion 主題頁，2026-12-04；NSA／8 巨頭 PQC 聲明與台股受惠節奏。
+- [[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]] — Notion 主題追蹤頁，2026-12-04；CRWD 收購 ZS。
+- [[活動_瑞祺電通6416_3Q26法說Notion紀要_20261127]] — 瑞祺電通 3Q26 法說筆記，2026-11-27。
 
 - [[活動_騰雲法說_20260917]] — 富邦投顧，2026-09-17。
 - [[活動_現觀科技法說_20260918]] — 國泰證期研究部，2026-09-18。

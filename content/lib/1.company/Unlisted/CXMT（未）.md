@@ -10,7 +10,7 @@ tags:
   - 技術/HBM
   - 產業/記憶體
   - 環節/記憶體製造
-updated: 2026-11-16
+updated: 2026-12-07
 aliases:
   - 長鑫存儲
   - ChangXin Memory Technologies
@@ -28,6 +28,11 @@ related_companies:
 長鑫存儲（ChangXin Memory Technologies，CXMT），中國最大 DRAM 廠，2016 年由朱一明（Zhu Yiming）在安徽合肥創立，源自 Qimonda 專利授權與人才引進。計畫於上海 STAR Market 掛牌（截至 2026 年 6 月仍在 CSRC 審核中）。主要產品為 DDR4/DDR5/LPDDR 商品 DRAM（2025 年 99% 營收），目前 HBM 比重極低（約 2%）。全球 DRAM bit 市占率約 9%（2025）→預計 12%（2027）。
 
 資料來源：報告_SemiAnalysis_CXMT_DRAM_IPO_20260623（SemiAnalysis，2026-06-23）
+
+### Morgan Stanley：HBM3e 量產與中國 AI 加速器瓶頸（2026-12-03）
+
+- MS 產業調查：CXMT 2026 年 11 月進入 HBM3e 量產，良率約 40%；MS 估 2027 年中國國產 HBM3e 僅能支撐約 80 萬顆 AI 加速器，約一半國產 GPU 可能轉向 LPDDR5 設計（適合部分推論）。HBM3e 短缺延續至 2027 年；MS 視 CXMT 為 HBM 國產化主要受惠者（Overweight）。
+- 來源：[[報告_MorganStanley_中國AIGPU_20261203]]（estimate）
 
 ## 核心技術／競爭優勢
 
@@ -124,6 +129,8 @@ SemiAnalysis 估 FY2026 全年營收 $50B+（來源：報告_SemiAnalysis_CXMT_D
 - [[memo_大叔美股筆記_野村GlobalMemory_AI營收與記憶體_20261021]]（2026-10-21）
 
 - [[memo_FOMOSoc_KP商周專欄記憶體資安NAND_20261027]]（2026-10-27）
+
+- [[報告_MorganStanley_中國AIGPU_20261203]]（2026-12-03）
 
 ## 相關頁面
 

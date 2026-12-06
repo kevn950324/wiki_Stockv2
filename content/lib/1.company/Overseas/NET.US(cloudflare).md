@@ -10,7 +10,7 @@ tags:
   - 環節/基礎建設
   - 主題/SASE
   - 主題/AI基礎建設
-updated: 2026-12-03
+updated: 2026-12-07
 aliases:
   - Cloudflare
   - NET
@@ -18,6 +18,7 @@ related_companies:
   - "[[ZS.US(zscaler)]]"
   - "[[CRWD.US(crowdstrike)]]"
   - "[[PANW.US(palo alto networks)]]"
+  - "[[7765_中華資安（市）]]"
 ---
 
 # NET.US(cloudflare)
@@ -88,6 +89,7 @@ Truist（2026-06-08）的 Agentic Security Stack 中，NET 是「AI Gateway & Ed
 | SASE 競品 | [[ZS.US(zscaler)]] | 同為 Glasswing 成員；SASE 市場競爭 |
 | SASE 競品 | [[PANW.US(palo alto networks)]] | PANW Prisma SASE 市占更大 |
 | AI 安全協作 | [[CRWD.US(crowdstrike)]] | QuiltWorks 生態系 |
+| 在地合作夥伴 | [[7765_中華資安（市）]] | 鎖定跨國企業與海外客戶（2026-12-03 Call Memo） |
 
 ---
 
@@ -104,7 +106,21 @@ Truist（2026-06-08）的 Agentic Security Stack 中，NET 是「AI Gateway & Ed
 - 投資含義（本頁判讀，低～中信心）：Cloudflare 作為大規模 TLS 終端與 DNS 業者，可承接憑證與加密遷移的流量和服務，WAF 也受 PHP2Shell 類漏洞的緊急修補需求帶動；但倉促遷移造成當機或錯誤設定，也是邊緣平台的營運風險。
 - 來源：[[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]]；框架見 [[分析_AI驅動資安支出2026]]。
 
+## 2026-12-04 PQC 傳聞釐清與 Cloudflare 定位（研究筆記）
+
+- **傳聞釐清**：11-30 Anthropic 發表 4 篇格密碼理論論文，核心結果是一個針對 ML-KEM／ML-DSA 背後數學的量子演算法，但要金鑰長度遠大於現行部署才比舊方法快；21 位密碼學家組成的 CIRG 判定不威脅現行標準，就算 2 的 1,000 次方次量子運算也不夠攻擊最小參數組，並建議不要因此延後遷移。週末流傳的「RSA-2048 已被破解」為誤傳。（fact／高）
+- **政策**：12-02 NSA 要求國安系統「立即加速」遷移，Cloudflare 與 Amazon、[[Anthropic（未）]]、Apple、Google、Microsoft、OpenAI、Oracle 聯名支持 NIST PQC 標準；Cloudflare、Google、Microsoft 承諾 2029 年完成全面遷移。CEO Matthew Prince 稱 PQC 或許更適合叫「後 AI」標準。
+- **定位**：Cloudflare 12-01 稱 73% 真人流量已使用 PQC。研究筆記認為對 CDN 與雲（Cloudflare、Akamai、AWS、Google、Microsoft），PQC 是「流量搬上來就等於完成遷移」的賣點與護城河，而非新的營收線。（thesis／中）
+- 在地合作：[[7765_中華資安（市）]] 與 Cloudflare 合作鎖定跨國企業與海外客戶。
+
+> [!warning] 本頁 2026-11-30 段落的傳聞狀態更新
+> 上段 SemiAnalysis（11-30）所列「RSA-2048 與 ML-KEM／ML-DSA 可能被削弱」屬傳聞；依 [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]] 引述 CIRG 評估，現行標準未被破解、ML-KEM／ML-DSA 照用，RSA-2048 被破解為誤傳。兩來源並列保留，以 CIRG 評估為較新判斷。
+
+- 來源：[[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]。
+
 ## 來源
+
+- [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]] — Notion 主題頁，2026-12-04；CIRG 評估、NSA／8 巨頭聲明、73% 真人流量已用 PQC。
 
 - [[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]] — SemiAnalysis 電子報，2026-11-30；新 TLS 憑證約 40% 為 RSA、RSA／PQC 傳聞與遷移風險。
 
@@ -123,8 +139,11 @@ Truist（2026-06-08）的 Agentic Security Stack 中，NET 是「AI Gateway & Ed
 
 - [[memo_大叔美股筆記_NVIDIA_OpenShell代理安全_20261022]]（2026-10-22）
 
+- [[活動_中華資安7765_國泰CallMemo_20261203]]（2026-12-03）
+
 ## 相關頁面
 
+- [[時程_2026AI軟體與軍工AIoT催化劑]] — 2026-12-02 NSA／8 巨頭 PQC 聲明節點
 - [[8932_智通（櫃）]]
 - [[分析_AI驅動資安支出2026]]
 - [[技術_SASE]]

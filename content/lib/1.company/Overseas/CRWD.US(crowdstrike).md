@@ -9,7 +9,7 @@ tags:
   - 產業/資安
   - 環節/SaaS平台
   - 主題/AI驅動資安
-updated: 2026-12-03
+updated: 2026-12-07
 aliases:
   - CrowdStrike
   - CRWD
@@ -26,6 +26,7 @@ related_companies:
   - "[[DDOG.US(datadog)]]"
   - "[[MA.US(mastercard)]]"
   - "[[OKTA.US(okta)]]"
+  - "[[7765_中華資安（市）]]"
 ---
 
 # CRWD.US(crowdstrike)
@@ -164,6 +165,15 @@ CRWD 的主張是「端點是 AI agent 推理、規劃與執行的地方」，�
 - **新瓶頸**：SemiAnalysis 認為找漏洞已非瓶頸，變更管理與快速 rollback 才是；這與 CRWD 2024 年更新事故的歷史風險直接相關，客戶對大規模推送修補的容錯度是觀察點（本頁判讀）。
 - 來源：[[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]]；框架見 [[分析_AI驅動資安支出2026]]。
 
+## 2026-11-24 F3Q27 財報與宣布收購 Zscaler（Notion 主題追蹤）
+
+- **F3Q27（官方數字，研究頁整理自新聞摘要卡）**：營收 15.83 億美元（年增 28%）；淨新增 ARR（NNARR）4.19 億美元（年增 58%）；ARR 62.61 億美元（年增 27%）；FY27 NNARR 成長財測由 34% 上修至 45%。ARR 與營收成長分別連續五季、六季加速；FY28 NNARR 至少年增 20%（不含 ZS）；Falcon Flex ARR 27.9 億美元（年增 100%）。（fact／中，未回讀原始財報）
+- **收購 Zscaler**：約 439 億美元全股票，每股 ZS 換 1.135 股 CRWD，預計 2H FY28 完成；合併 ARR 預計超過 100 億美元，產品延伸至網路安全與零信任。公布當天 CRWD 跌 9%，市場擔心全股票稀釋、業務重疊與整合難度（AC 專家 11-24）。（fact／中）
+- **AWS 合作**：12-02 與 Amazon 擴大數十億美元 AI 資安合作，AWS Marketplace 累計銷售突破 50 億美元；Amazon 為 Falcon Guardian 設計夥伴。
+- **反面證據**：ETR 指 CRWD 在整合方案（bundles）中失分；Cantor 認為估值已反映。研究頁的失效條件「NNARR 轉減速」未觸發。
+- **PQC**：PQC 遷移第一步是盤點舊加密，研究筆記列 CrowdStrike 以 Falcon for IT 檢視端點加密狀態，屬「最先收錢：盤點與憑證管理」環節；未另行查證產品細節。
+- 來源：[[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]]、[[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]。
+
 ## 相關公司
 
 | 關係 | 公司 | 備註 |
@@ -175,6 +185,8 @@ CRWD 的主張是「端點是 AI agent 推理、規劃與執行的地方」，�
 | AI 模型合作夥伴 | OpenAI（未建頁） | QuiltWorks，TAC |
 | 合作 SI | Accenture、EY、IBM（未建頁） | QuiltWorks 系統整合夥伴 |
 | 合作／整合 | [[OKTA.US(okta)]] | Okta 以 Falcon Discover 做端點影子 agent 偵測；同為 Blueprint Alliance 創始成員（2026-09-22）；來源 [[research_Okta_Zscaler_Agent防護更新_20261005]] |
+| 收購標的 | [[ZS.US(zscaler)]] | 2026-11-24 宣布約 439 億美元全股票收購，預計 2H FY28 完成；來源 [[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]] |
+| 在地合作夥伴 | [[7765_中華資安（市）]] | 2026 年 EDR 授權綁中華電信寬頻銷售；來源 [[活動_中華資安7765_國泰CallMemo_20261203]] |
 | 整合對象 | [[MA.US(mastercard)]] | Mastercard Cyber Front 的 Attack Surface Validation 從整合工具（例如 CrowdStrike）取得漏洞資料；來源 [[報告_RBC_VisaMastercard加值服務_20260909]]（2026-09-09） |
 
 ---
@@ -195,6 +207,7 @@ gantt
     Falcon Guardian（Agent AIDR）發表 :milestone, 2026-09-01, 0d
     加入 Okta Blueprint Alliance :milestone, 2026-09-22, 0d
     Claude Cowork 整合與收購 Fiddler :milestone, 2026-11-03, 0d
+    F3Q27 財報＋宣布收購 Zscaler :milestone, 2026-11-24, 0d
     Okta 端點影子 agent 偵測（Falcon Discover）GA 目標 :milestone, 2026-12-31, 0d
     section 重要報告
     JPM Weapons of Mass Disruption :milestone, 2026-04-27, 0d
@@ -212,6 +225,8 @@ gantt
 
 ## 來源
 
+- [[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]] — Notion 主題追蹤頁，2026-12-04；F3Q27、收購 Zscaler、AWS 合作與反面證據（多數為新聞摘要卡）。
+- [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]] — Notion 主題頁，2026-12-04；PQC 盤點環節（Falcon for IT）。
 - [[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]] — SemiAnalysis 電子報，2026-11-30；CVE 4 倍、AI Labs 資安變現 US$50B+（2027E）、CrowdStrike 對 PHP2Shell 武器化程度的評估。
 - [[memo_Notion_AceCamp_匿名_Agent資安零信任與用量收費_70569192_20261114]] — 2026-11-14（Notion 日期），資安產業專家比較。端點業務與 Agent 身分及邊緣安全分開追蹤。判讀見 [[分析_AI商業化從交付到變現的五項檢查_20261118]]。
 
@@ -247,6 +262,8 @@ gantt
 - [[活動_OktaOKTA_國泰CallMemo_20261202]]（2026-12-02）
 
 - [[活動_SalesforceCRM_國泰CallMemo_20261202]]（2026-12-02）
+
+- [[活動_中華資安7765_國泰CallMemo_20261203]]（2026-12-03）
 
 ## 相關頁面
 

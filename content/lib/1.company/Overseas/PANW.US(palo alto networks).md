@@ -10,16 +10,19 @@ tags:
   - 環節/SaaS平台
   - 主題/AI驅動資安
   - 主題/SASE
-updated: 2026-10-22
+updated: 2026-12-07
 aliases:
   - Palo Alto Networks
   - PANW
   - 帕洛阿爾托網路
+  - Quantum Readiness Dashboard
+  - Venafi
 related_companies:
   - "[[CRWD.US(crowdstrike)]]"
   - "[[ZS.US(zscaler)]]"
   - "[[OKTA.US(okta)]]"
   - "[[DDOG.US(datadog)]]"
+  - "[[Anthropic（未）]]"
 ---
 
 # PANW.US(palo alto networks)
@@ -220,6 +223,15 @@ Barclays（Saket Kalia）與 PANW IR Hamza Fodderwala 會後三大要點：
 - Barclays（2026-07-07）通路回饋顯示硬體刷新、Prisma Browser、Chronosphere、Prisma AIRS 與 XSIAM 可擴大企業協議金額；XSIAM 取代舊 SIEM 的案例使單筆機會增加約 30–40%，屬通路觀察。
 - Evercore（2026-07-07）維持對 PANW 正面，並指出 AI 資安急迫性升高、硬體需求仍強；Wells Fargo（2026-07-20）將 CYBR／PANW 列為調查中較佳的 2Q26 表現組合，評價與後續執行仍需觀察。
 
+## 2026-11-18 F1Q27 財報、Applied Compute 收購與訴訟（Notion 主題追蹤）
+
+- **F1Q27（官方數字，研究頁整理自新聞摘要卡）**：營收 34.4 億美元（年增 39%）；NGS ARR 97.3 億美元（年增 66%）；FY27 營收指引 145.5 億美元，FY27 營收與 NGS ARR 財測各上修約 3%；本季新增平台化客戶約 170 個，平台化客戶 NRR 超過 120%；Prisma AIRS ARR 約 1.7 億美元（10 月約 1.2 億美元）、客戶逾 1,100 家；SASE 的 agentic traffic 年增約 9 倍。毛利率 75.2%（年減 1.7 ppt），部分防火牆訂單可能為提前採購。（fact／中）
+- **收購 Applied Compute**：45 億美元全股票，FY27／FY28 營業利益率最多稀釋 100／200 bps，FY28 FCF margin 目標由 40% 以上下修至 38% 以上。（fact／中）
+- **訴訟**：11-26 前區域副總裁向紐約南區聯邦法院提告，指控提前認列訂單（兩筆合計約 900 萬美元）與不當解僱；公司否認，尚未經法院認定。（fact／中）
+- **身分安全護城河的反證**：AC 專家（11-24）稱 PANW 不到 10 個月完成 CyberArk 遷移，顯示 identity 遷移成本不再是堅固壁壘，對 [[OKTA.US(okta)]] 是競爭訊號。（expert thesis／中）
+- **PQC 受惠位置**：研究筆記將 PANW 列為 PQC 遷移兩個環節的受惠者：盤點與憑證管理（Quantum Readiness Dashboard；CyberArk 旗下 Venafi 做憑證生命週期管理）與設備汰換（針對 PQC 運算優化的新一代防火牆）。白宮 2024 年估聯邦非國安系統 2025–2035 年遷移成本約 71 億美元，多數用於汰換舊設備；研究筆記認為 PQC 對大型資安公司是加分而非成長主引擎。12-02 PQC 消息日 PANW 僅漲 1.8%。（thesis／中）
+- 來源：[[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]]、[[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]。
+
 ## 相關公司
 
 | 關係 | 公司 | 備註 |
@@ -228,7 +240,8 @@ Barclays（Saket Kalia）與 PANW IR Hamza Fodderwala 會後三大要點：
 | 主要競品（SASE） | [[ZS.US(zscaler)]] | SASE 市場直接競爭 |
 | 主要競品（觀測性+安全） | [[DDOG.US(datadog)]] | Chronosphere 後衝擊 DDOG |
 | 子品牌（收購） | CyberArk（已並入） | Agentic Identity、PAM 市場領導者 |
-| AI 模型合作夥伴 | Anthropic（未建頁） | Glasswing 創始夥伴 |
+| AI 模型合作夥伴 | [[Anthropic（未）]] | Glasswing 創始夥伴；2026-11-30 格密碼論文為 PQC 遷移加速背景 |
+| 收購標的 | Applied Compute（未建頁） | 2026-11 宣布 45 億美元全股票收購 |
 | 相關技術 | [[技術_可觀測性]] | PANW Chronosphere vs DDOG |
 
 ---
@@ -256,12 +269,18 @@ gantt
     section 財報
     FY4Q26 / FY26 Full Year 財報發布 :milestone, 2026-08-17, 0d
     F4Q26 財報與 FY27 指引（預計 2026-09-01 盤後） :milestone, 2026-09-01, 0d
+    F1Q27 財報（NGS ARR +66%） :milestone, 2026-11-18, 0d
+    前主管提告（紐約南區） :milestone, 2026-11-26, 0d
+    section 政策
+    NSA 要求加速 PQC 遷移 :milestone, 2026-12-02, 0d
 ```
 
 ---
 
 ## 來源
 
+- [[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]] — Notion 主題追蹤頁，2026-12-04；F1Q27、Applied Compute 收購、訴訟與反面證據（多數為新聞摘要卡）。
+- [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]] — Notion 主題頁，2026-12-04；PQC 盤點、憑證管理與防火牆汰換受惠定位。
 - [[memo_Notion_AceCamp_匿名_Agent資安零信任與用量收費_70569192_20261114]] — 2026-11-14（Notion 日期），資安產業專家比較。追蹤機器身分、用量與平台續約。判讀見 [[分析_AI商業化從交付到變現的五項檢查_20261118]]。
 
 - [[research_PaloAlto_Agent防護_20261005]] — 網路搜尋，2026-10-05 擷取：Prisma AIRS 3.0 新聞稿（2026-03-23）、Koi 收購完成新聞稿（2026-04-14）、Portkey／AI Gateway Blog（2026-05）、Futurum 評論。
@@ -302,6 +321,7 @@ gantt
 ## 相關頁面
 
 - [[分析_RBRK_Rubrik]]
+- [[時程_2026AI軟體與軍工AIoT催化劑]] — PQC 遷移與 EO 14412 期限節點
 - [[時程_2026Q3Q4_AI網通與硬體催化劑]]
 - [[CHKP.US(check point software)]]
 - [[分析_Check Point_GTM轉型與AI資安2026]]

@@ -108,6 +108,8 @@ Texas Instruments（TI）是全球主要類比 IC 與嵌入式半導體供應商
 
 - [[20260902_0842_4_Global_Technology_Analog_Recap_Margins_Overshadow_Data_Center]]（2026-08-25）
 
+- [[報告_中信_NVIDIA_GTC華府評析_20261204]]（2026-12-04）
+
 ## 相關頁面
 
 - [[分析_導線架成本轉嫁與重複下單驗證_20260707]]

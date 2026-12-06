@@ -10,7 +10,7 @@ tags:
   - 環節/SaaS平台
   - 主題/SASE
   - 主題/零信任
-updated: 2026-10-22
+updated: 2026-12-07
 aliases:
   - Zscaler
   - ZS
@@ -262,6 +262,13 @@ Evercore ISI（2026-09-29）認為 Codex Security 的近期替代壓力較集中
 > [!note] 來源性質
 > 這份投影片原檔名含「Kevin (1)」且留有編輯註記，疑為凱基內部草稿；數字以投影片文字為準，信心中。
 
+## 2026-11-24 CrowdStrike 宣布收購 Zscaler（Notion 主題追蹤）
+
+- [[CRWD.US(crowdstrike)]] 宣布以約 439 億美元全股票收購 Zscaler，每股 ZS 換 1.135 股 CRWD，預計 2H FY28（CRWD 會計年度）完成；合併 ARR 預計超過 100 億美元，CRWD 產品線延伸至網路安全與零信任。公布當天 CRWD 股價跌 9%。（官方公告，研究頁整理自新聞摘要卡／中）
+- 爭議：擴大版圖 vs 全股票稀釋與整合風險；AC 專家（11-24）認為兩家業務重疊、整合難度高。研究頁將 ZS 視為收購標的，不再列為主題龍頭。待觀察：股東會與監管審查。
+- 影響本頁既有論點：上方的 CRO 交接、FY27 指引與估值折價等 standalone 觀察，在交易完成前仍有參考性，但股價將主要錨定換股比率與交易完成機率。
+- 來源：[[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]]。
+
 ## 相關公司
 
 | 關係 | 公司 | 備註 |
@@ -275,6 +282,7 @@ Evercore ISI（2026-09-29）認為 Codex Security 的近期替代壓力較集中
 | AI 身份競品 | CyberArk（PANW 子品牌） | PAM / Agentic Identity |
 | 網路安全競品 | [[FTNT.US(fortinet)]] | FortiGate 整合防火牆與 SD-WAN；凱基 2027 EV／Sales 13.3x vs ZS 8.2x |
 | 同業估值參照 | [[CRWD.US(crowdstrike)]] | XDR／SOC 布局，2027 EV／Sales 38.07x（凱基）|
+| 收購方 | [[CRWD.US(crowdstrike)]] | 2026-11-24 宣布約 439 億美元全股票收購（每股換 1.135 股 CRWD），預計 2H FY28 完成 |
 
 ---
 
@@ -290,6 +298,8 @@ Evercore ISI（2026-09-29）認為 Codex Security 的近期替代壓力較集中
 | 2026-10-06（依報告排程） | 紐約投資人日，驗證 FY27 指引、長期利益率與計價模式 | 投資人日／驗證 | ⭐⭐⭐ | [[報告_Barclays_Zscaler_投資人日預覽_20260929]]；25–30% 為預期 |
 | 2026-12-31（公布安排） | Mike Rich 策略顧問任期結束 | 管理層交接 | ⭐⭐ | [[報告_RBC_Zscaler_CRO交接_20260924]] |
 | FY27H2（2027-02～07，預估） | 銷售團隊磨合、新產品商業化驗證 | 訂單／成長驗證 | ⭐⭐⭐ | [[報告_Jefferies_Zscaler_CRO交接_20260924]]，thesis／中 |
+| 2026-11-24 | CrowdStrike 宣布約 439 億美元全股票收購 ZS | 併購 | ⭐⭐⭐ | [[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]]，官方公告摘要卡／中 |
+| 2H FY28（CRWD 會計年度，預估） | 收購案完成（股東會與審查後） | 併購 | ⭐⭐⭐ | 同上，estimate／中 |
 
 雙寫追蹤：[[時程_2026AI軟體與軍工AIoT催化劑]]。
 
@@ -323,6 +333,7 @@ gantt
 
 ## 來源
 
+- [[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]] — Notion 主題追蹤頁，2026-12-04；CrowdStrike 宣布收購 Zscaler（新聞摘要卡）。
 - [[報告_凱基_美國軟體3Q26預覽_20261015]] — 凱基投顧，2026-10-15；3Q26 預覽：Agent 推升 Network Security、估值折價、Agentic SOC 與 Z-Flex（疑為草稿版投影片）。
 - [[research_Zscaler_Okta_Agent防護_20261005]] — 網路搜尋（Zscaler 新聞稿、SiliconANGLE、Futurum），Agent 端防護，2026-10-05 擷取。
 - [[research_Okta_Zscaler_Agent防護更新_20261005]] — 網路搜尋，2026-10-05 擷取：Zscaler Agentic SOC 新聞稿（2026-09-09）、Oktane 2026 公告與 Blueprint Alliance（2026-09-22）。

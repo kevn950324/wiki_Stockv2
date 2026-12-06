@@ -95,6 +95,8 @@ flowchart LR
 
 - [[research_產業合作技術發表_2026-10-22]] — Cadence Business Wire 新聞稿，2026-10-21；歐洲主權 AI 設計平台、Reality 客戶、慕尼黑擴建規劃。
 
+- [[活動_巨有科技8227_國泰CallMemo_20261203]]（2026-12-03）
+
 ## 相關頁面
 
 - [[NVDA.US(nvidia)]]

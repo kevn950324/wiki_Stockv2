@@ -10,7 +10,7 @@ tags:
   - 環節/SaaS平台
   - 主題/身份安全
   - 主題/AI驅動資安
-updated: 2026-10-22
+updated: 2026-12-07
 aliases:
   - Okta
 related_companies:
@@ -174,7 +174,15 @@ Oktane 的重點是 Okta 不再只在登入時授權，而是用 Agent Gateway �
 - **財測（guidance／高）：** FY4Q27 營收年增 10–11%、cRPO 年增 12–13%、Non-GAAP 營益率 24–25%（重啟銷售產能擴充與研發投資）、FCF margin 28–30%；FY27 營收年增 11%、營益率 26%、FCF margin 30%。
 - 來源：[[活動_OktaOKTA_國泰CallMemo_20261202]]（2026-12-02；公司說法／高）。
 
+### 主題追蹤頁補充（Notion，2026-12-04）
+
+- 補充數字：FY3Q27 營收年增 12%、優於預期約 2%；cRPO 26.71 億美元（年增 15%）；NRR 由 107% 升到 109%；FY27 營收成長財測上調至 11%；Okta for AI Agents 客戶數季增逾一倍。研究頁判斷「身分安全護城河的疑慮這一季沒有在數字上出現」，但 FY4Q27 non-GAAP 營業利益指引低於預期約 6%。（fact＋研究頁判讀／中）
+- 反面證據：財報前 preview 稱 Okta for AI Agents 正式部署比例仍低於 5%；AC 專家（11-24）認為 PANW 不到 10 個月完成 CyberArk 遷移，identity 遷移成本不再是堅固壁壘。研究頁維持 CRWD、PANW、OKTA 為主題龍頭，OKTA 位階為「觀察」。
+- 來源：[[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]]。
+
 ## 來源
+
+- [[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]] — Notion 主題追蹤頁，2026-12-04；FY3Q27 NRR、cRPO 與 Agent 產品部署比例。
 
 - [[活動_OktaOKTA_國泰CallMemo_20261202]] — FY3Q27 法說（國泰，2026-12-02）：RPO 破 US$50 億、史上前兩大合約、AI 代理身分客戶倍增。
 - [[research_Zscaler_Okta_Agent防護_20261005]] — 網路搜尋（Okta 新聞稿、SiliconANGLE、Auth0），Agent 身份與 Cross App Access，2026-10-05 擷取。
