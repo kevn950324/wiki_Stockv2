@@ -9,7 +9,7 @@ tags:
   - 產業/雲端運算
   - 主題/AI平台
   - 環節/雲端服務
-updated: 2026-12-03
+updated: 2026-12-07
 aliases:
   - Microsoft
   - 微軟
@@ -32,6 +32,7 @@ related_companies:
   - "[[6805_富世達（市）]]"
   - "[[ANET.US(arista)]]"
   - "[[MMM.US(3m)]]"
+  - "[[ARM.US(arm)]]"
 ---
 
 # MSFT.US(microsoft)
@@ -92,6 +93,12 @@ Microsoft 以 Azure、Microsoft 365、Copilot、Windows、企業資安與開發�
 
 ## 近期營運與研究更新
 
+### 2026-12-07 Azure Cobalt 200 採用 Arm Neoverse CSS V3（Web Research）
+
+- 微軟第二代自研雲端原生 Arm 伺服器處理器 **Azure Cobalt 200** 採台積電 3nm 製程、雙 Chiplet 佈局、132 個高效能核心，基於 [[ARM.US(arm)]] **Neoverse CSS V3** 運算子系統打造（前代 Cobalt 100 採 Neoverse N2／CSS 基礎）。相較前代 CPU 效能提升最高 50%，鎖定資料庫、微服務與代理式 AI 工作負載（fact／中）。
+- Neoverse CSS V3 運行時安全引擎（RSE）核心組件已納入 [[3529_力旺（市）]] 旗下 PUFsecurity 的 PUFrt 硬體信任根（fact／高，微軟單一晶片是否啟用仍待實機確認）。
+- 來源：[[research_ArmNeoverseCSSV3與力旺PUFrt生態系_2026-12-07]]（Web Research，2026-12-07）。
+
 ### 2026-11-30 SemiAnalysis：agent-framework 套件投毒與 M365 當機
 
 - 2026 年 11 月，Microsoft agent-framework 套件（每月約 19.5 萬次下載）有兩個版本被植入在 Python 啟動時執行的憑證竊取程式，手法與 LiteLLM 兩次被入侵相同；SemiAnalysis 同期列出 Microsoft 365 全球當機（fact，經 SemiAnalysis 轉述，未見官方細節）。
@@ -141,6 +148,7 @@ Microsoft 以 Azure、Microsoft 365、Copilot、Windows、企業資安與開發�
 | [[AMD.US(amd)]] | AI 加速器供應商 | 同一專家稱 AMD 份額穩定約 4%，與 AI PC 端側晶片的年度框架協議綁定（低至中） |
 | [[CRWV.US(coreweave)]]、[[NBIS.US(nebius)]] | 第三方算力（Neocloud）供應商 | 專家稱 FY27Q1 capex 未達標主因為 Neocloud 與 Nebius 交付延遲，總部對 Neocloud 合作轉趨收緊（低至中） |
 | [[Anthropic（未）]] | Azure 算力客戶／Maia 潛在客戶 | 專家稱若成功轉化 Anthropic 等前沿實驗室，Maia 300 出貨可高於 60 萬顆（情境，低） |
+| [[ARM.US(arm)]] | 處理器架構與 CSS 供應商 | Azure Cobalt 100／200 採用 Arm Neoverse CSS（Cobalt 200 採 3nm Neoverse CSS V3，132 核心） |
 
 ## 風險與注意事項
 
@@ -222,6 +230,7 @@ Maia 2027E 約120萬顆（p2／15），Cobalt 2026E 24萬、2027E p2／15 20萬�
 
 ## 來源
 
+- [[research_ArmNeoverseCSSV3與力旺PUFrt生態系_2026-12-07]] — Web Research，2026-12-07；Azure Cobalt 200 採用 Arm Neoverse CSS V3（3nm、132 核心、雙 Chiplet）與 PUFrt RSE 整合。
 - [[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]] — SemiAnalysis 電子報，2026-11-30；agent-framework 套件投毒、M365 全球當機（轉述）。
 - [[報告_BofA_超大型雲端業者債務供給與資本支出_20261117]] — BofA 信用研究，2026-11-17；Marketweight、資本支出與 FCF 財測、至 2028 年發債 US$100bn。
 - [[報告_WilliamBlair_Anthropic首次覆蓋_20261119]] — William Blair，2026-11-19；Anthropic Class N 私募 Microsoft US$1bn。

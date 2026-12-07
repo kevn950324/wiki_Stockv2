@@ -9,13 +9,14 @@ tags:
   - 公司/Arm
   - 產業/半導體
   - 環節/IC設計
-updated: 2026-11-05
+updated: 2026-12-07
 image_status: "待補來源圖"
 aliases:
   - Arm Holdings
   - Arm
   - ARM
   - Arm AGI CPU
+  - Neoverse CSS V3
 related_companies:
   - "[[META.US(meta)]]"
   - "[[AMZN.US(amazon)]]"
@@ -30,6 +31,7 @@ related_companies:
   - "[[SMCI.US(supermicro)]]"
   - "[[ORCL.US(oracle)]]"
   - "[[QCOM.US(qualcomm)]]"
+  - "[[3529_力旺（市）]]"
 ---
 
 # ARM.US(arm)
@@ -121,6 +123,7 @@ flowchart LR
 | [[SMCI.US(supermicro)]] | 機櫃夥伴 | 與 Lenovo 等共同建置 AGI CPU 機櫃 |
 | [[ORCL.US(oracle)]] | 部署 | AGI CPU 部署至 OCI |
 | [[QCOM.US(qualcomm)]] | 訴訟 | 公司新聞：Qualcomm 訴訟陪審團裁決對 Arm 有利 |
+| [[3529_力旺（市）]] | 安全 IP 供應 | PUFrt 為 Neoverse CSS RSE 硬體信任根；力旺董事稱 AGI CPU 信任根採用 PUFrt（內部人說法／中） |
 
 ## 近期營運與研究更新
 
@@ -133,14 +136,29 @@ flowchart LR
 - 其他：Arm 架構晶片單季出貨首次破 100 億顆；Arm PC 全球出貨占比 20%；手機明年 IDC 預估出貨 YoY 約 −1%，但 CSS 滲透與下一代 CSS 較高權利金率，管理層預期手機業務至少雙位數成長。2030 年 CPU 市場原估 US$1,000 億，Agentic AI 可能使規模再擴大。網通、高效能 I/O 與連接功能在研究範圍，尚未宣布產品。
 - 來源：[[報告_富邦_ArmARM財報CallMemo_20261105]]（富邦證券法人業務處，2026-11-05；非研究報告）。
 
+### 2026-10-08 力旺董事稱 AGI CPU 信任根採用 PUFrt
+
+- [[3529_力旺（市）]] 董事陳莉菁在 Threads 稱，Arm 與 Meta 為 AI 代理共同開發的 Arm AGI CPU，安全信任根採用力旺子公司 PUFsecurity 的 PUFrt，並稱公司取得客戶同意後發布新聞稿。外部資料顯示 AGI CPU 基於 Neoverse CSS V3、以 RSE（Runtime Security Engine）為信任根，而 PUFrt 為 Neoverse CSS RSE 的硬體信任根，推論一致；Arm 官方未直接點名，屬供應方內部人說法（信心中）。
+- 來源：[[research_力旺3529_董事陳莉菁Threads貼文_2026-12-07]]（Threads @lijeng.chen，2026-10-08）。
+
+### 2026-12-07 Neoverse CSS V3 架構定位、採用晶片與 PUFrt 整合（Web Research）
+
+- **架構定位（fact／高）**：Neoverse CSS V3（Compute Subsystems V3）為 Arm 首款效能導向 V 系列運算子系統，針對台積電 3nm／2nm 先進製程預先整合並驗證 Neoverse V3 核心、CMN S3 互連架構與運行時安全引擎（RSE），每插槽效能較前代提升逾 50%，並支援 Chiplet 外掛 AI 加速器與 PCIe Gen 6／7、CXL 高速介面，可大幅縮短 CSP 客製化晶片上市週期。
+- **採用晶片與生態系對照（fact／中）**：明確採用 Neoverse CSS V3 的代表包括 [[MSFT.US(microsoft)]] 第二代自研雲端 CPU **Azure Cobalt 200**（台積電 3nm、雙 Chiplet、132 核心，較採 CSS N2 的 Cobalt 100 效能提升最高 50%），以及透過 **Arm Total Design** 生態系開發次世代 AI 推論系統（REBEL 系列）的南韓新創 Rebellions 等客製化專案。對照組方面，AWS Graviton、Google Axion（C4A 採 Neoverse V2）與 NVIDIA Grace（客製化 V2）同屬 Neoverse 伺服器陣營，但非直接套用 CSS V3 公版子系統。
+- **安全整合（fact／高）**：[[3529_力旺（市）]] 旗下 PUFsecurity 的 PUFrt 已納入 Neoverse CSS V3 的 RSE 核心組件，免工廠預注金鑰即可提供硬體綁定身分與遠端認證，支援代理式 AI 與機密運算安全需求。
+- 來源：[[research_ArmNeoverseCSSV3與力旺PUFrt生態系_2026-12-07]]（Web Research，2026-12-07）。
+
 ## 來源
 
 - [[報告_富邦_ArmARM財報CallMemo_20261105]] — 富邦證券法人業務處，2026-11-05；FY2Q27 財報會議紀要
 
 - [[報告_群益_台積電投資Anthropic與OpenAI_20261111]]（2026-11-11）
+- [[research_力旺3529_董事陳莉菁Threads貼文_2026-12-07]]（力旺董事 Threads 發文，2026-10-08；AGI CPU 信任根採用 PUFrt）
+- [[research_ArmNeoverseCSSV3與力旺PUFrt生態系_2026-12-07]]（Web Research，2026-12-07；Neoverse CSS V3 子系統定位、Azure Cobalt 200 與 Arm Total Design 採用、PUFrt 納入 RSE 核心組件）
 
 ## 相關頁面
 
+- [[分析_力旺PUF原理與SRAMPUF競爭_20261207]] — Neoverse CSS RSE 信任根採用的 PUFrt／NeoPUF 原理
 - [[AMD.US(amd)]]
 - [[NVDA.US(nvidia)]]
 - [[META.US(meta)]]
