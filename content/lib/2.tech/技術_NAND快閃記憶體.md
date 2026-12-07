@@ -113,6 +113,7 @@ flowchart LR
 ## 相關技術
 - [[技術_HBM高頻寬記憶體]]
 - [[技術_CoWoS與先進封裝]]
+- [[技術_嵌入式非揮發性記憶體eNVM]] — 做在 SoC 內的 OTP／MTP／eFlash，與外掛 NAND 對照
 
 ## 2026-09 國泰參訪：HBF 與儲存階層邊界
 

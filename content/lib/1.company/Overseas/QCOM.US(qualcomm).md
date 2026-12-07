@@ -8,7 +8,7 @@ tags:
   - 公司/Qualcomm
   - 環節/IC設計
   - 產業/AI伺服器
-updated: 2026-11-14
+updated: 2026-12-07
 aliases:
   - Qualcomm
   - 高通
@@ -17,6 +17,7 @@ aliases:
 related_companies:
   - "[[2454_聯發科（市）]]"
   - "[[AVGO.US(broadcom)]]"
+  - "[[3529_力旺（市）]]"
 ---
 
 # QCOM.US(qualcomm)
@@ -95,6 +96,7 @@ flowchart LR
 |---|---|---|
 | [[2454_聯發科（市）]] | 競爭 | Android 手機 SoC 與 AI ASIC 設計服務競爭 |
 | [[AVGO.US(broadcom)]] | 競爭 | CSP ASIC 與高速互連的主要同業 |
+| [[3529_力旺（市）]] | 嵌入式記憶體／安全 IP | 力旺董事 2026-10-13 列 Qualcomm 為主要權利金客戶之一（排在 Apple、三星之後）；品項與金額未揭露（內部人說法／中） |
 
 > [!warning] 風險與注意事項
 > - AI250 的 LPDDR5 成本與 scale-up 能力可能不及 HBM GPU 路線。
@@ -114,6 +116,7 @@ flowchart LR
 ## 來源
 
 - [[memo_使用者_Analog載板資料中心與AI晶片_日期待確認_收錄20261114]] — 使用者提供，原日期未提供，2026-11-14 收錄。
+- [[research_力旺3529_董事陳莉菁Threads權利金客戶_2026-12-07]] — 力旺董事 Threads 回覆，2026-10-13；Qualcomm 為力旺主要權利金客戶之一。
 
 - [[報告_廣發香港_高通QCOM_20260717]] — 廣發香港，2026-07-17。
 

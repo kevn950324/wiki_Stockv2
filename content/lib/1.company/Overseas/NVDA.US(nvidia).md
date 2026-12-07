@@ -41,6 +41,7 @@ related_companies:
   - "[[3653_健策（市）]]"
   - "[[INTC.US(intel)]]"
   - "[[ANET.US(arista)]]"
+  - "[[6213_聯茂（市）]]"
 ---
 
 # NVDA.US(nvidia)
@@ -618,6 +619,7 @@ Aletheia 估 2027 生產 950 萬顆 NVIDIA 加速器；單位是 production，�
 - [[報告_UBS_台灣CCL產業首次覆蓋_20261123]]（UBS，2026-11-23；NVIDIA 各代平台 CCL 等級：GB200/300 M8、Rubin M8/M8.5、Feynman M9/M10）
 - [[報告_UBS_台光電2383_20261123]]（UBS，2026-11-23；NVIDIA 平台 CCL 供應商配比）
 - [[報告_UBS_聯茂6213_20261123]]（UBS，2026-11-23；聯茂 M9 通過 NVIDIA 認證）
+- [[活動_聯茂6213_座談Memo_20261207]]（未署名座談筆記，2026-12-07；聯茂稱確定出給 NVIDIA M7+、主攻 SWB 二供，並由 NVIDIA 協助 secure 玻纖布）
 - [[報告_富邦_台灣半導體2027展望美國路演回饋_20261120]]（富邦投顧，2026-11-20；美國路演回饋、馬來西亞出口管制情境、Rubin Ultra 出貨下修）
 - [[活動_CoreWeaveCRWV_凱基CallMemo_20261119]]（凱基 call memo，2026-11-19；NVIDIA 持有 CoreWeave 約 8.5%，算力承購 Backstop 已於 1Q26 終止，管理層變動未影響合作）
 - [[報告_玉山_NVIDIA_FY3Q27財報_20261118]]（玉山投顧，2026-11-18；財報快訊）

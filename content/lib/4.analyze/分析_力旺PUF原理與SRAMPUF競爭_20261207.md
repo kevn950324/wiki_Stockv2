@@ -94,3 +94,7 @@ related_topics: []
 - [[報告_MorganStanley_力旺量子安全_20260908]]（Morgan Stanley，2026-09-08）
 - [[報告_MorganStanley_力旺3529_20261115]]（Morgan Stanley，2026-11-15）
 - [[活動_Synopsys_FY2026Q3法說_20260826]]（AlphaMemo.ai，2026-08-26）
+
+## 相關頁面
+
+- [[技術_嵌入式非揮發性記憶體eNVM]] — NeoFuse／NeoPUF／PUFrt／PUFcc 技術原理與官方 Webinar 整理

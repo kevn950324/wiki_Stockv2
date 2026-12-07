@@ -578,3 +578,5 @@ MI550 半配置 2H27、完整配置 1H28，16／32 GPU rack 約 100／200kW+、5
 - Citi：估緯穎 2027 年 Helios 約 5k racks，4Q26 起小幅 ramp（estimate）。
 
 來源：[[261019_ms_OCP-MGX]]（Morgan Stanley，2026-10-19）；[[261019_citi_wiwynn]]（Citi，2026-10-19）。
+
+- [[6213_聯茂（市）]]（一般伺服器 CPU 平台 CCL 供應鏈觀察；2027 年初換代）

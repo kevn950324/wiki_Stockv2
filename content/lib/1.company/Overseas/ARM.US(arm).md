@@ -155,10 +155,13 @@ flowchart LR
 - [[報告_群益_台積電投資Anthropic與OpenAI_20261111]]（2026-11-11）
 - [[research_力旺3529_董事陳莉菁Threads貼文_2026-12-07]]（力旺董事 Threads 發文，2026-10-08；AGI CPU 信任根採用 PUFrt）
 - [[research_ArmNeoverseCSSV3與力旺PUFrt生態系_2026-12-07]]（Web Research，2026-12-07；Neoverse CSS V3 子系統定位、Azure Cobalt 200 與 Arm Total Design 採用、PUFrt 納入 RSE 核心組件）
+- [[video_力旺_PUFiot安全協同處理器_2021-06-08]]（PUFsecurity Webinar，2021-06-08；PUFiot 可接 Arm TrustZone 開放式安全系統）
+- [[video_力旺_PUFiot硬體信任根與安全供應鏈_2021-09-29]]（PUFsecurity Webinar，2021-09-29；稱多數客戶採 Arm 平台、PUFiot 已與 Arm CryptoCell 安全 IP 整合，早於 Neoverse CSS RSE 合作）
 
 ## 相關頁面
 
 - [[分析_力旺PUF原理與SRAMPUF競爭_20261207]] — Neoverse CSS RSE 信任根採用的 PUFrt／NeoPUF 原理
+- [[技術_嵌入式非揮發性記憶體eNVM]] — PUFrt／PUFcc 架構與 TrustZone／CryptoCell 整合
 - [[AMD.US(amd)]]
 - [[NVDA.US(nvidia)]]
 - [[META.US(meta)]]

@@ -349,3 +349,4 @@ Maia 2027E 約120萬顆（p2／15），Cobalt 2026E 24萬、2027E p2／15 20萬�
 - [[WDAY.US(workday)]]（Sana 整合 Teams／Copilot）
 - [[6690_安碁資訊（櫃）]]（台灣微軟唯一資安 MSP）
 - [[6811_宏碁資訊（市）]]（Azure MSP／CSP 夥伴）
+- [[6213_聯茂（市）]]（CCL 供應鏈觀察）
