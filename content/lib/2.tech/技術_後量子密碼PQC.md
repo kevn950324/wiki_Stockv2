@@ -4,6 +4,7 @@ tags:
   - 產業/資安
   - 產業/量子技術
   - 產業/半導體
+  - 技術/PQC
 maturity: developing
 updated: 2026-12-09
 aliases:

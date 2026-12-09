@@ -8,6 +8,7 @@ tags:
   - 公司/IBM
   - 產業/資安
   - 產業/量子技術
+  - 技術/PQC
 updated: 2026-12-09
 aliases:
   - IBM

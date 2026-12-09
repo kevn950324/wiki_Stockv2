@@ -9,6 +9,7 @@ tags:
   - 環節/IC設計
   - 產業/半導體
   - 產業/資安
+  - 技術/PQC
 updated: 2026-12-09
 aliases:
   - Lattice

@@ -8,6 +8,7 @@ tags:
   - 公司/Silicom
   - 產業/資安
   - 產業/半導體
+  - 技術/PQC
 updated: 2026-12-09
 aliases:
   - Silicom
