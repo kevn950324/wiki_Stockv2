@@ -208,6 +208,7 @@ SemiAnalysis 調查 >50 家企業（Databricks AI Summit，2026-06）：
 - **政策反應**：NSA 稱主要 AI 業者已私下示警現行加密存在未被發現的漏洞，12-02 要求國安系統「立即加速」遷移（先前目標為 2030 年底前）；Anthropic 與 Amazon、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 聯名支持 NIST PQC 標準。NSA、ONCD、CISA 另稱近期 AI 進展不構成立即且廣泛的威脅。
 - **投資含義（thesis／中）**：AI 開始能做密碼學研究，壓縮演算法安全緩衝，使「先偷存、後解密」風險與 crypto agility 成為採購議題；受惠排序為盤點與憑證管理（[[PANW.US(palo alto networks)]]、IBM、[[CRWD.US(crowdstrike)]]）→ 設備汰換 → 晶片信任根（[[3529_力旺（市）]]、[[2344_華邦電子（市）]]）。量子電腦股與 PQC 小型股屬題材行情。
 - 下段 SemiAnalysis（11-30）的密碼學揭露傳聞，以此段 CIRG 評估為較新判斷；兩者並列保留。
+- **GFHK 資安營收估算（estimate／中，2026-12-07）**：預期資安占領先模型公司 12 月 ARR 低至中個位數百分比；假設 2026 年資安 TAM 約 1,000 億美元（前十大資安公司加 Microsoft、Cisco 資安業務）、2027 年成長 30%、AI Labs 取得 10–15% 市占，資安可貢獻 Anthropic 與 OpenAI 2027 年合計共識營收 6–8%。來源：[[報告_GFHK_資安產業_20261208]]。
 - 來源：[[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]。
 
 ### 2026-12-03 OpenAI CFO 在 UBS 大會對 Anthropic 的表述
@@ -429,6 +430,7 @@ SemiAnalysis 調查 >50 家企業（Databricks AI Summit，2026-06）：
 
 ## 來源
 
+- [[報告_GFHK_資安產業_20261208]] — 廣發證券（香港），2026-12-07；AI Labs 資安營收占 2027 年營收 6–8% 估算。
 - [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]] — Notion 主題頁，2026-12-04；格密碼論文、CIRG 評估、NSA／8 巨頭 PQC 聲明與受惠排序。
 - [[活動_OpenAI_UBS科技大會CFO爐邊對談_20261203]] — UBS 科技大會 OpenAI CFO 爐邊對談，2026-12-03；引用 Anthropic 路演滲透率、Sol 對 Anthropic 成本比較（競爭對手口述，信心低～中）。
 - [[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]] — SemiAnalysis 電子報，2026-11-30；AI Labs 資安變現 US$50B+（2027E）、RSA／PQC 揭露傳聞、反蒸餾與 API key 黑市（estimate／rumor，中低信心）。

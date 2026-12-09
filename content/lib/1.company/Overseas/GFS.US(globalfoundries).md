@@ -17,6 +17,7 @@ aliases:
   - GF Fotonix
   - Fotonix
 related_companies:
+  - "[[3529_力旺（市）]]"
   - "[[GLW.US(corning)]]"
   - "[[COHR.US(coherent)]]"
   - "[[NVDA.US(nvidia)]]"
@@ -99,6 +100,7 @@ flowchart LR
 | [[GLW.US(corning)]] | 技術合作夥伴 | GLASSBRIDGE 連接器，CPO 可拆光 I/O |
 | [[COHR.US(coherent)]] | 客戶 | Coherent 使用 GF Fotonix 代工 PIC |
 | [[2330_台積電（市）]] | 競爭對手 | COUPE 平台 |
+- [[3529_力旺（市）]]：嵌入式非揮發性記憶體 IP 授權方；NeoMTP 首顆車用 IP 在 GlobalFoundries 0.13µm BCD Lite 通過 AEC-Q100 Grade 1，NeoFlash 於 0.11／0.18µm 平台驗證（力旺 2017–2019 Webinar，公司說法）。
 
 ## 本批來源更新（2026-10-11 入庫）
 
@@ -118,6 +120,7 @@ Navitas CEO 稱美國 200mm Gen5 GaN 首批晶圓已於 9 月完成、10 月送�
 
 ## 來源
 
+- [[報告_群益講座_3.2T光電晶片測試與量產_20261208]] — 群益講座（Latitude Design Systems），2026-12-08；2025 年全球晶圓代工市占 3.87%（第 5 名），為 Tower 矽光子代工競爭者之一。
 - [[memo_PhotonCap_量子晶圓代工與隔離產線_20261024]] — PhotonCap（Substack），2026-10-24；量子代工、商務部入股、PsiQuantum／Xanadu／Quantinuum 合作。
 
 - [[活動_國泰_美國參訪訪談紀要_20260914-18]] — 國泰證期研究部，2026-09-18；原始研究／訪談全文，數字及時程依本批註記保留來源口徑。
@@ -128,6 +131,9 @@ Navitas CEO 稱美國 200mm Gen5 GaN 首批晶圓已於 9 月完成、10 月送�
 - [[報告_開源證券_Tower半導體矽光代工_20260818]]（2026-08-18）
 
 - [[報告_BofA_矽光子代工競爭_20261127]]（2026-11-27）
+- [[video_力旺_PMIC用NVM_2017-08-30]]（力旺 Webinar，2017-08-30；與 GlobalFoundries 合作開發 BCD 製程 NeoMTP）
+- [[video_力旺_BCD製程NeoMTP_2018-05-23]]（力旺 Webinar，2018-05-23；GF 0.13µm BCD Lite 車用 NeoMTP 通過 AEC-Q100 Grade 1）
+- [[video_力旺_MCU電源控制器eNVM_2019-03-20]]（力旺 Webinar，2019-03-20；NeoFlash 於 GF 0.11／0.18µm 驗證）
 
 ## 相關頁面
 
@@ -138,6 +144,7 @@ Navitas CEO 稱美國 200mm Gen5 GaN 首批晶圓已於 9 月完成、10 月送�
 - [[INTC.US(intel)]]
 - [[技術_玻璃基板]]
 - [[技術_量子晶圓代工]]
+- [[技術_嵌入式非揮發性記憶體eNVM]] — 力旺 NeoMTP／NeoFlash 在 GF BCD 平台的驗證
 
 ## 2026-11-27 BofA 矽光子代工比較（U/P，PO $45）
 

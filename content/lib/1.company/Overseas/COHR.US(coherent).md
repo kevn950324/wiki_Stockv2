@@ -335,6 +335,7 @@ dFAU／DFAU 的可核實官方展開是 **Detachable Fiber Array Unit**，代表
 
 ## 來源
 
+- [[報告_群益講座_3.2T光電晶片測試與量產_20261208]] — 群益講座（Latitude Design Systems），2026-12-08；與 Tower 於 OFC 2026 展示純矽 MZM 420 Gb/s PAM4 眼圖張開，採 Tower 量產矽光子製程。
 - [[報告_統一_Coherent_COHR_20261118]]（統一投顧，2026-11-18；FY1Q27、買進 TP US$426）
 
 - [[活動_AppliedOptoelectronicsAAOI_國泰CallMemo_20261112]] — AAOI 法說（國泰，2026-11-12）：高功率雷射供應者僅 AOI、Lumentum、Coherent。

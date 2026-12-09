@@ -97,6 +97,8 @@ flowchart LR
 
 - [[活動_巨有科技8227_國泰CallMemo_20261203]]（2026-12-03）
 
+- [[報告_MorganStanley_量子安全PUF-PQC力旺_20261206]]（2026-12-06）
+
 ## 相關頁面
 
 - [[NVDA.US(nvidia)]]

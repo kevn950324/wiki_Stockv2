@@ -161,6 +161,7 @@ flowchart LR
 
 ## 來源
 
+- [[報告_群益講座_3.2T光電晶片測試與量產_20261208]] — 群益講座（Latitude Design Systems），2026-12-08；Andy Bechtolsheim 於 TGS USA 推動 XPO 高密度 pluggable；XPO 等級 ELS 密度高 4 倍，409.6T 僅占 10U 面板 50%。
 - [[web_Arista_XPO液冷可插拔光模組_20260311]] — Arista 官方部落格，2026-03-11（XPO 架構、面板密度、液冷與可靠性設計）。
 - [[web_Marvell_加入XPOMSA_20260316]] — Marvell 官方部落格，2026-03-16（創始成員及重定時／線性架構支援）。
 - [[260805_ms_accton]]（Morgan Stanley，2026-08-05）：Arista 2Q26 財報與 2026 年財測

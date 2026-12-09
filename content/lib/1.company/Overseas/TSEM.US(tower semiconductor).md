@@ -137,8 +137,18 @@ PhotonCap 查核 Tower 自 2021 年以來的揭露，量子公司以合作夥伴
 - [[供應鏈_AI光互聯]]
 - [[技術_矽光子（SiPh）]]
 
+## 2026-12-08 群益講座：TGS USA 2026 與矽光子營收目標
+
+- 2026 Q4 矽光子年化營收目標 US$1.1bn，約 2025 年矽光子營收 5 倍；3Q26 營收 US$526mn（年增 33%），矽光子 US$240mn 占 46%，毛利率 34.0%（去年同期 23.5%）；4Q26 財測中位數 US$600mn，2027 Q1 年化營收 US$2.4bn+。
+- 客戶已承諾 2027 年矽光子訂單 US$1.3bn；目標營收模型由 US$2.84bn 上調至 US$3.6bn（尚未計入 InP 雷射與 TFLN 調變器），新增 US$760mn 營收中 US$510mn 轉為毛利、US$450mn 轉為淨利。
+- 矽光子投片產能 2026 年底為 3Q26 的 2 倍，2027 Q4 日本 300mm Track 1 就緒後達 3 倍，產能有客戶長約與預付款支撐，長約延到 2029。
+- 平台：PH18M、PH18DA（200mm）、TPS45PHD（300mm）；10+ 家客戶打樣 NPO，InnoLight 首顆 16 通道 NPO 於 PH18M 初期量產；與 Coherent 展示 420 Gb/s 純矽 MZM；OpenLight PH18DA 晶圓級光電篩選與 burn-in 並與 Advantest 合作量產測試；SiGe H6 製程 2026 年量產，Semtech 簽美、以、日 SiGe 多年產能合約；BCD 瞄準 AI 機櫃 800V 直流供電。
+- 定位：只供應光晶片，不進 CoWoS／CPO 先進邏輯封裝；2025 年全球代工市占 0.89%（第 7），GlobalFoundries 3.87%（第 5）。
+- 來源：[[報告_群益講座_3.2T光電晶片測試與量產_20261208]]
+
 ## 來源
 
+- [[報告_群益講座_3.2T光電晶片測試與量產_20261208]] — 群益講座（Latitude Design Systems），2026-12-08；矽光子年化 US$1.1bn 目標、2027 年 US$1.3bn 承諾訂單、目標模型 US$3.6bn。
 - [[CPO 250815 Latitude silicon photonics supply chain]]（2025-08-15）
 - [[Optical 260703 Daiwa AIDC interconnect OT NPO CPO OCS]]（2026-07-03）
 - [[Optical Networking 260417 GS AI scale out scale up]]（2026-04-17）

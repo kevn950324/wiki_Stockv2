@@ -10,7 +10,7 @@ tags:
   - 環節/基礎建設
   - 主題/SASE
   - 主題/AI基礎建設
-updated: 2026-12-07
+updated: 2026-12-09
 aliases:
   - Cloudflare
   - NET
@@ -118,7 +118,15 @@ Truist（2026-06-08）的 Agentic Security Stack 中，NET 是「AI Gateway & Ed
 
 - 來源：[[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]。
 
+## 2026-12-03 全面 PQC 遷移目標提前至 2027 年
+
+- GFHK 指出 Cloudflare 於 12-03 把全面 PQC 遷移目標由 2029 年提前兩年至 2027 年，並把 PQC 要求延伸到供應商（fact，中高）。上段研究筆記所記「2029 年完成」為 12-02 聯名時的承諾，本次為更新。
+- GFHK 以此作為 PQC 遷移加速、拉動防火牆、ADC、HSM 等硬體汰換的訊號之一。
+- 來源：[[報告_GFHK_資安產業_20261208]]
+
 ## 來源
+
+- [[報告_GFHK_資安產業_20261208]] — 廣發證券（香港），2026-12-07；Cloudflare PQC 遷移目標提前至 2027 年。
 
 - [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]] — Notion 主題頁，2026-12-04；CIRG 評估、NSA／8 巨頭聲明、73% 真人流量已用 PQC。
 

@@ -769,6 +769,15 @@ Goldman Sachs「The next mega trend in AI infrastructure」深入分析 GB300→
 - [[20260522 奈米光學的新時代-分子尼奧]]（分子尼奧，2026-05-22；NIL 奈米壓印微影用於 InP DFB/EML 雷射光柵量產 1500+ 片；CPO 模組 PCSEL+Metasurface 異質整合；$20-30B 光轉收器市場）
 - [[memo_廣發海外電子通信月度電話會議_20260814]]（廣發海外電子通信，2026-08-14；Rubin Ultra／Feynman NPO 路線、2027–2028 NPO／OE 數量與 3.2T／6.4T 客戶規格）
 
+## 2026-12-08 群益講座：3.2T 調變器路徑、ELS 需求與 CPO 可靠度
+
+- 每通道速率 2023–2026 年提高 4 倍（100G→400G）；2026 年以 212.5 GBaud PAM4 達 400G。Silith 純矽 MZM 頻寬 >100 GHz、TDECQ <1.5 dB，OSFP 模組內實測 425 Gb/s、TDECQ 1.6 dB、消光比 4.1 dB，1.6T DR4 發射端晶片送樣中；Coherent×Tower 420 Gb/s、OpenLight×Tower 消光比 >3.5 dB、驅動電壓 0.6 Vpp。
+- 平台比較：SiPh 整合密度、成本、良率與供應鏈最強；TFLN 線性度與功耗最佳但量產仍在發展；InP 調變效率最好且可單晶整合雷射。超過 400G 後材料將異質整合混用。
+- ELS 需求（Innolume）：光纖內每波長 20–26 dBm，需 300–400 mW 雷射晶片；雷射 die 50°C 搭配 45°C 冷卻液液冷 ELSFP；2030 年 ELS 每年需 6,000 萬–1.2 億顆 CW 雷射，交期 9–12 個月；409.6T 交換器約 512 顆 UHP 雷射、耗電約 1 kW。6 吋 InP 晶圓單價約 US$5,000，為 GaAs 的 25 倍，2025 年以來漲 250%。
+- CPO 可靠度（Meta OCP 2026 數據）：83–85% 鏈路中斷來自 ELS 模組驅動電路 SMT 元件，CPO 年中斷率 0.2% vs. retimed 可插拔 1.22%，排除 SMT 失效後僅 0.04%。CPO 能耗目前 3–5 pJ/bit，下一階段 0.5–1 pJ/bit，長期目標 <0.2 pJ/bit。
+- 歐洲 6 吋 InP pilot fab（TNO／PITC，EUR220mn）年產 10,000 片、2028–2030 量產；TNO 雷射轉移 2 秒放 10,000 顆 die、良率 >99.93%，放置精度 2Q26 350 nm（目標 50 nm）。
+- 來源：[[報告_群益講座_3.2T光電晶片測試與量產_20261208]]
+
 ## 相關頁面
 
 - [[分析_2026-10-19_OCP後AI硬體與PCB設備券商更新]]

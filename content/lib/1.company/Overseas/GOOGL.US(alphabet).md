@@ -347,6 +347,7 @@ COT 路線保有核心 compute 設計，[[2454_聯發科（市）]] 提供部分
 
 ## 來源
 
+- [[報告_群益講座_3.2T光電晶片測試與量產_20261208]] — 群益講座（Latitude Design Systems），2026-12-08；Google AI Hong Liu 參與 Tower TGS USA 2026 AI 資料中心座談：大型 AI 叢集需高頻寬、低功耗互連。
 - [[報告_SemiAnalysis_GDPx近期模型評測_20261126]]（SemiAnalysis，2026-11-26；Gemini 4 Carbon／Neon 排第五／六、快取成本）
 - [[報告_BofA_超大型雲端業者債務供給與資本支出_20261117]]（BofA 信用研究，2026-11-17；Overweight、2027 資本支出 US$350bn）
 - [[報告_WilliamBlair_Anthropic首次覆蓋_20261119]]（William Blair，2026-11-19；Anthropic Class N 私募 Google US$10bn）
@@ -525,6 +526,8 @@ COT 路線保有核心 compute 設計，[[2454_聯發科（市）]] 提供部分
 - [[報告_MorganStanley_世芯3661_20261202]]（2026-12-02）
 
 - [[活動_奇鋐3017_國泰CallMemo_20261203]]（2026-12-03）
+
+- [[報告_凱基_聯發科2454_20261207]]（2026-12-07）
 
 ## 相關頁面
 

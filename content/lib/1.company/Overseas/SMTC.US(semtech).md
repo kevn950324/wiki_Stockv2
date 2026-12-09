@@ -108,6 +108,7 @@ Semtech FY2Q27 營收為 US$341.9m（年增 33%、季增 17%）、non-GAAP EPS U
 
 ## 來源
 
+- [[報告_群益講座_3.2T光電晶片測試與量產_20261208]] — 群益講座（Latitude Design Systems），2026-12-08；簽下 Tower 美、以、日三地 SiGe 產能多年合約，以 SiGe 做 224G 線性 TIA 與 Driver，瞄準 CPO。
 - [[報告_GF_CPO加速與個股影響_20260929]]（GF Securities (HK)，2026-09-29；Buy，NPO TIA／driver 的 EPS 貢獻 2027E／2028E US$0.47／3.03）
 - [[活動_Semtech_FY2Q27法說_20260826]]（國泰證期 FY2Q27 法說 Call Memo，2026-08-26）
 - [[報告_GoldmanSachs_Semtech_20260827]]（GF Securities，2026-08-28；FY2Q27、1.6T CopperEdge／FiberEdge、NPO 與產能瓶頸）
