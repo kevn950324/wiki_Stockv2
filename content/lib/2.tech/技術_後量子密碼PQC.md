@@ -1,0 +1,149 @@
+---
+title: 技術_後量子密碼PQC
+tags:
+  - 產業/資安
+  - 產業/量子技術
+  - 產業/半導體
+maturity: developing
+updated: 2026-12-09
+aliases:
+  - PQC
+  - 後量子密碼
+  - 後量子加密
+  - Post-Quantum Cryptography
+  - ML-KEM
+  - ML-DSA
+  - SLH-DSA
+  - FIPS 203
+  - FIPS 204
+  - FIPS 205
+  - LMS
+  - SP 800-208
+  - PUF-PQC
+  - PUFpqc
+  - Crypto Agility
+  - 先偷存後解密
+  - Harvest Now Decrypt Later
+---
+
+# 技術_後量子密碼PQC
+
+## 定義
+
+後量子密碼（PQC）是一組改用格（lattice）、雜湊等數學問題的新公鑰加密與簽章演算法，目的是讓未來的大型量子電腦也無法用 Shor 演算法破解。它跟「量子密碼／量子金鑰分發」不同：PQC 跑在現有的 CPU、FPGA、ASIC 上，不需要量子硬體。NIST 2024 年 8 月定案三個標準：金鑰交換 ML-KEM（FIPS 203）、數位簽章 ML-DSA（FIPS 204）與 SLH-DSA（FIPS 205）；韌體簽章另有雜湊式 LMS／XMSS（SP 800-208）。
+
+為什麼現在重要：2026-11-30 [[Anthropic（未）]] 發表由 Claude 找出的格密碼理論結果，雖經 21 位密碼學家組成的 CIRG 判定不威脅現行標準，但讓「AI 能做密碼學研究」成為新變數。12-02 NSA 要求國安系統「立即加速」遷移，8 家科技巨頭聯名支持 NIST 標準；12-03 德國 BSI 跟進，[[NET.US(cloudflare)]] 把全面遷移目標從 2029 年提前到 2027 年。遷移從「2030 年前做完」變成「現在就要開始」，而且 NSA 點名要優先升級硬體內建防護。
+
+投資脈絡上，PQC 分成三層：軟體盤點與憑證管理最先收錢，設備汰換金額最大，晶片信任根量小但最早被設計進去。硬體層相關技術見 [[技術_嵌入式非揮發性記憶體eNVM]]（PUF／OTP）、[[技術_量子晶圓代工]]（量子電腦本身）；資安軟體層見 [[技術_SASE]]、[[技術_EDR與XDR]] 與 [[分析_AI驅動資安支出2026]]。
+
+## 圖解
+
+```mermaid
+flowchart LR
+    POL[政策：NIST 標準／NSA／BSI／EO 14412] --> INV[盤點與憑證管理<br/>PANW・IBM・CRWD]
+    INV --> APP[設備汰換<br/>防火牆・ADC・HSM・大型主機]
+    APP --> CPU[運算需求<br/>CPU・FPGA・加速卡]
+    APP --> ROT[晶片信任根<br/>PUF-PQC IP・安全 NOR]
+    CDN[CDN／雲內建<br/>Cloudflare・AWS・Google] -.不另收費.-> POL
+    classDef policy fill:#e9ecef,stroke:#495057,color:#111;
+    classDef soft fill:#a5d8ff,stroke:#1c7ed6,color:#111;
+    classDef hard fill:#ffd8a8,stroke:#e8590c,color:#111;
+    classDef chip fill:#b2f2bb,stroke:#2f9e44,color:#111;
+    class POL,CDN policy;
+    class INV soft;
+    class APP,CPU hard;
+    class ROT chip;
+```
+
+圖說：PQC 受惠依「誰先收到錢」排序：先軟體盤點，再設備汰換與運算擴充，晶片信任根最早設計進去但權利金最晚兌現；CDN 與雲把 PQC 當內建功能，不是新營收線。
+
+![[報告_GFHK_資安產業_20261208_2.png]]
+
+圖說：力旺／PUFsecurity 的 PUF 安全堆疊：NeoPUF 加 OTP／TRNG 成為 PUFrt 信任根，加密碼引擎成為 PUFcc，再加 PQC 成為 PUFpqc（PQC with PUF seeds）。（來源：[[報告_GFHK_資安產業_20261208]] 引 eMemory，2026-12-07）
+
+![[報告_GFHK_資安產業_20261208_1.png]]
+
+圖說：安全 NOR Flash 在晶片內整合安全儲存、安全開機、軟體更新、PQC 簽章與韌性功能，阻擋經 SPI 介面竄改開機碼與韌體。（來源：[[報告_GFHK_資安產業_20261208]] 引 Winbond，2026-12-07）
+
+## 技術原理
+
+| 模組 | 功能 | 觀察重點 |
+|------|------|----------|
+| ML-KEM（FIPS 203） | 取代 RSA／ECDH 做金鑰交換 | ML-KEM-768 公鑰 1,184 bytes，約 X25519 的 35 倍以上；TLS 握手封包變大 |
+| ML-DSA（FIPS 204） | 取代 RSA／ECDSA 做數位簽章 | ML-DSA-44 簽章約 ECDSA-P256 的 38 倍、公鑰約 20 倍 |
+| SLH-DSA（FIPS 205）、LMS／XMSS（SP 800-208） | 雜湊式簽章，用於韌體與開機驗證 | 華邦電 W77Q／W77T 採 SP 800-208 抗量子簽章 |
+| 多項式運算／NTT／雜湊 | PQC 的核心運算 | 舊的 RSA／ECC 固定功能加密引擎無法有效加速，需 CPU、FPGA 或新 ASIC |
+| 硬體信任根（PUF＋OTP＋TRNG） | 產生並保護晶片專屬金鑰、開機驗證 | 開機 ROM 與熔絲公鑰雜湊設計定案後改不了，所以必須現在設計進去 |
+| Crypto agility | 能快速替換演算法的系統設計 | 若格密碼信心再降，會從加分項變採購規格，FPGA 與金鑰集中管理平台受惠 |
+
+與一般加密升級的差異：過去換演算法多半是軟體更新；PQC 的金鑰與簽章大 20–38 倍，運算型態也不同，既有設備的加密引擎跑不動，部分無法更新的設備只能汰換。另一方面，晶片層的開機驗證演算法燒進 ROM／OTP 後就無法修改，2026–2027 年定案的晶片會在 2028–2030 年量產、服役到 2035 年後，所以晶片設計端比軟體端更早做決定。
+
+## 關鍵參數 / 判斷指標
+
+| 指標 | 意義 | 投資觀察 |
+|------|------|----------|
+| 金鑰／簽章大小倍數（20–38x） | 頻寬、記憶體與運算負擔 | 倍數越大，設備汰換與 CPU／加速卡需求越強，利多 [[INTC.US(intel)]]、[[SILC.US(silicom)]] |
+| 硬體加速效益 | BSC 研究：RISC-V 指令擴充加速 PQC 約為參考軟體 10 倍、最佳化軟體 2.3 倍，面積只增 8% | 支撐 RISC-V／安全處理器 IP 的增量授權，利多 [[6533_晶心科（市）]] |
+| 遷移期限 | EO 14412：聯邦高價值系統 2030 年底金鑰交換、2031 年底簽章改用 PQC；US／UK 2035 年全面完成 | 期限越近，2027–2031 年換機越集中 |
+| 政府採購規格 | 美國 2027 年起新採購資通設備須符合 PQC | 晶片信任根與安全 NOR 的設計導入時點 |
+| PUF-PQC 營收占比 | 力旺 PUF 2026 年約占營收 10–15%，3Q26 PUF 營收 YoY +213% | 權利金占比由 1.8% 往上，才代表設計案轉量產 |
+| 安全 NOR ASP 倍數（3–4x） | 安全 NOR Flash 相對一般 NOR 的單價 | 位元需求不增也能改善華邦電產品組合 |
+| 聯邦遷移成本 | 白宮 2024 年估 2025–2035 年約 71 億美元，多數用於汰換設備 | 平均一年約 7 億美元，對大型資安公司是加分而非主引擎 |
+
+## 產業動能
+
+- **NIST 標準定案**：2024-08 FIPS 203／204／205 定案；2026-10 NIST 定案 IR 8547，規劃從量子脆弱演算法轉換的路徑（[[報告_GFHK_資安產業_20261208]]）。
+- **政策加速**：2026-12-02 NSA 要求國安系統立即加速 PQC 遷移、優先升級硬體內建防護；8 巨頭（[[Anthropic（未）]]、Amazon、Apple、[[NET.US(cloudflare)]]、Google、Microsoft、OpenAI、Oracle）聯名支持（[[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]，2026-12-04）。
+- **Cloudflare 提前**：2026-12-03 全面 PQC 遷移目標由 2029 年提前到 2027 年，並要求供應商跟進；12-01 稱 73% 真人流量已使用 PQC（[[報告_GFHK_資安產業_20261208]]、[[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]）。
+- **CPU 與資安 ASIC**：GFHK 認為 PQC 讓防火牆、ADC、VPN、HSM 需要更多 CPU 資源；[[INTC.US(intel)]] 與 [[FTNT.US(fortinet)]] 合作開發 SP6（2026-12-07）。
+- **硬體信任根**：[[3529_力旺（市）]] PUF-PQC 2026-01 前取得 NIST FIPS 203／204／205 與 SP 800-208 驗證，3Q26 法說稱伺服器 BMC 與 HPC 業者已導入；MS 2026-12-06 列力旺為 Top Pick，[[5274_信驊（市）]] BMC 預期最先導入，再來是 SSD 控制器、CXL 與 Arm CPU（[[報告_MorganStanley_量子安全PUF-PQC力旺_20261206]]）。PUFrt 已納入 [[ARM.US(arm)]] Neoverse CSS V3 的 RSE（[[research_ArmNeoverseCSSV3與力旺PUFrt生態系_2026-12-07]]）。
+- **FPGA 與加速卡**：[[LSCC.US(lattice semiconductor)]] 低功耗 FPGA 做可重組安全功能與信任根，[[QUIK.US(quicklogic)]] eFPGA IP 讓 ASIC 保留演算法彈性，[[SILC.US(silicom)]] FPGA PCIe 加密加速卡支援 PQC（GFHK，2026-12-07）。
+- **大型主機汰換**：[[IBM.US(ibm)]] Crypto Express 8S 在 z16／z17 支援 PQC；2022 年 5 月前的舊機型可能需整機汰換（GFHK，2026-12-07）。
+
+## 概念股 / 族群
+
+| 類型 | 廠商 | 角色 | 觀察點 |
+|------|------|------|--------|
+| 盤點與憑證管理 | [[PANW.US(palo alto networks)]]、[[CRWD.US(crowdstrike)]]、[[IBM.US(ibm)]] | Quantum Readiness Dashboard、Venafi 憑證管理、Falcon for IT、Quantum Safe 服務 | 法說是否量化 PQC 訂單 |
+| 資安設備 | [[FTNT.US(fortinet)]]、[[PANW.US(palo alto networks)]] | PQC 最佳化防火牆、自製資安 ASIC | 換機週期是否提前 |
+| CPU | [[INTC.US(intel)]] | Xeon／Atom 資安設備、Fortinet SP6 | 資安設備 CPU 規格升級 |
+| FPGA／加速卡 | [[LSCC.US(lattice semiconductor)]]、[[QUIK.US(quicklogic)]]、[[SILC.US(silicom)]] | 可重組安全功能、eFPGA、PQC 加速卡 | 小型股題材波動大，需看接單 |
+| 硬體安全 IP | [[3529_力旺（市）]]、[[6533_晶心科（市）]] | PUF-PQC 信任根、RISC-V 安全處理器 | PUF 權利金占比、AndeSentry 授權 |
+| 安全記憶體 | [[2344_華邦電子（市）]] | W77Q／W77T 安全 NOR Flash | 伺服器、車用滲透率 |
+| 信任根採用方 | [[5274_信驊（市）]]、[[4919_新唐（市）]] | BMC 導入 PUF-PQC | 首款 PQC BMC 量產時點 |
+| 大型主機／量子電腦 | [[IBM.US(ibm)]] | z16／z17 PQC 加速卡、Quantum System Two | 舊主機汰換節奏 |
+| 台股軟體 | [[7765_中華資安（市）]] | PQC POC、2027Q1 PQC WAF | 2028 年後才可能貢獻營收 |
+| CDN／雲 | [[NET.US(cloudflare)]] | 內建 PQC、不另收費 | 護城河，不是新營收線 |
+
+> [!note] 信心水準
+> 政策時程（NIST、NSA、EO 14412、Cloudflare 2027 年目標）與力旺 NIST 驗證為官方或公司揭露，信心高。設備汰換規模、CPU／FPGA 需求增量、安全 NOR ASP 3–4 倍為券商 estimate 或 thesis，信心中。Lattice、QuickLogic、Silicom 只有 GFHK 一份來源點名，尚無公司端 PQC 營收揭露，信心中低。
+
+## 技術瓶頸 / 風險
+
+- **營收時間差**：晶片信任根要等設計案在 2028–2030 年量產才有權利金；台股軟體 2027 年編預算、2028 年後才可能兌現，評價已先反映（[[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]）。
+- **規模有限**：聯邦非國安系統遷移成本約 71 億美元攤 10 年，PQC 是嵌在既有產品的升級，不是新市場；量子電腦股與 PQC 小型股屬題材行情。
+- **演算法信心**：NIST 三個標準中兩個基於格；若 AI 或新研究進一步削弱格密碼，可能需再換標準，crypto agility 與雜湊式簽章重要性上升。
+- **競爭**：硬體安全 IP 面對 [[SNPS.US(synopsys)]] 整包安全 IP 與 SRAM PUF；FPGA 面對大廠 FPGA 與 ASIC 方案。
+- **總體風險**：GFHK 列出 AI 放緩、基礎設施部署、供應限制與競爭。
+
+## 相關技術
+
+- [[技術_嵌入式非揮發性記憶體eNVM]] — NeoPUF／NeoFuse／PUFrt 原理
+- [[技術_量子晶圓代工]] — 量子電腦製造，PQC 要防的對象
+- [[技術_SASE]]
+- [[技術_EDR與XDR]]
+
+## 來源
+
+- [[報告_GFHK_資安產業_20261208]] — 廣發證券（香港），2026-12-07
+- [[報告_MorganStanley_量子安全PUF-PQC力旺_20261206]] — Morgan Stanley，2026-12-06
+- [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]] — Notion 研究筆記，2026-12-04
+- [[research_ArmNeoverseCSSV3與力旺PUFrt生態系_2026-12-07]] — Web Research，2026-12-07
+- [[報告_MorganStanley_力旺量子安全_20260908]] — Morgan Stanley，2026-09-08
+- [[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]] — SemiAnalysis，2026-11-30
+
+## 相關頁面
+
+- [[分析_力旺PUF原理與SRAMPUF競爭_20261207]]
+- [[分析_AI驅動資安支出2026]]
+- [[時程_2026AI軟體與軍工AIoT催化劑]]

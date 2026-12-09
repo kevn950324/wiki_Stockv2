@@ -123,4 +123,5 @@ related_topics: []
 
 ## 相關頁面
 
+- [[技術_後量子密碼PQC]]
 - [[技術_嵌入式非揮發性記憶體eNVM]] — NeoFuse／NeoPUF／PUFrt／PUFcc 技術原理與官方 Webinar 整理

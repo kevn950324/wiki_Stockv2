@@ -64,7 +64,7 @@ updated: 2026-12-09
 | 2026-12-01 | 數聯資安登錄興櫃（認購價 65 元） | [[7974_數聯資安（興）]] | 資本市場 | ⭐⭐ | 櫃買公告，fact／高 |
 | 2026-12-02 | NSA 要求國安系統「立即加速」PQC 遷移；8 家科技巨頭聯名支持 NIST PQC 標準 | [[PANW.US(palo alto networks)]]、[[NET.US(cloudflare)]]、[[Anthropic（未）]] | 政策／標準 | ⭐⭐⭐ | [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]，fact／高 |
 | 2026-12-03 | Cloudflare 全面 PQC 遷移目標由 2029 年提前至 2027 年，並延伸至供應商；德國 BSI 同步呼籲加速 | [[NET.US(cloudflare)]] | 政策／標準 | ⭐⭐⭐ | [[報告_GFHK_資安產業_20261208]]，fact／中高 |
-| 2027 | Cloudflare 完成全面 PQC 遷移目標年；GFHK 預期帶動防火牆、ADC、HSM 汰換與 CPU／FPGA／安全 NOR 需求 | [[NET.US(cloudflare)]]、[[INTC.US(intel)]]、[[FTNT.US(fortinet)]]、[[3529_力旺（市）]]、[[6533_晶心科（市）]]、[[2344_華邦電子（市）]] | 法規／汰換 | ⭐⭐⭐ | [[報告_GFHK_資安產業_20261208]]，thesis／中 |
+| 2027 | Cloudflare 完成全面 PQC 遷移目標年；GFHK 預期帶動防火牆、ADC、HSM 汰換與 CPU／FPGA／安全 NOR 需求 | [[NET.US(cloudflare)]]、[[INTC.US(intel)]]、[[FTNT.US(fortinet)]]、[[IBM.US(ibm)]]、[[LSCC.US(lattice semiconductor)]]、[[SILC.US(silicom)]]、[[QUIK.US(quicklogic)]]、[[3529_力旺（市）]]、[[6533_晶心科（市）]]、[[2344_華邦電子（市）]] | 法規／汰換 | ⭐⭐⭐ | [[報告_GFHK_資安產業_20261208]]，thesis／中 |
 | 2026-12 | 中華資安啟動 PQC POC | [[7765_中華資安（市）]] | 驗證 | ⭐ | 同上，公司說法／中；尚無法遵驅動力 |
 | 2027Q1 | 中華資安推出 PQC WAF | [[7765_中華資安（市）]] | 新產品 | ⭐⭐ | 同上，公司說法／中；營收貢獻時點未定 |
 | 2027 | 美國要求政府新採購資通設備符合 PQC；商務部 PQC 試點年底前完成 | [[2344_華邦電子（市）]]、[[3529_力旺（市）]] | 法規／採購 | ⭐⭐ | 同上，fact／中 |
@@ -126,6 +126,7 @@ gantt
 
 ## 相關頁面
 
+- [[技術_後量子密碼PQC]]
 - [[分析_Zscaler_CRO交接與非席次計價_20261005]]
 - [[分析_資安十強Agent端防護比較_20261005]]
 

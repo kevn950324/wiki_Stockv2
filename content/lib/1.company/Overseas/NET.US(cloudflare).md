@@ -151,6 +151,7 @@ Truist（2026-06-08）的 Agentic Security Stack 中，NET 是「AI Gateway & Ed
 
 ## 相關頁面
 
+- [[技術_後量子密碼PQC]]
 - [[時程_2026AI軟體與軍工AIoT催化劑]] — 2026-12-02 NSA／8 巨頭 PQC 聲明節點
 - [[8932_智通（櫃）]]
 - [[分析_AI驅動資安支出2026]]

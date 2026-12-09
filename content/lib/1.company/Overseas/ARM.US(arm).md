@@ -160,6 +160,7 @@ flowchart LR
 
 ## 相關頁面
 
+- [[技術_後量子密碼PQC]]
 - [[分析_力旺PUF原理與SRAMPUF競爭_20261207]] — Neoverse CSS RSE 信任根採用的 PUFrt／NeoPUF 原理
 - [[技術_嵌入式非揮發性記憶體eNVM]] — PUFrt／PUFcc 架構與 TrustZone／CryptoCell 整合
 - [[AMD.US(amd)]]

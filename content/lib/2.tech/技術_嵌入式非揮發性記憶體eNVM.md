@@ -4,7 +4,7 @@ tags:
   - 產業/半導體
   - 公司/力旺
 maturity: mature
-updated: 2026-12-07
+updated: 2026-12-09
 aliases:
   - eNVM
   - Embedded NVM
@@ -272,6 +272,7 @@ flowchart LR
 
 ## 相關頁面
 
+- [[技術_後量子密碼PQC]] — PUF-PQC 信任根的應用面
 - [[3529_力旺（市）]]
 - [[2330_台積電（市）]]
 - [[2303_聯電（市）]]
