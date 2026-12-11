@@ -10,7 +10,7 @@ tags:
   - 技術/CPO
   - 產業/AI伺服器
   - 環節/雲端服務
-updated: 2026-12-01
+updated: 2026-12-11
 aliases:
   - Meta
   - Meta Platforms
@@ -31,6 +31,7 @@ related_companies:
   - "[[索爾思光電（未）]]"
   - "[[ANET.US(arista)]]"
   - "[[GLW.US(corning)]]"
+  - "[[3661_世芯-KY（市）]]"
 ---
 
 # META.US(meta)
@@ -102,6 +103,7 @@ graph LR
 | [[NVDA.US(nvidia)]] | 架構競爭對手 | NVLink 垂直整合 |
 | [[COHR.US(coherent)]] | 光源供應商 | OCI ELSFP 規格受益 |
 | [[LITE.US(lumentum)]] | 光源供應商 | OCI ELSFP 規格受益 |
+| [[3661_世芯-KY（市）]] | ASIC 設計服務（MS 推估） | MS 2026-12-11 直播稱世芯第二大客戶為 Meta 網通晶片；公司未證實，thesis／中（[[活動_MorganStanley_新經濟熱點前瞻直播_20261211]]） |
 | [[2382_廣達（市）]] | AI 伺服器／ASIC ODM | UBS 指 Meta 等 ASIC 專案自 2026Q2 開始貢獻廣達營收 |
 | [[GLW.US(corning)]] | 光纖／布線供應商 | 招商證券（2026-10-13）稱 Corning 擴大北卡羅來納州產能以應對 Meta 訂單；Meta 在 OFC 2026 提出光背板需求 |
 | [[ANET.US(arista)]] | 交換器供應商 | Leaf／Spine 品牌交換器；Prometheus 跨建築 Backend Aggregation 採 Arista 7800（Broadcom Jericho3），連接 2 km 到逾 100 km（[[research_產業合作技術發表_2026-10-26]]，Meta 官方技術部落格 2026-10-19） |
@@ -269,6 +271,7 @@ Meta 未納創意的基準模型：30萬顆、TK3 毛利假設下約增創意年
 
 ## 來源
 
+- [[活動_MorganStanley_新經濟熱點前瞻直播_20261211]] — Morgan Stanley 週五直播，2026-12-11；MS 推估 Meta 網通晶片為世芯第二大客戶。
 - [[報告_中信_晶心科6533_20261204]] — 中信投顧，2026-12-04；晶心科報告列 Meta 為公開 RISC-V IP 客戶，北美另有 3 家 CSP 與指標大廠客戶。
 - [[報告_BofA_超大型雲端業者債務供給與資本支出_20261117]] — BofA 信用研究，2026-11-17；Marketweight、2027 資本支出 US$250bn、發債預估與利差。
 - [[memo_使用者_Analog載板資料中心與AI晶片_日期待確認_收錄20261114]] — 使用者提供，原日期未提供，2026-11-14 收錄。

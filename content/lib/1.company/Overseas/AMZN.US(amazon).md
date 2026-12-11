@@ -9,7 +9,7 @@ tags:
   - 產業/雲端
   - 產業/AI伺服器
   - 環節/雲端服務
-updated: 2026-12-01
+updated: 2026-12-11
 aliases:
   - Amazon
   - Amazon.com
@@ -122,6 +122,10 @@ FOMOSoc 引 Business Insider（10 月中）稱 AWS 內部「早期機櫃接收�
 
 ## 近期營運與研究更新
 
+### 2026-12-11 Morgan Stanley 週五直播：Trainium3 對外銷售、2027 年量受電力與載板限制
+- MS 認為 re:Invent 確認 Trainium3 對外銷售，代表 ASIC 的 TCO 足以在外部市場與 GPU 競爭；需求非常強，但受 AWS 電力與載板限制，2027 年 Trainium3 約 200 萬顆或以下，MS 已同步下修系統與零組件（含 [[6669_緯穎（市）]]），[[3661_世芯-KY（市）]] 分配量 60–70 萬顆不變。前段晶圓屬 forecast 下修而非 PO 取消。Trainium4 token 產出 10 倍、晶片成本約 2 倍，MS 推算每美元 token 約 5 倍，2028 年量大、可能 2027 年提前少量（estimate／中）。
+- 來源：[[活動_MorganStanley_新經濟熱點前瞻直播_20261211]]（Morgan Stanley 直播逐字稿，2026-12-11）。
+
 ### 2026-11-17 BofA 信用研究：US$80bn 供應商融資
 
 - Amazon 10-Q 揭露最高 US$80bn 的供應商融資貸款額度，用於 1Q27–3Q28 採購技術基礎設施資產，有擔保、5 年期，列入長期負債。BofA 估 2027 年 US$46bn、2028 年 US$35bn；設備以供應商融資取得時，PP&E 與負債同時增加，不計入資本支出與發債現金流。
@@ -164,6 +168,7 @@ FOMOSoc 引 Business Insider（10 月中）稱 AWS 內部「早期機櫃接收�
 
 ## 來源
 
+- [[活動_MorganStanley_新經濟熱點前瞻直播_20261211]]（Morgan Stanley 週五直播，2026-12-11；Trainium3 對外銷售、2027 年 ≤200 萬顆、Trainium4 每美元 token 約 5 倍）
 - [[報告_GF_CPO加速與個股影響_20260929]]（GF Securities (HK)，2026-09-29；Trainium 4 tape-out 能見度低，上市延到 1Q28；AWS 6.4T NPO OE 用量 2H27E／2028E 為 0／12M 個，estimate／中）
 - [[報告_BofA_超大型雲端業者債務供給與資本支出_20261117]]（BofA 信用研究，2026-11-17；US$80bn 供應商融資、資本支出與發債預估）
 - [[報告_ShentonResearch_Anthropic上市前首評_20261027]]（Shenton Research，2026-10-27；Amazon 對 Anthropic 可轉債與 Series H）

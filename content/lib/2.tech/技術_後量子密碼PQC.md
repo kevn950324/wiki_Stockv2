@@ -6,7 +6,7 @@ tags:
   - 產業/半導體
   - 技術/PQC
 maturity: developing
-updated: 2026-12-09
+updated: 2026-12-11
 aliases:
   - PQC
   - 後量子密碼
@@ -25,6 +25,9 @@ aliases:
   - Crypto Agility
   - 先偷存後解密
   - Harvest Now Decrypt Later
+  - Q-Day
+  - Root of Trust
+  - RoT
 ---
 
 # 技術_後量子密碼PQC
@@ -98,6 +101,7 @@ flowchart LR
 - **Cloudflare 提前**：2026-12-03 全面 PQC 遷移目標由 2029 年提前到 2027 年，並要求供應商跟進；12-01 稱 73% 真人流量已使用 PQC（[[報告_GFHK_資安產業_20261208]]、[[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]）。
 - **CPU 與資安 ASIC**：GFHK 認為 PQC 讓防火牆、ADC、VPN、HSM 需要更多 CPU 資源；[[INTC.US(intel)]] 與 [[FTNT.US(fortinet)]] 合作開發 SP6（2026-12-07）。
 - **硬體信任根**：[[3529_力旺（市）]] PUF-PQC 2026-01 前取得 NIST FIPS 203／204／205 與 SP 800-208 驗證，3Q26 法說稱伺服器 BMC 與 HPC 業者已導入；MS 2026-12-06 列力旺為 Top Pick，[[5274_信驊（市）]] BMC 預期最先導入，再來是 SSD 控制器、CXL 與 Arm CPU（[[報告_MorganStanley_量子安全PUF-PQC力旺_20261206]]）。PUFrt 已納入 [[ARM.US(arm)]] Neoverse CSS V3 的 RSE（[[research_ArmNeoverseCSSV3與力旺PUFrt生態系_2026-12-07]]）。
+- **MS 直播補充（2026-12-11）**：MS 分析師 Daniel 把資安拆成兩層：上層密碼與演算法持續更新，底層金鑰（RoT，核心是 PUF 晶片指紋，廣義也含密碼引擎）不論演算法怎麼換都需要，晶片被竄改則上層防護失效。他稱目前資料中心伺服器尚未搭載 PQC，並以個人判斷推測前沿 AI 模型可能已能在既有半導體上模擬量子破解、Q-Day 或提前至 2028–2029 年（rumor／低，與 CIRG 對 Anthropic 論文「不威脅現行標準」的判定不同，並列保留）。RoT TAM 算法：IP 端＝晶圓價值 × 授權費率（幾個百分點到 3%），獨立 RoT 晶片以伺服器板數估算；粗估 NVIDIA 資料中心 GPU 單一客戶 IP TAM 約 US$10 億（estimate／中低）。競爭上 MS 認為 [[SNPS.US(synopsys)]] SRAM PUF 需校正、未達 Caliptra 2.0 且未進台積電 library，Rambus 與矽谷新創規格未達標，3nm 以下目前只有 [[3529_力旺（市）]] 可選（[[活動_MorganStanley_新經濟熱點前瞻直播_20261211]]）。
 - **FPGA 與加速卡**：[[LSCC.US(lattice semiconductor)]] 低功耗 FPGA 做可重組安全功能與信任根，[[QUIK.US(quicklogic)]] eFPGA IP 讓 ASIC 保留演算法彈性，[[SILC.US(silicom)]] FPGA PCIe 加密加速卡支援 PQC（GFHK，2026-12-07）。
 - **大型主機汰換**：[[IBM.US(ibm)]] Crypto Express 8S 在 z16／z17 支援 PQC；2022 年 5 月前的舊機型可能需整機汰換（GFHK，2026-12-07）。
 
@@ -136,6 +140,7 @@ flowchart LR
 
 ## 來源
 
+- [[活動_MorganStanley_新經濟熱點前瞻直播_20261211]] — Morgan Stanley 週五直播逐字稿，2026-12-11
 - [[報告_GFHK_資安產業_20261208]] — 廣發證券（香港），2026-12-07
 - [[報告_MorganStanley_量子安全PUF-PQC力旺_20261206]] — Morgan Stanley，2026-12-06
 - [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]] — Notion 研究筆記，2026-12-04
