@@ -14,7 +14,7 @@ tags:
   - 產業/AI基礎建設
   - 地區/美國
   - 環節/衛星通訊
-updated: 2026-11-29
+updated: 2026-12-11
 aliases:
   - SpaceX
   - 太空探索技術公司
@@ -286,13 +286,22 @@ SpaceX 與 Tesla、Intel 戰略合作打造全球最大晶片製造廠（Terafab
 ![[報告_MorganStanley_KyberGalaxy太空AI供應鏈_20261201_p02.png]]
 *圖：Kyber Galaxy 軌道運算機櫃（前 10 compute＋4 NVSwitch、後 8 compute＋5 NVSwitch，中間 midplane PCB）與 compute board（4 GPU、2 CPU、16 SOCAMM、4 SSD）佈局。來源：Morgan Stanley，2026-12-01。*
 
+- 華龍證券通訊週報（2026-12-07）引路透社：NVIDIA 與 SpaceX 合作設計面向軌道資料中心的緊湊型超級運算系統 Kyber Galaxy，計畫 2027 年發射（媒體報導／中）。來源：[[報告_華龍證券_通訊產業週報_20261207]]。
 - NVIDIA 與 SpaceX 合作的 Kyber Galaxy 軌道資料中心機櫃：18 個 compute tray、9 個 switch tray 分置前後；compute board 取消 GPU socket（較 Cordelia 改良）。
 - 84 層 midplane PCB 取代 cable cartridge，採 M10 級 CCL，板 ASP 可達 US$5k 以上（VR200 NVL72 Bianca 板約 US$1.1k）；液冷採 OCP 2026 發表的 ZQD 快接頭。
 - MS 供應鏈調查（channel_check／中，公司未證實）：鴻海／FII 可能為 SpaceX 軌道運算系統唯一組裝夥伴，部署放量約在 2027 年底。
 - 來源：[[報告_MorganStanley_KyberGalaxy太空AI供應鏈_20261201]]。
 
+## 2026-12 GF 證券：Kessel 太空算力供應鏈調研
+
+- 根據 GF 供應鏈調研（estimate／中低）：SpaceX 預計 2027–28 年部署 5GW 太空算力，採 Compact 9U NVL72（代號 Kessel），體積約 1/3，搭載 72 顆約 4,000W 的 Rubin GPU，整櫃 350–400kW，對應約 1 萬櫃。Kessel 採 84 層 midplane 的 cableless 架構，100% 太陽能供電，單迴路液冷加輻射散熱，保留 CUDA 生態，星間互聯約 10Tbps。
+- GF 列受惠股：PCB 台光電與三家中國 midplane PCB 供應商；散熱奇鋐、富世達；ODM 鴻海；太陽能供應鏈倉和。
+- 來源：[[報告_GF_科技產業12月版_202612]]
+
 ## 來源
 
+- [[報告_GF_科技產業12月版_202612]]（GF 證券（香港），2026-12；科技產業 12 月版，AI 週期進入尾聲觀點）
+- [[報告_華龍證券_通訊產業週報_20261207]]（華龍證券，2026-12-07；通訊行業週報，Kyber Galaxy 2027 年發射報導）
 - [[報告_MorganStanley_KyberGalaxy太空AI供應鏈_20261201]] — Morgan Stanley，2026-12-01；Kyber Galaxy 機櫃與主板佈局、受惠供應鏈。
 - [[memo_Notion_AceCamp_Anthropic退租H200與SpaceX降價_70569676_20261127]] — AceCamp 評論，Notion 日期 2026-11-27；每 GW 租金換算、合約取消窗口、作者模型中的 SpaceX 費用占比。
 

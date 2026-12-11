@@ -1203,3 +1203,4 @@ Goldman Sachs「The next mega trend in AI infrastructure」深入分析 GB300→
 - [[ANET.US(arista)]] — 主導 XPO MSA（12.8T 大型可插拔＋LPO），被視為延緩 CPO 全面替代的交換器品牌商。
 - [[技術_EBO擴束連接器]] — 3M EBO 擴束連接器；玉晶光與 3M 合作範圍含 CPO 光學件
 - [[7772_耀穎光電（櫃）]]
+- [[3717_聯嘉投控（市）]] — 車用 LED 廠，規劃 2027 年 800G／1.6T 可插拔、2028 NPO、2029 CPO 驗證

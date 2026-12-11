@@ -4,7 +4,7 @@ tags:
   - 技術/AI推論
   - 技術/ASIC
   - 產業/AI伺服器
-updated: 2026-11-14
+updated: 2026-12-11
 image_status: "已有來源圖"
 aliases:
   - Stand-alone Vera
@@ -296,6 +296,8 @@ CPU 的序列控制、工具執行與記憶體 I/O，和 GPU／ASIC 的模型運
 
 ## 來源
 
+- [[報告_GF_科技產業12月版_202612]]（GF 證券（香港），2026-12；ASIC 與加速器週期觀點）
+- [[報告_資策會MIC_AIDC運算平台競爭態勢_20261207]]（資策會 MIC，2026-12-07；Tokenomics 與 AIDC 運算平台競爭）
 - [[報告_中信_GPU與ASIC雙線並進_20261119]] — 中信投顧，2026-11-19；GPU／ASIC 出貨時程、台系 ASIC 廠目標價。
 
 - [[memo_使用者_Analog載板資料中心與AI晶片_日期待確認_收錄20261114]] — 使用者提供，原日期未提供，2026-11-14 收錄。
@@ -384,3 +386,18 @@ CPU 的序列控制、工具執行與記憶體 I/O，和 GPU／ASIC 的模型運
 
 - [[MSFT.US(microsoft)]] Maia 300 採台積電 N2、目標至少 100 萬顆、每櫃 96 顆、原生 FP4；公司稱每單位電力推論效能比頂尖 GPU 高 40%。MAI-Base-2 為 2.8 兆參數 MoE（啟用約 800 億），約 16,000 張 GB200、38 天完成預訓練。量體口徑與富邦、Aletheia 不同，見 MSFT 頁。
 - 來源：[[memo_M報_346_特斯拉Roadster與微軟Maia300_20261023]]（M報，2026-10-23；公司宣稱 fact，主持人推估低信心）。
+
+## 2026-12-07 資策會 MIC：Tokenomics 與 AIDC 運算平台競爭
+
+- **AIDC 是把電力轉成 Token 的工廠（thesis／中）**：MIC 把 AI 資料中心的價值衡量分成三階段：買算力（GPU 數量、FLOPS、GPU hours）→ 賣 Token（Token 價格、Token/W）→ 任務成效（每次任務成本、完成率、每 MW 營收）。AIDC 營收約等於 Token/W × 可取得電力，PUE 改善可把更多電力用於 IT。決定 Token 成本的四大指標：部署速度、Tokens/Watt、可靠性（MTBI）與使用年限。
+- **需求與供給（estimate）**：全球 AI 推論 Token 量年增約 4.73 倍；Google 全產品月處理約 3,200 兆 Token。IEA（2026-11）把 2030 年全球資料中心電力容量由 226 GW 上修至 240 GW；2026 年約 120 GW，未來四年新增的 120 GW 中逾 3/4 用於 AI，80% 集中在美國、中國與歐盟。
+- **成本試算（MIC 情境假設）**：10MW AI Factory（70 櫃 GB300 NVL72、5,040 顆 GPU），capex 3.8 億美元（IT 硬體 2.8 億＋機房 1 億），年 opex 2,781 萬美元，每百萬 Token 成本約 1.65 美元；成本結構為 IT 硬體 54%、機房折舊 19%、維運人力 15%、電費 12%。單 GPU 有效輸出約 400 tokens/s，僅約 MLPerf Server 基準的 5%。在此假設下高階模型毛利高，低價模型（如 Gemini 2.5 Flash）毛利可能為負。
+- **算力買賣並存**：新建資料中心需 2–3 年，簽算力合約只需數週。MIC 把業者分為平台型（AWS：Anthropic 10 年逾 1,000 億美元、5GW Trainium）、自持外售型（Google：TPU 經 Oracle 與 Crux AI 外銷）、通路型（Microsoft）、房東型（xAI Colossus：Anthropic 450 億美元租至 2029 年、Google 每月 9.2 億美元）與內用型（Meta Hyperion 由 2GW 擴至 5GW）。
+- **瓶頸由算力移向記憶體與 CPU**：Decode 階段受記憶體頻寬限制；Agentic AI 單任務 Token 用量增加約 3,500 倍，KV cache 由 HBM 分層溢出到 DDR／CXL／NVMe。加速器光譜由通用 GPU、異質分流（大容量 SRAM）、客製 ASIC 到權重固化矽片，越專用 Token/W 越好但越鎖定模型。CPU 單核效能、記憶體頻寬與 CPU-GPU 互連（NVLink-C2C 1.8 TB/s 對 PCIe 6.0 256 GB/s）成為新競爭指標；晶片業者走標準化托盤（MGX、Helios），雲端商走客製（Maia 300、TPU）。
+- 來源：[[報告_資策會MIC_AIDC運算平台競爭態勢_20261207]]（資策會 MIC，2026-12-07；情境試算屬 estimate／中）
+
+## 2026-12 GF 證券：ASIC 與加速器週期觀點
+
+- **GF thesis（中）**：AI 週期進入尾聲，AI 支出 2028 年減速；晶片效能大增使加速器出貨量可能在 2028 年明顯放緩（AMD 樂觀估 2030 年加速器市場 1.4 兆美元）。TPU 2028 年量減價增，競爭格局轉為 Broadcom 占優（v10）；AWS Trainium T4 時程有風險，因 tape-out 能見度低且整體需求下修。
+- **CPU 受惠 Agentic AI**：伺服器 CPU 長期產值逾 2,000 億美元；CoWoS 產能配置 CPU 優先於 GPU／ASIC，AMD Venice 2027 年 CoWoS 產能逾 30 萬片、對應逾 500 萬顆。GF 看好 AMD、載板與封測。
+- 來源：[[報告_GF_科技產業12月版_202612]]

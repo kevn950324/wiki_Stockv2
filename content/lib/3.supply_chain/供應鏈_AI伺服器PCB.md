@@ -11,6 +11,22 @@ updated: 2026-12-07
 
 # 供應鏈_AI伺服器PCB
 
+## 2026-12-08～09 兆豐 PCB 超級循環與 MS Trainium4 供應鏈
+
+- **產值（兆豐引 Prismark）**：2026 年全球 PCB 產值年增 32.1% 至 1,134 億美元，2030 年上看 1,864 億美元（2024–30 CAGR 16.8%）；多層板、HDI、IC 載板占比由 72% 升至 84%，貢獻逾九成增量。台商 PCB 2026 年海內外產值 1 兆 1,365 億元（YoY +24.2%），首度破兆；資本支出逾千億元、年增逾 60%，泰國為 AI 板擴產重心。
+- **NVIDIA 平台（兆豐 estimate）**：單櫃 PCB 價值由 GB300 約 3.7 萬美元升到 Rubin Ultra 約 15.4 萬美元。Vera Rubin（26H2）compute tray 26 層 5 階 HDI、新增 44 層 Midplane；Rubin Ultra（27H2）compute tray 30 層、Midplane 升 M9＋Q 布，switch tray 評估 M9／M10 與 PTFE 混壓。
+- **ASIC 平台**：2027 年起多數平台升級 M9。Trainium 4 為 34 層 3–4 階 HDI、M9＋Q 布；TPU v9 為 28 層 6 階 HDI、M9＋M8；Maia 300 為 40 層以上 M8.5／M9；AMD MI500 為 48–52 層 HDI＋HLC 混壓寬板 M9。一般伺服器 PCIe 6.0 板層由約 20 層升至 20–24 層、CCL 由 M6 升 M7，2027 年滲透率約 20%。
+- **缺料與漲價（兆豐）**：2027 年 Low CTE 玻纖布、CCL、ABF 恐短缺約 20%，部分設備交期長達 30 個月；日東紡四年資本支出由約 800 億上修至約 1,200 億日圓，FY2028 產能擴為 FY2025 的 3 倍，但 2027 年缺口仍擴大。2026 年 CCL 累計漲 30–50%，聯茂 2027 年每季漲 15% 以上；ABF 2027 年缺口逾 15%；AI 鍍膜鑽針報價為白針 6 倍以上，針壽命由千次降至百次。
+- **Trainium4 供應鏈（MS 2026-12-08）**：AWS 確認 Trainium4 UltraServer 2H27 量產；MS 圖列載板 Unimicron／SEMCO／AT&S、CCL EMC／Nanya Plastics／TUC、PCB Gold Circuit／Meiko／First High Tech／WUS／Shengyi Tech、機殼 AVC／Chenbro、組裝 Wiwynn／Jabil、電源 Lite-On／Delta、散熱 AVC／Auras、滑軌 King Slide／Accuride、連接 Bizlink／Amphenol／TE／Lotes。MS 同時因資料中心電力就緒延遲，下修 [[6669_緯穎（市）]] 與 [[2368_金像電（市）]] CY27–28 出貨與 EPS。
+- 兆豐推薦上游 CCL 與材料：[[2383_台光電（市）]]（TP 6,460）、[[6213_聯茂（市）]]（TP 557），並看好騰輝電子-KY、[[8358_金居（市）]]、[[8046_南電（市）]]、[[3037_欣興（市）]]、[[3189_景碩（市）]]。
+- 來源：[[報告_兆豐_PCB產業超級循環_20261209]]（兆豐投顧，2026-12-09）；[[報告_MorganStanley_AI供應鏈_20261208]]（Morgan Stanley，2026-12-08）
+
+![[報告_兆豐_PCB產業超級循環_20261209_005.png]]
+圖說：兆豐整理 PCB 漲價由玻纖布、銅箔往 CCL、載板、PCB 與鑽針傳導的節奏，高階玻纖布與 HVLP4 銅箔缺口延續到 2027–2028 年，是本輪 PCB 超級循環的核心瓶頸。
+
+![[報告_MorganStanley_AI供應鏈_20261208_003.png]]
+圖說：Morgan Stanley 的 AWS Trainium4 伺服器下游供應鏈，從載板、CCL、PCB 到組裝、電源、散熱與連接器，標示 2H27 量產時各環節的台廠位置。
+
 ## 2026-10-22 板廠份額、單板價值與材料瓶頸（產業交流筆記＋中信華通帶展）
 
 - **ASIC 板單價階梯**：AWS T3 主板約 US$1,500 → T4 約 US$4,000（34 層、26 層 HLC＋3 壓 HDI、M9＋二代布）；Google v8 約 US$2,000 多、v9 核心 14 層不到 US$1,000、30–40 層高多層 US$3,000–4,000。T4 2027-01 小量、2H27 放量。
@@ -106,6 +122,7 @@ flowchart TD
 
 ## 相關頁面
 
+- [[6191_精成科（市）]]
 - [[分析_CCL產品組合升級與原料排擠驗證_20261028]]
 - [[分析_PCB鑽針合格孔數與刀具需求驗證_日期待確認]]
 - [[分析_Rubin正交背板材料與良率情境_20260718]]
@@ -175,6 +192,7 @@ flowchart TD
 
 ## 來源
 
+- [[報告_兆豐_2027電子產業展望_20261204]]（兆豐投顧，2026-12-04；2027 電子產業展望，PCB 章節數據與 12-08 兆豐 PCB 報告一致）
 - [[報告_Semianalysis_PCB_20250826]]（AI Server PCB Super Cycle; Copper Foil Content Upgrade，2025-08-26）
 
 ---
