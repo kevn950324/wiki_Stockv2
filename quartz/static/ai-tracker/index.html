@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 算力週期追蹤</title>
+<style>
+:root {
+  --font-anthropic-sans: "Source Sans Pro", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font-anthropic-serif: Georgia, "Noto Serif TC", "PMingLiU", serif;
+  --color-fg: #2b2b2b; --color-fg-muted: #6b6b6b; --color-panel: #ffffff; --color-border-line: #e5e5e5;
+  --cds-border: #d9d9d9; --cds-surface-popover: #ffffff; --cds-shadow-popover: 0 4px 14px rgba(0,0,0,.12);
+  --cds-text-secondary: #6b6b6b; --cds-chart-axis: #9a9a9a; --cds-chart-grid: #ececec;
+  --cds-chart-muted: #9aa5ad; --cds-chart-reference: #b8b8b8;
+  --cds-font-size-caption: 12px; --cds-font-size-body: 15px; --cds-font-size-heading: 19px; --cds-font-size-title: 28px;
+  --cds-font-weight-medium: 600; --cds-radius: 8px;
+  --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 16px; --cds-gap-lg: 24px; --cds-gap-xl: 36px;
+  --cds-pad-xs: 4px; --cds-pad-sm: 8px; --cds-pad-md: 12px; --cds-pad-lg: 16px;
+}
+body { margin: 0; background: #faf8f8; }
+.aitr-page { max-width: 1240px; margin: 0 auto; padding: 24px 20px 48px; }
+.aitr-back { font-size: 13px; color: var(--color-fg-muted); text-decoration: none; }
+.dash-skeleton { background: linear-gradient(90deg, transparent, rgba(128,128,128,.08), transparent); }
+a { color: #284b63; }
+</style>
+<link rel="stylesheet" href="aitr.css">
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+
+<script>
+(function () {
+  const store = {}, calcs = [], draws = {};
+  const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+  window.dash = {
+    colors: ['#2f6b9a', '#d9822b', '#3a8f5c', '#8a5bb0', '#c0504d', '#5b8c99'],
+    data: (id) => store[id] || { status: 'loading', data: null },
+    calc: (id, spec) => calcs.push([id, spec]),
+    draw: (name, fn) => { draws[name] = fn; },
+    setLink: (id) => history.replaceState(null, '', '#' + id),
+  };
+  function runAll() {
+    for (const [id, spec] of calcs) {
+      const ins = spec.inputs.map((k) => store[k]);
+      if (ins.every((d) => d && d.status === 'ok')) {
+        try { store[id] = { status: 'ok', data: spec.fn(...ins.map((d) => d.data)) }; }
+        catch (e) { store[id] = { status: 'error', data: null }; }
+      }
+    }
+    for (const el of document.querySelectorAll('[data-draw]')) {
+      const fn = draws[el.dataset.draw];
+      if (fn && el.offsetParent !== null) fn(el);
+    }
+  }
+  window.addEventListener('DOMContentLoaded', async () => {
+    await Promise.all(['points', 'filings', 'news'].map(async (k) => {
+      try { const r = await fetch(k + '.json', { cache: 'no-cache' }); store[k] = { status: 'ok', data: (await r.json()).rows }; }
+      catch (e) { store[k] = { status: 'error', data: null }; }
+    }));
+    runAll();
+    // 切換分頁後，隱藏區塊裡的圖表要等顯示後才畫得出寬度
+    document.addEventListener('click', (ev) => { if (ev.target.closest('.aitr-tab')) setTimeout(runAll, 0); });
+    let t; window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(runAll, 200); });
+  });
+})();
+</script>
+
+</head>
+<body>
+<div class="aitr-page">
+<a class="aitr-back" href="/">← 回到 Database</a>
+<div class="aitr">
+<h1 class="aitr-title" id="top">AI 算力週期追蹤</h1>
+<p class="aitr-lede">五大 CSP 2027 年資本支出 Cons 為 US$<b data-draw="kpi" data-k="top5-2027" data-f="value" data-source="kpis" data-field="value" data-where="key=top5-2027">—</b>bn，較 2026 年 <b data-draw="kpi" data-k="top5-2027" data-f="chg_pct" data-source="kpis" data-field="chg_pct" data-where="key=top5-2027">—</b>；Anthropic 最新 ARR 為 US$<b data-draw="kpi" data-k="ant-arr" data-f="value" data-source="kpis" data-field="value" data-where="key=ant-arr">—</b>bn（<b data-draw="kpi" data-k="ant-arr" data-f="label" data-source="kpis" data-field="label" data-where="key=ant-arr">—</b>），OpenAI 為 US$<b data-draw="kpi" data-k="oai-arr" data-f="value" data-source="kpis" data-field="value" data-where="key=oai-arr">—</b>bn（<b data-draw="kpi" data-k="oai-arr" data-f="label" data-source="kpis" data-field="label" data-where="key=oai-arr">—</b>）。</p>
+<nav class="aitr-tabs" role="tablist" aria-label="分頁">
+    <button type="button" class="aitr-tab" role="tab" data-tab="overview" aria-selected="false">總覽</button>
+    <button type="button" class="aitr-tab" role="tab" data-tab="labs" aria-selected="false">AI Labs</button>
+    <button type="button" class="aitr-tab" role="tab" data-tab="csp" aria-selected="false">CSP</button>
+    <button type="button" class="aitr-tab" role="tab" data-tab="neo" aria-selected="false">Neocloud</button>
+    <button type="button" class="aitr-tab" role="tab" data-tab="dc" aria-selected="false">資料中心與電網</button>
+    <button type="button" class="aitr-tab" role="tab" data-tab="events" aria-selected="false">申報與新聞</button>
+</nav>
+<section class="aitr-sec" id="overview">
+  <div class="aitr-grid aitr-kpis">
+  <article class="aitr-card aitr-kpi" id="k-top5-2027" data-embeddable>
+    <h3 class="aitr-h3">五大 CSP 2027 年資本支出 Cons</h3>
+    <p class="aitr-big"><span data-draw="kpi" data-k="top5-2027" data-f="value" data-source="kpis" data-field="value" data-where="key=top5-2027">—</span> <span class="aitr-unit">US$bn</span></p>
+    <p class="aitr-sub">較 2026 年 Cons <b data-draw="kpi" data-k="top5-2027" data-f="chg_pct" data-source="kpis" data-field="chg_pct" data-where="key=top5-2027">—</b>，<b data-draw="kpi" data-k="top5-2027" data-f="n" data-source="kpis" data-field="n" data-where="key=top5-2027">—</b> 家</p>
+  </article>
+  <article class="aitr-card aitr-kpi" id="k-ant-rev-2027" data-embeddable>
+    <h3 class="aitr-h3">Anthropic 2027 年營收 Cons</h3>
+    <p class="aitr-big"><span data-draw="kpi" data-k="ant-rev-2027" data-f="value" data-source="kpis" data-field="value" data-where="key=ant-rev-2027">—</span> <span class="aitr-unit">US$bn</span></p>
+    <p class="aitr-sub">較 2026 年 Cons <b data-draw="kpi" data-k="ant-rev-2027" data-f="chg_pct" data-source="kpis" data-field="chg_pct" data-where="key=ant-rev-2027">—</b>，<b data-draw="kpi" data-k="ant-rev-2027" data-f="n" data-source="kpis" data-field="n" data-where="key=ant-rev-2027">—</b> 家</p>
+  </article>
+  <article class="aitr-card aitr-kpi" id="k-ant-arr" data-embeddable>
+    <h3 class="aitr-h3">Anthropic 最新 ARR（公司揭露）</h3>
+    <p class="aitr-big"><span data-draw="kpi" data-k="ant-arr" data-f="value" data-source="kpis" data-field="value" data-where="key=ant-arr">—</span> <span class="aitr-unit">US$bn</span></p>
+    <p class="aitr-sub">截至 <b data-draw="kpi" data-k="ant-arr" data-f="label" data-source="kpis" data-field="label" data-where="key=ant-arr">—</b>；前一筆 <b data-draw="kpi" data-k="ant-arr" data-f="prev_label" data-source="kpis" data-field="prev_label" data-where="key=ant-arr">—</b> 為 <b data-draw="kpi" data-k="ant-arr" data-f="prev" data-source="kpis" data-field="prev" data-where="key=ant-arr">—</b></p>
+  </article>
+  <article class="aitr-card aitr-kpi" id="k-oai-arr" data-embeddable>
+    <h3 class="aitr-h3">OpenAI 最新 ARR（公司揭露）</h3>
+    <p class="aitr-big"><span data-draw="kpi" data-k="oai-arr" data-f="value" data-source="kpis" data-field="value" data-where="key=oai-arr">—</span> <span class="aitr-unit">US$bn</span></p>
+    <p class="aitr-sub">截至 <b data-draw="kpi" data-k="oai-arr" data-f="label" data-source="kpis" data-field="label" data-where="key=oai-arr">—</b>；前一筆 <b data-draw="kpi" data-k="oai-arr" data-f="prev_label" data-source="kpis" data-field="prev_label" data-where="key=oai-arr">—</b> 為 <b data-draw="kpi" data-k="oai-arr" data-f="prev" data-source="kpis" data-field="prev" data-where="key=oai-arr">—</b></p>
+  </article>
+  <article class="aitr-card aitr-kpi" id="k-crwv-rpo" data-embeddable>
+    <h3 class="aitr-h3">CoreWeave 最新 backlog</h3>
+    <p class="aitr-big"><span data-draw="kpi" data-k="crwv-rpo" data-f="value" data-source="kpis" data-field="value" data-where="key=crwv-rpo">—</span> <span class="aitr-unit">US$bn</span></p>
+    <p class="aitr-sub">截至 <b data-draw="kpi" data-k="crwv-rpo" data-f="label" data-source="kpis" data-field="label" data-where="key=crwv-rpo">—</b>；前一季 <b data-draw="kpi" data-k="crwv-rpo" data-f="prev" data-source="kpis" data-field="prev" data-where="key=crwv-rpo">—</b></p>
+  </article>
+  <article class="aitr-card aitr-kpi" id="k-aidc-2030" data-embeddable>
+    <h3 class="aitr-h3">全球 AI 資料中心容量 2030 年 Cons</h3>
+    <p class="aitr-big"><span data-draw="kpi" data-k="aidc-2030" data-f="value" data-source="kpis" data-field="value" data-where="key=aidc-2030">—</span> <span class="aitr-unit">GW</span></p>
+    <p class="aitr-sub">為 2025 年的 <b data-draw="kpi" data-k="aidc-2030" data-f="ratio" data-source="kpis" data-field="ratio" data-where="key=aidc-2030">—</b> 倍，<b data-draw="kpi" data-k="aidc-2030" data-f="n" data-source="kpis" data-field="n" data-where="key=aidc-2030">—</b> 家</p>
+  </article>
+  <article class="aitr-card aitr-kpi" id="k-ercot" data-embeddable>
+    <h3 class="aitr-h3">ERCOT 大負載併網申請</h3>
+    <p class="aitr-big"><span data-draw="kpi" data-k="ercot" data-f="value" data-source="kpis" data-field="value" data-where="key=ercot">—</span> <span class="aitr-unit">GW</span></p>
+    <p class="aitr-sub">截至 <b data-draw="kpi" data-k="ercot" data-f="label" data-source="kpis" data-field="label" data-where="key=ercot">—</b>；八成以上為資料中心</p>
+  </article>
+  </div>
+  <ul class="aitr-legend" aria-label="圖例">
+  <li><i class="aitr-sw aitr-sw-line" data-k="實際"></i>實際</li>
+  <li><i class="aitr-sw aitr-sw-dia" data-k="公司指引"></i>公司指引</li>
+  <li><i class="aitr-sw aitr-sw-ring" data-k="公司財測"></i>公司財測</li>
+  <li><i class="aitr-sw aitr-sw-dash" data-k="Cons"></i>Cons（直條為高低區間）</li>
+  <li><i class="aitr-sw aitr-sw-ring" data-k="單一預估"></i>單一預估</li>
+  <li><i class="aitr-sw aitr-sw-dot" data-k="媒體報導"></i>媒體報導</li>
+</ul>
+  <div class="aitr-grid">
+  <article class="aitr-card" id="ov-p-arr-m-ant" data-embeddable>
+    <h3 class="aitr-h3">Anthropic 逐月 ARR <span class="aitr-unit">US$bn</span></h3>
+    <p class="aitr-sub">月底值；含合作夥伴分成（毛額），不能和 OpenAI 直接比</p>
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="arr-m-ant" data-mode="monthly" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="ov-p-arr-m-oai" data-embeddable>
+    <h3 class="aitr-h3">OpenAI 逐月 ARR <span class="aitr-unit">US$bn</span></h3>
+    <p class="aitr-sub">月底值；淨額。藍色空心長條為內插值（4–8 月）</p>
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="arr-m-oai" data-mode="monthly" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="ov-p-top5-capex" data-embeddable>
+    <h3 class="aitr-h3">五大 CSP 資本支出合計 <span class="aitr-unit">US$bn</span></h3>
+    <p class="aitr-sub">AMZN、MSFT、GOOGL、META、ORCL</p>
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="top5-capex" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="ov-p-ant-rev" data-embeddable>
+    <h3 class="aitr-h3">Anthropic 營收 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="ant-rev" data-source="points"></div>
+  </article>
+  </div>
+</section>
+<section class="aitr-sec" id="labs" hidden>
+  <ul class="aitr-legend" aria-label="圖例">
+  <li><i class="aitr-sw aitr-sw-line" data-k="實際"></i>實際</li>
+  <li><i class="aitr-sw aitr-sw-dia" data-k="公司指引"></i>公司指引</li>
+  <li><i class="aitr-sw aitr-sw-ring" data-k="公司財測"></i>公司財測</li>
+  <li><i class="aitr-sw aitr-sw-dash" data-k="Cons"></i>Cons（直條為高低區間）</li>
+  <li><i class="aitr-sw aitr-sw-ring" data-k="單一預估"></i>單一預估</li>
+  <li><i class="aitr-sw aitr-sw-dot" data-k="媒體報導"></i>媒體報導</li>
+</ul>
+  <div class="aitr-grid">
+  <article class="aitr-card" id="p-arr-m-ant" data-embeddable>
+    <h3 class="aitr-h3">Anthropic 逐月 ARR <span class="aitr-unit">US$bn</span></h3>
+    <p class="aitr-sub">月底值；含合作夥伴分成（毛額），不能和 OpenAI 直接比</p>
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="arr-m-ant" data-mode="monthly" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-arr-m-oai" data-embeddable>
+    <h3 class="aitr-h3">OpenAI 逐月 ARR <span class="aitr-unit">US$bn</span></h3>
+    <p class="aitr-sub">月底值；淨額。藍色空心長條為內插值（4–8 月）</p>
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="arr-m-oai" data-mode="monthly" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-ant-rev" data-embeddable>
+    <h3 class="aitr-h3">Anthropic 營收 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="ant-rev" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-ant-arr" data-embeddable>
+    <h3 class="aitr-h3">Anthropic ARR <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="ant-arr" data-mode="date" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-oai-rev" data-embeddable>
+    <h3 class="aitr-h3">OpenAI 營收 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="oai-rev" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-oai-arr" data-embeddable>
+    <h3 class="aitr-h3">OpenAI ARR <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="oai-arr" data-mode="date" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-ant-gw" data-embeddable>
+    <h3 class="aitr-h3">Anthropic 年底算力 <span class="aitr-unit">GW</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="ant-gw" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-oai-gw" data-embeddable>
+    <h3 class="aitr-h3">OpenAI 年底算力 <span class="aitr-unit">GW</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="oai-gw" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-ant-cc" data-embeddable>
+    <h3 class="aitr-h3">Anthropic 算力成本 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="ant-cc" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-oai-cc" data-embeddable>
+    <h3 class="aitr-h3">OpenAI 算力成本 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="oai-cc" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-ant-fcf" data-embeddable>
+    <h3 class="aitr-h3">Anthropic 自由現金流 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="ant-fcf" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-oai-fcf" data-embeddable>
+    <h3 class="aitr-h3">OpenAI 自由現金流 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="oai-fcf" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-xai-rev" data-embeddable>
+    <h3 class="aitr-h3">SpaceX AI（xAI）營收 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="xai-rev" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-xai-gw" data-embeddable>
+    <h3 class="aitr-h3">SpaceX AI（xAI）年底算力 <span class="aitr-unit">GW</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="xai-gw" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-mm-rev" data-embeddable>
+    <h3 class="aitr-h3">MiniMax 營收 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="mm-rev" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-zp-rev" data-embeddable>
+    <h3 class="aitr-h3">智譜營收 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="zp-rev" data-source="points"></div>
+  </article>
+  </div>
+  <h2 class="aitr-h2" id="arrm-h">逐月 ARR 明細</h2>
+  <div class="aitr-tablewrap" id="arrm" data-embeddable>
+    <table class="aitr-table" data-source="points" data-row-key="key">
+      <thead><tr><th data-field="x">月份</th><th data-field="series">公司</th><th data-field="value" class="num">ARR（US$bn）</th><th>較上月</th><th data-field="kind">類別</th><th data-field="label">期間</th><th data-field="asof">資料日期</th></tr></thead>
+      <tbody data-draw="arrm"></tbody>
+    </table>
+  </div>
+</section>
+<section class="aitr-sec" id="csp" hidden>
+  <ul class="aitr-legend" aria-label="圖例">
+  <li><i class="aitr-sw aitr-sw-line" data-k="實際"></i>實際</li>
+  <li><i class="aitr-sw aitr-sw-dia" data-k="公司指引"></i>公司指引</li>
+  <li><i class="aitr-sw aitr-sw-ring" data-k="公司財測"></i>公司財測</li>
+  <li><i class="aitr-sw aitr-sw-dash" data-k="Cons"></i>Cons（直條為高低區間）</li>
+  <li><i class="aitr-sw aitr-sw-ring" data-k="單一預估"></i>單一預估</li>
+  <li><i class="aitr-sw aitr-sw-dot" data-k="媒體報導"></i>媒體報導</li>
+</ul>
+  <div class="aitr-grid">
+  <article class="aitr-card" id="p-top5-capex" data-embeddable>
+    <h3 class="aitr-h3">五大 CSP 資本支出合計 <span class="aitr-unit">US$bn</span></h3>
+    <p class="aitr-sub">AMZN、MSFT、GOOGL、META、ORCL</p>
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="top5-capex" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-amzn-capex" data-embeddable>
+    <h3 class="aitr-h3">Amazon 資本支出 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="amzn-capex" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-msft-capex" data-embeddable>
+    <h3 class="aitr-h3">Microsoft 資本支出 <span class="aitr-unit">US$bn</span></h3>
+    <p class="aitr-sub">曆年，含融資租賃</p>
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="msft-capex" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-googl-capex" data-embeddable>
+    <h3 class="aitr-h3">Alphabet 資本支出 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="googl-capex" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-meta-capex" data-embeddable>
+    <h3 class="aitr-h3">Meta 資本支出 <span class="aitr-unit">US$bn</span></h3>
+    <p class="aitr-sub">含融資租賃本金</p>
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="meta-capex" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-orcl-capex" data-embeddable>
+    <h3 class="aitr-h3">Oracle 資本支出 <span class="aitr-unit">US$bn</span></h3>
+    <p class="aitr-sub">財年（6 月至隔年 5 月）</p>
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="orcl-capex" data-fy="1" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-amzn-cloud" data-embeddable>
+    <h3 class="aitr-h3">AWS 營收 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="amzn-cloud" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-googl-cloud" data-embeddable>
+    <h3 class="aitr-h3">Google Cloud 營收 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="googl-cloud" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-msft-cloud" data-embeddable>
+    <h3 class="aitr-h3">Microsoft 雲端營收 <span class="aitr-unit">US$bn</span></h3>
+    <p class="aitr-sub">財年（7 月至隔年 6 月）</p>
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="msft-cloud" data-fy="1" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-orcl-cloud" data-embeddable>
+    <h3 class="aitr-h3">Oracle 雲端營收 <span class="aitr-unit">US$bn</span></h3>
+    <p class="aitr-sub">財年</p>
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="orcl-cloud" data-fy="1" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-amzn-fcf" data-embeddable>
+    <h3 class="aitr-h3">Amazon 自由現金流 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="amzn-fcf" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-msft-fcf" data-embeddable>
+    <h3 class="aitr-h3">Microsoft 自由現金流 <span class="aitr-unit">US$bn</span></h3>
+    <p class="aitr-sub">曆年</p>
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="msft-fcf" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-googl-fcf" data-embeddable>
+    <h3 class="aitr-h3">Alphabet 自由現金流 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="googl-fcf" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-meta-fcf" data-embeddable>
+    <h3 class="aitr-h3">Meta 自由現金流 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="meta-fcf" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-orcl-fcf" data-embeddable>
+    <h3 class="aitr-h3">Oracle 自由現金流 <span class="aitr-unit">US$bn</span></h3>
+    <p class="aitr-sub">財年</p>
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="orcl-fcf" data-fy="1" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-orcl-rpo" data-embeddable>
+    <h3 class="aitr-h3">Oracle RPO <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="orcl-rpo" data-mode="date" data-source="points"></div>
+  </article>
+  </div>
+</section>
+<section class="aitr-sec" id="neo" hidden>
+  <ul class="aitr-legend" aria-label="圖例">
+  <li><i class="aitr-sw aitr-sw-line" data-k="實際"></i>實際</li>
+  <li><i class="aitr-sw aitr-sw-dia" data-k="公司指引"></i>公司指引</li>
+  <li><i class="aitr-sw aitr-sw-ring" data-k="公司財測"></i>公司財測</li>
+  <li><i class="aitr-sw aitr-sw-dash" data-k="Cons"></i>Cons（直條為高低區間）</li>
+  <li><i class="aitr-sw aitr-sw-ring" data-k="單一預估"></i>單一預估</li>
+  <li><i class="aitr-sw aitr-sw-dot" data-k="媒體報導"></i>媒體報導</li>
+</ul>
+  <div class="aitr-grid">
+  <article class="aitr-card" id="p-crwv-capex" data-embeddable>
+    <h3 class="aitr-h3">CoreWeave 資本支出 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="crwv-capex" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-crwv-rpo" data-embeddable>
+    <h3 class="aitr-h3">CoreWeave backlog <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="crwv-rpo" data-mode="date" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-crwv-pwr" data-embeddable>
+    <h3 class="aitr-h3">CoreWeave 已簽約電力 <span class="aitr-unit">MW</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="crwv-pwr" data-mode="date" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-nbis-capex" data-embeddable>
+    <h3 class="aitr-h3">Nebius 資本支出 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="nbis-capex" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-nbis-arr" data-embeddable>
+    <h3 class="aitr-h3">Nebius ARR <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="nbis-arr" data-mode="date" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-iren-capex" data-embeddable>
+    <h3 class="aitr-h3">IREN 資本支出 <span class="aitr-unit">US$bn</span></h3>
+    <p class="aitr-sub">財年（7 月至隔年 6 月）</p>
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="iren-capex" data-fy="1" data-source="points"></div>
+  </article>
+  </div>
+</section>
+<section class="aitr-sec" id="dc" hidden>
+  <ul class="aitr-legend" aria-label="圖例">
+  <li><i class="aitr-sw aitr-sw-line" data-k="實際"></i>實際</li>
+  <li><i class="aitr-sw aitr-sw-dia" data-k="公司指引"></i>公司指引</li>
+  <li><i class="aitr-sw aitr-sw-ring" data-k="公司財測"></i>公司財測</li>
+  <li><i class="aitr-sw aitr-sw-dash" data-k="Cons"></i>Cons（直條為高低區間）</li>
+  <li><i class="aitr-sw aitr-sw-ring" data-k="單一預估"></i>單一預估</li>
+  <li><i class="aitr-sw aitr-sw-dot" data-k="媒體報導"></i>媒體報導</li>
+</ul>
+  <div class="aitr-grid">
+  <article class="aitr-card" id="p-g-aidc" data-embeddable>
+    <h3 class="aitr-h3">全球 AI 資料中心容量（年底） <span class="aitr-unit">GW</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="g-aidc" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-g-aidc-add" data-embeddable>
+    <h3 class="aitr-h3">全球 AI 資料中心年新增容量 <span class="aitr-unit">GW</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="g-aidc-add" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-g-it" data-embeddable>
+    <h3 class="aitr-h3">全球資料中心 IT 容量（年底） <span class="aitr-unit">GW</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="g-it" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-us-it" data-embeddable>
+    <h3 class="aitr-h3">美國資料中心 IT 容量（年底） <span class="aitr-unit">GW</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="us-it" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-us-it-add" data-embeddable>
+    <h3 class="aitr-h3">美國資料中心 IT 年淨增 <span class="aitr-unit">GW</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="us-it-add" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-g-pwr" data-embeddable>
+    <h3 class="aitr-h3">全球 AI 加速器新增耗電 <span class="aitr-unit">GW</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="g-pwr" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-g-accel" data-embeddable>
+    <h3 class="aitr-h3">全球 AI 加速器支出 <span class="aitr-unit">US$bn</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="g-accel" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-tsmc-cowos" data-embeddable>
+    <h3 class="aitr-h3">台積電 CoWoS 年底產能 <span class="aitr-unit">k wpm</span></h3>
+    
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="tsmc-cowos" data-source="points"></div>
+  </article>
+  <article class="aitr-card" id="p-gpu-rent" data-embeddable>
+    <h3 class="aitr-h3">GPU 租賃價格 <span class="aitr-unit">US$/GPU-hr</span></h3>
+    <p class="aitr-sub">依型號與合約期間分列</p><ul class="aitr-legend aitr-legend-sm" aria-label="價格層級">
+      <li><i class="aitr-sw aitr-sw-bar" data-k="隨選中位數"></i>隨選中位數</li>
+      <li><i class="aitr-sw aitr-sw-bar" data-k="市集與現貨"></i>市集與現貨</li>
+      <li><i class="aitr-sw aitr-sw-bar" data-k="超大型雲牌價"></i>超大型雲牌價</li>
+    </ul>
+    <div class="aitr-chart dash-skeleton" data-draw="chart" data-panel="gpu-rent" data-mode="bars" data-source="points"></div>
+  </article>
+  </div>
+  <h2 class="aitr-h2" id="facts-h">電網、許可與融資：單點數字</h2>
+  <div class="aitr-tablewrap" id="facts" data-embeddable>
+    <table class="aitr-table" data-source="points" data-row-key="key">
+      <thead><tr><th data-field="label">項目</th><th data-field="x">期間</th><th data-field="value" class="num">數值</th><th data-field="unit">單位</th><th data-field="kind">類別</th><th data-field="basis">口徑</th><th data-field="asof">資料日期</th></tr></thead>
+      <tbody data-draw="facts"></tbody>
+    </table>
+  </div>
+</section>
+<section class="aitr-sec" id="events" hidden>
+  <h2 class="aitr-h2" id="sec-h">SEC 新申報</h2>
+  <div class="aitr-tablewrap" id="filings-t" data-embeddable>
+    <table class="aitr-table" data-source="filings" data-row-key="acc">
+      <thead><tr><th data-field="date">日期</th><th data-field="entity">公司</th><th data-field="layer">類別</th><th data-field="form">表單</th><th data-field="items">8-K 項目</th><th data-field="url">原文</th></tr></thead>
+      <tbody data-draw="filings"></tbody>
+    </table>
+  </div>
+  <h2 class="aitr-h2" id="news-h">新聞</h2>
+  <div class="aitr-tablewrap" id="news-t" data-embeddable>
+    <table class="aitr-table" data-source="news" data-row-key="key">
+      <thead><tr><th data-field="date">日期</th><th data-field="topic">主題</th><th data-field="entity">對象</th><th data-field="headline">標題</th><th data-field="summary">摘要</th><th data-field="source">媒體</th><th data-field="url">連結</th></tr></thead>
+      <tbody data-draw="news"></tbody>
+    </table>
+  </div>
+</section>
+<details class="aitr-foot" id="defs">
+  <summary>名詞與算法</summary>
+  <ul>
+    <li>Cons：各機構最新一筆預估的加權平均。一致預期權重最高，個別機構次之，專家與媒體再次之；越舊的預估權重越低，超過 180 天不採用。只有一家機構時標成「單一預估」，不算 Cons；一致預期資料本身已彙總多家分析師，即使只有一筆也標 Cons。</li>
+    <li>實際：公司財報或申報數字。公司指引：公司公開給的區間或目標，取中值。公司財測：外流或媒體轉述的公司內部預測，不併入 Cons。</li>
+    <li>口徑：Microsoft 與 Meta 的資本支出含融資租賃；不含融資租賃的機構預估不列入這兩家的 Cons。Oracle、IREN 與 Microsoft 雲端營收用公司財年，其餘用曆年。</li>
+    <li>容量：「AI 資料中心容量」是依加速器出貨推算的 AI 用容量；「資料中心 IT 容量」包含所有用途。兩者口徑不同，分開畫。</li>
+    <li>五大 CSP＝Amazon、Microsoft、Alphabet、Meta、Oracle。名單不同的合計（例如含中國 CSP 的前九大）不併入。</li>
+  </ul>
+</details>
+</div>
+</div>
+<script src="aitr.js" defer></script>
+</body>
+</html>
