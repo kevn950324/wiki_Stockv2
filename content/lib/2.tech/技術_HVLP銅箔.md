@@ -5,7 +5,7 @@ tags:
   - 產業/AI伺服器
   - 環節/PCB材料
 maturity: developing
-updated: 2026-12-02
+updated: 2026-12-16
 aliases:
   - HVLP
   - HVLP4
@@ -117,6 +117,12 @@ gantt
 
 ## 近期營運與研究更新
 
+### 2026-12-10 GFHK：HVLP4 2027 年供給緩解，2028 年取決於 HVLP5
+- HVLP4 已廣泛用於 NVIDIA Rubin（compute、switch、midplane）、AWS T3（UBB 與 switch）、Google V7 switch board 與 V8 全板；2026 年三度漲價，Tier-1 加工費逾 US$30；三井 11 月再漲 15%，GFHK 預期為 2027 年唯一一輪漲價。
+- 產能：全球 HVLP4 約 1.3k 噸／月，Tier-2（德福 2027 年約 1k 噸、銅冠約 400 噸）擴產快於預期，加上三井、金居擴產，2027 年約 3.3k 噸／月；供給缺口由 2026 年 28% 收斂至 2027 年 10%，2028 年可能供過於求。自製表面處理設備進展緩解設備瓶頸（Toyo-Mifune、New Long 交期長）。
+- HVLP5：三井、金居已送樣，預計 2028 年量產、首先用於 Feynman 正交 midplane 或次世代太空伺服器；HVLP4 產線轉 HVLP5 初期約 30% 有效產能損失，2028 年 HVLP5 需求約 450 噸／月（約當 640 噸 HVLP4 產能）。
+- 來源：[[報告_GFHK_CCL產業展望_20261210]]。
+
 ### 2026-11-04 Morgan Stanley：HVLP4 供需與市占模型
 
 - MS 更新 HVLP4 供需模型（納入金居馬來西亞擴產與中韓廠擴產計畫）：2026E 供需比 89%、2027E 108%（供給缺口約 8%）、2028E 87%（過剩約 13%）；比值 >100% 代表供不應求。
@@ -129,6 +135,8 @@ gantt
 來源：[[報告_MorganStanley_金居8358_20261104]]。
 
 ## 來源
+
+- [[報告_GFHK_CCL產業展望_20261210]] — 廣發證券（香港），2026-12-10；HVLP4 供需與 HVLP5
 
 - [[報告_MorganStanley_金居8358_20261104]] — Morgan Stanley，2026-11-04；HVLP4 供需與市占模型
 - [[報告_Semianalysis_PCB_20250826]]（AI Server PCB Super Cycle; Copper Foil Content Upgrade，2025-08-26）

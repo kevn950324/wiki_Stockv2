@@ -14,7 +14,7 @@ tags:
   - 供應鏈/AI伺服器PCB
   - 環節/AI晶片設計
   - 產業/AI伺服器
-updated: 2026-12-01
+updated: 2026-12-16
 aliases:
   - Broadcom
   - 博通
@@ -207,6 +207,13 @@ flowchart LR
 
 ## 近期營運與研究更新
 
+### 2026-12-10 GFHK：F4Q26 優於預期，FY27 AI 營收指引上調至 US$1,250 億（Buy，TP US$500）
+- F4Q26 營收 US$354 億（YoY +97%，高於財測 US$347 億），AI 半導體營收 US$223 億（YoY +245%、占 63%），其中客製 XPU 約占 75%、年增約 270%；半導體解決方案 US$265 億（YoY +140%）、基礎軟體 US$89 億（YoY +28%）；Non-GAAP EPS US$3.91；FY26 AI 營收 US$580 億（YoY +188%）（fact）。
+- F1Q27 指引：營收 US$387 億（YoY +100%），AI 半導體 US$260 億（YoY +209%），毛利率因高記憶體含量 XPU 比重提高降至約 71%，Non-GAAP 營益率維持約 66%。FY27 AI 半導體營收指引由 US$1,150 億上調至 US$1,250 億，需求持續大於供給。
+- 客戶：與五家美國前沿模型業者皆有合作，FY27 預計對 4 家客戶量產 4 款 XPU（FY26 為 3 家），FY28 至少 5 款 XPU 給 4 家客戶；部分 LPS 遞延，已向客戶要求預付款；追蹤約 40 個 2028 年部署站點並已打折估算；對 Anthropic 維持正向，GFHK 認為 OpenAI 約 US$1,300 億現金提供中短期支撐。
+- 競爭：GFHK 預期 v8i／v8i Max 為 2027／28 年主流量，博通可望拿下 v10i 主要案（可能為 Merope，另有 v10t 機會）並較早推出 448G SerDes（Quillfish）；聯發科拿下 v9 屬已知。GFHK 上修 FY27E／28E EPS 7%／10%，TP 調升至 US$500（estimate）。
+- 來源：[[報告_GFHK_博通AVGO_20261210]]。
+
 ### 2026-09-03 富邦法說會議補充
 
 - FY3Q26 營收 US$29.591bn、AI 半導體營收 US$16.7bn；FY4Q26 營收預估 US$34.8bn、AI 半導體 US$21.7bn，分屬法說 fact／estimate。
@@ -265,6 +272,8 @@ v8i Sunfish、v8.5 Whalefish 與 v10 Merope 延續 Broadcom 方案；2027 TPU �
 - 來源：[[活動_BroadcomAVGO_國泰CallMemo_20261210]]（國泰證期研究部，2026-12-10）
 
 ## 來源
+
+- [[報告_GFHK_博通AVGO_20261210]] — 廣發證券（香港），2026-12-10；F4Q26 review（Buy，TP US$500）
 
 - [[活動_BroadcomAVGO_國泰CallMemo_20261210]] — 國泰證期，2026-12-10；FY4Q26 法說、FY27 AI 營收 1,250 億美元。
 

@@ -361,6 +361,8 @@ gantt
 - [[Cybersec 260707 Evercore_Cybercheck round 1]]（2026-07-07）
 - [[Cybersec 260710 WF_Preventive security sees temporary boost]]（2026-07-10）
 
+- [[報告_中信_AI密碼學PQC資安升級_20261215]]（2026-12-15）
+
 ## 相關頁面
 
 - [[分析_Zscaler_CRO交接與非席次計價_20261005]]

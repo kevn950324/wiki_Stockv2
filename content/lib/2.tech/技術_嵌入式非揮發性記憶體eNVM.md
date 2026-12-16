@@ -140,6 +140,10 @@ flowchart LR
 
 圖說：NeoFuse 反熔絲 OTP 的兩個狀態。初始為「1」：閘極氧化層只有少量懸鍵（dangling bond），能障寬、沒有穿隧電流；寫入時在閘極加高壓，高能電荷打斷氧化層鍵結、產生大量新懸鍵（綠點），形成從汲極到閘極的穿隧電流，讀為「0」且終生保持。NeoPUF 就是把兩顆這樣的記憶胞並聯，看哪一顆先形成穿隧路徑。（來源：[[video_力旺_PUF與區塊鏈影像防竄改_2020-12-17]]，力旺投影片第 9 頁）
 
+![[video_力旺_PUF嵌入式NVM_SecureOTP_2023-04-25_0008.png]]
+
+圖說：eFuse 與 NeoFuse 寫入後的實拍對照（力旺稱為「看不見的資料」）。左為傳統 eFuse，燒斷處在顯微影像上清楚可見（紅框）；右為 NeoFuse 陣列，黃框內是已寫入的記憶胞，外觀與未寫入者沒有差別。講者說明 eFuse 斷點用 TEM 或 SEM 就能看出，NeoFuse 寫入前後則分辨不出，因此金鑰不易被物理反向讀出，力旺稱之為內在資料保護（intrinsic data protection）。右側列出 NeoFuse 的應用：顯示驅動、PMIC、感測器、相機、MCU、多媒體、車用、RFID、DRAM、連網晶片。（來源：[[video_力旺_PUF嵌入式NVM_SecureOTP_2023-04-25]]，力旺投影片第 8 頁，影片 06:18）
+
 ![[video_力旺_PUFrt硬體信任根_2020-06-24_0009.png]]
 
 圖說：PUFrt 整合巨集的分層。最上層 PRTC 是標準 APB 介面與讀寫權限控制；中間 PUFtrng（動態熵、真亂數）與 PUFuid（靜態熵、晶片唯一 ID）；下層 PUFkeyst 是以 PUF 自我加密的 OTP 金鑰儲存；最底層是 NeoFuse／NeoPUF 硬巨集，外圍加上完整防竄改設計。數位部分約 4 萬 gate。（來源：[[video_力旺_PUFrt硬體信任根_2020-06-24]]，PUFsecurity 投影片第 9 頁）

@@ -9,7 +9,7 @@ tags:
   - 環節/雲端基礎設施
   - 環節/雲端資料庫
   - 產業/AI資料基礎設施
-updated: 2026-12-01
+updated: 2026-12-16
 aliases:
   - Oracle
   - ORCL
@@ -23,6 +23,9 @@ related_companies:
   - "[[2382_廣達（市）]]"
   - "[[3231_緯創（市）]]"
   - "[[索爾思光電（未）]]"
+  - "[[NVDA.US(nvidia)]]"
+  - "[[GOOGL.US(alphabet)]]"
+  - "[[META.US(meta)]]"
 ---
 
 # ORCL.US(oracle)
@@ -53,6 +56,7 @@ Oracle Corporation（ORCL.US）是全球最大的企業資料庫廠商，近年�
 
 | 期間 | 總營收（$M）| OCI 營收（$M）| OCI YoY | RPO（$bn）| EPS |
 |------|------------|--------------|---------|-----------|-----|
+| F2Q27（2026-09~11）| 22,089（YoY +38%）| 10,000（約）| +146% | 638 | $2.04 |
 | F4Q26（2026-03~05）| 19,184 | 5,787 | +92% | 638 | $2.11 |
 | F3Q26（2025-12~26-02）| 17,127 | 4,902 | +49% | 553 | — |
 
@@ -93,6 +97,10 @@ Oracle Corporation（ORCL.US）是全球最大的企業資料庫廠商，近年�
 | 2027H1 | Shackleford / Doña Ana 資料中心開始客戶交付 | ⭐⭐⭐ | Shackleford 已有 115MW 上線 |
 | 2028（券商估計） | 多數 OpenAI 合約容量可能上線 | ⭐⭐⭐ | 分批交付，須核對上電及驗收。[[時程_2026能源與AI電力設備]] |
 | FY27 | Oracle Health AI 版 Cerner 推出，預期重返雙位數成長 | ⭐⭐ | — |
+| 2027-01 | Shackelford 開始交付 Vera Rubin 產能 | ⭐⭐⭐ | F2Q27 法說（2026-12-15） |
+| 2027 夏季 | Michigan Saline 開始交付 | ⭐⭐ | F2Q27 法說 |
+| 2026-12 | New Mexico 天然氣管線預期取得 FERC 核准 | ⭐⭐ | F2Q27 法說 |
+| 2H FY28 | 自由現金流轉正；FY29 FCF 300 億美元以上 | ⭐⭐⭐ | 公司中期目標 |
 
 ---
 
@@ -170,6 +178,19 @@ flowchart LR
 
 圖說：Bernstein 將 Oracle 對 OpenAI 供應算力的估計營收按場址、早期 Microsoft 協議及曆年分列。圖中營收為券商估計。
 
+## 2026-12-15 F2Q27 財報法說（國泰證期 call memo）
+
+- F2Q27 營收 220 億美元（YoY +38%），較財測高出近 10 億美元；雲端營收 143 億美元（YoY +80%）；OCI 營收 100 億美元（YoY +146%，高於 F1Q27 的 121%、F4Q26 的 93%）；雲端應用 43 億美元（YoY +10%）；資料庫 YoY +24%，其中 Multi-cloud 資料庫 YoY +208%。Non-GAAP 營業利益 93 億美元、營利率 42%；Non-GAAP EPS 2.04 美元（fact）。
+- RPO 6,380 億美元（YoY +1,150 億美元）；本季新簽 OCI 合約 420 億美元、客戶逾 3,600 家（348 家簽約逾 100 萬美元），多數附預付款。部分合約因美國商務部遠端存取先進半導體新暫行規則自 RPO 移除，季內已重簽大部分、條件持平或更佳，其餘於 12 月前幾週補足；未來 12 個月轉營收比重升至 15%、另 39% 於 13–36 個月內轉換。
+- 交付：本季於 7 國交付 77 個專案，1HFY27 交付產能已超過 FY26 全年；多數 GPU 提前至少 6 週，供電至產生營收平均不到 35 天；Abilene 已完全交付（455,000 顆 GB200、IT 負載 832MW）；交付產能 70% 來自最大站點以外的 12 個 100–500MW 站點。GPU 使用率 98%，核心運算與儲存（不含 GPU）YoY +63%。
+- 合作：與 NVIDIA、AMD、Broadcom 導入最新加速器；將於 OCI 部署大型 Google TPU 叢集，Google 亦將向 OCI 租用 GPU 叢集支應 Gemini；已提供 Meta 逾 100,000 顆 GPU；Microsoft Bing GPU 叢集到期不續約，以溢價 12% 轉售並於 6.5 小時內重新配置；新增 AI 實驗室客戶 Safe Superintelligence、River AI、Advanced Machine Intelligence Labs。
+- 現金流與資本支出：營業現金流 64 億美元、自由現金流 -244 億美元；F2Q27 資本支出 310 億美元（部分 3Q 支出提前），FY27 資本支出維持 900–950 億美元、淨現金流出約 700 億美元，2HFY27 自由現金流約 -50 億美元。本季募資 200 億美元（股權與優先票券各約 100 億美元），FY27–FY30 投資週期資金已全數到位。
+- 資金橋接：客戶預付款約 400 億美元、客戶自帶硬體約 450 億美元、供應商融資約 250 億美元，可減少、免除或移轉 FY27–FY28 部署 7GW 算力所需前期資本約一半；10-Q 將揭露 157 億美元供應商承諾融資額度（固定利率 5.5%、五年攤還）。
+- 指引：F3Q27 營收 YoY +36～40%、雲端營收 YoY +75～81%、Non-GAAP EPS 2.03～2.11 美元；FY27 營收維持 900 億美元以上，Non-GAAP EPS 上修至 8.10 美元以上；F3Q／F4Q 營利率因 Shackelford 爬坡略低。重申 FY30 營收 2,250 億美元以上、淨負債／調整後 EBITDA 低於 3.5 倍。
+- Q&A：需求為歷來最高、訓練與推論皆未放緩；對 OpenAI 合作持續有信心，整體需求高於 OpenAI 需求；New Mexico 因州內政治變動較困難，Wisconsin 併網申請審查中；大型合約多無延遲交付罰則。
+- 來源：[[活動_OracleORCL_國泰CallMemo_20261215]]。
+- 富邦證券法人業務處同場 memo 補充：Universal Credits 擴大後 Sonesta 由旅館與餐飲系統擴展至 Fusion、MGM 在 Fusion 財務後上線 OPERA Cloud；Fusion 本季消耗逾 1 兆 token（QoQ +41%）、NetSuite 逾 3.1 萬家客戶使用 AI，客戶可加購 token 套組與進階 AI 應用（如 Texas Health Resources）；Oracle 同時是 OpenAI 的客戶、算力供應商與模型分銷商。法說前賣方評等多為買進／Overweight，目標價區間 180–325 美元（Bernstein 325、Citi 270、Wells Fargo 250），Morgan Stanley 為 Equal-weight／180 美元（[[報告_富邦_OracleORCL_20261215]]）。
+
 ## 來源
 
 - [[報告_BofA_超大型雲端業者債務供給與資本支出_20261117]] — BofA 信用研究，2026-11-17；Overweight、US$19bn 供應商融資、資本支出口徑、FY27／FY28 財測與利差。
@@ -217,6 +238,8 @@ flowchart LR
 - [[memo_SemiAnalysis_中國內蒙古Galaxy園區800VDC與SGLS_20261107]]（2026-11-07；Abilene 園區由 Crusoe 開發並租給 Oracle、為 OpenAI 營運，約 820MW 關鍵 IT 容量，與中國 Envision Galaxy 800MW 園區對照；信件版截斷，信心中）
 
 - [[報告_MorganStanley_緯穎6669_20261108]]（2026-11-08）
+- [[活動_OracleORCL_國泰CallMemo_20261215]] — 國泰證期研究部 call memo，F2Q27 財報法說（2026-12-15）
+- [[報告_富邦_OracleORCL_20261215]] — 富邦證券法人業務處，F2Q27 財報會議 memo（2026-12-15）
 
 ## 相關頁面
 

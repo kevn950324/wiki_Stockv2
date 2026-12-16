@@ -6,7 +6,7 @@ tags:
   - 產業/半導體
   - 技術/PQC
 maturity: developing
-updated: 2026-12-11
+updated: 2026-12-16
 aliases:
   - PQC
   - 後量子密碼
@@ -102,6 +102,7 @@ flowchart LR
 - **CPU 與資安 ASIC**：GFHK 認為 PQC 讓防火牆、ADC、VPN、HSM 需要更多 CPU 資源；[[INTC.US(intel)]] 與 [[FTNT.US(fortinet)]] 合作開發 SP6（2026-12-07）。
 - **硬體信任根**：[[3529_力旺（市）]] PUF-PQC 2026-01 前取得 NIST FIPS 203／204／205 與 SP 800-208 驗證，3Q26 法說稱伺服器 BMC 與 HPC 業者已導入；MS 2026-12-06 列力旺為 Top Pick，[[5274_信驊（市）]] BMC 預期最先導入，再來是 SSD 控制器、CXL 與 Arm CPU（[[報告_MorganStanley_量子安全PUF-PQC力旺_20261206]]）。PUFrt 已納入 [[ARM.US(arm)]] Neoverse CSS V3 的 RSE（[[research_ArmNeoverseCSSV3與力旺PUFrt生態系_2026-12-07]]）。
 - **MS 直播補充（2026-12-11）**：MS 分析師 Daniel 把資安拆成兩層：上層密碼與演算法持續更新，底層金鑰（RoT，核心是 PUF 晶片指紋，廣義也含密碼引擎）不論演算法怎麼換都需要，晶片被竄改則上層防護失效。他稱目前資料中心伺服器尚未搭載 PQC，並以個人判斷推測前沿 AI 模型可能已能在既有半導體上模擬量子破解、Q-Day 或提前至 2028–2029 年（rumor／低，與 CIRG 對 Anthropic 論文「不威脅現行標準」的判定不同，並列保留）。RoT TAM 算法：IP 端＝晶圓價值 × 授權費率（幾個百分點到 3%），獨立 RoT 晶片以伺服器板數估算；粗估 NVIDIA 資料中心 GPU 單一客戶 IP TAM 約 US$10 億（estimate／中低）。競爭上 MS 認為 [[SNPS.US(synopsys)]] SRAM PUF 需校正、未達 Caliptra 2.0 且未進台積電 library，Rambus 與矽谷新創規格未達標，3nm 以下目前只有 [[3529_力旺（市）]] 可選（[[活動_MorganStanley_新經濟熱點前瞻直播_20261211]]）。
+- **中信投顧 PQC 資安升級週期（2026-12-15）**：NSA 呼籲加速 PQC 轉換；Global Risk Institute 預期量子電腦未來 15 年約 50% 機率破解現有公鑰演算法。[[Anthropic（未）]] 提出新型量子演算法，將部分特殊晶格問題時間複雜度由指數級降至準多項式級，尚不足以破解現行 ML-KEM／ML-DSA，但挑戰既有安全假設。美國聯邦機構須於 2030 年前支援 TLS 1.3，2030 年底與 2031 年底前分別完成高優先系統 PQC 金鑰建立與數位簽章遷移，2031–2035 年淘汰易受量子攻擊的公鑰演算法；24 個受調查聯邦機構僅 1 個完整建立優先加密資產清單。企業調查 97% 計畫未來 2 年投入 PQC 預算、58% 預計投入 6–10% 資安預算（美國 52% 至少 11%），目前僅 14% 企業採用 PQC 金鑰建立；ML-KEM 公鑰 800–1,568 bytes、密文 768–1,568 bytes，傳輸負擔較大，可能帶動舊網路與硬體提前汰換。IDC 估 2030 年全球資安市場 2,930 億美元，雲端、身分、資料安全 CAGR 21%／18%／16%。Glassnode 統計約 30% 比特幣公鑰已公開，約 70% 曝險源自資產託管等操作、約 40% 與交易所相關。受惠名單：網路基礎架構 [[PANW.US(palo alto networks)]]、[[FTNT.US(fortinet)]]；雲端與零信任 [[NET.US(cloudflare)]]、[[ZS.US(zscaler)]]；端點與平台 [[CRWD.US(crowdstrike)]]（[[報告_中信_AI密碼學PQC資安升級_20261215]]）。
 - **FPGA 與加速卡**：[[LSCC.US(lattice semiconductor)]] 低功耗 FPGA 做可重組安全功能與信任根，[[QUIK.US(quicklogic)]] eFPGA IP 讓 ASIC 保留演算法彈性，[[SILC.US(silicom)]] FPGA PCIe 加密加速卡支援 PQC（GFHK，2026-12-07）。
 - **大型主機汰換**：[[IBM.US(ibm)]] Crypto Express 8S 在 z16／z17 支援 PQC；2022 年 5 月前的舊機型可能需整機汰換（GFHK，2026-12-07）。
 
@@ -123,6 +124,10 @@ flowchart LR
 > [!note] 信心水準
 > 政策時程（NIST、NSA、EO 14412、Cloudflare 2027 年目標）與力旺 NIST 驗證為官方或公司揭露，信心高。設備汰換規模、CPU／FPGA 需求增量、安全 NOR ASP 3–4 倍為券商 estimate 或 thesis，信心中。Lattice、QuickLogic、Silicom 只有 GFHK 一份來源點名，尚無公司端 PQC 營收揭露，信心中低。
 
+![[報告_中信_AI密碼學PQC資安升級_20261215_004.png]]
+
+圖說：中信整理 Anthropic 新演算法與既有傳統、量子演算法在不同晶格維度（256～16,384）下的理論運算步驟數（以 2 為底的對數）；維度 16,384 時傳統演算法 3,347、既有量子演算法 2,023、Anthropic 784，顯示 AI 推動的演算法改進可大幅縮減特定晶格問題的運算規模，是 PQC 遷移急迫性上升的論據之一。
+
 ## 技術瓶頸 / 風險
 
 - **營收時間差**：晶片信任根要等設計案在 2028–2030 年量產才有權利金；台股軟體 2027 年編預算、2028 年後才可能兌現，評價已先反映（[[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]）。
@@ -139,6 +144,8 @@ flowchart LR
 - [[技術_EDR與XDR]]
 
 ## 來源
+
+- [[報告_中信_AI密碼學PQC資安升級_20261215]] — 中信投顧美股策略，2026-12-15
 
 - [[活動_MorganStanley_新經濟熱點前瞻直播_20261211]] — Morgan Stanley 週五直播逐字稿，2026-12-11
 - [[報告_GFHK_資安產業_20261208]] — 廣發證券（香港），2026-12-07

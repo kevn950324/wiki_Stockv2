@@ -255,6 +255,8 @@ flowchart LR
 
 - [[活動_SalesforceCRM_國泰CallMemo_20261202]]（2026-12-02）
 
+- [[報告_富邦_OracleORCL_20261215]]（2026-12-15）
+
 ## 相關頁面
 
 - [[0100.HK(minimax)]]
