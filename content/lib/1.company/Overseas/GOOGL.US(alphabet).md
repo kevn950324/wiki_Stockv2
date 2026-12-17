@@ -347,6 +347,7 @@ COT 路線保有核心 compute 設計，[[2454_聯發科（市）]] 提供部分
 
 ## 來源
 
+- [[報告_MorganStanley_Anthropic首次覆蓋_20261214]]（Morgan Stanley，2026-12-14；Anthropic 對 Google 算力承諾 US$121.3bn（2026-04～2033-07），MS 估 Anthropic 在 Google 的算力 '25／'26／'27／'28 為 0.4／1.4／2.4／8.4 GW；YE28 Google 訓練／研發算力 14.2 GW 對 Anthropic 18.7 GW，Gemini 為主要競爭者，estimate／中）
 - [[報告_群益講座_3.2T光電晶片測試與量產_20261208]] — 群益講座（Latitude Design Systems），2026-12-08；Google AI Hong Liu 參與 Tower TGS USA 2026 AI 資料中心座談：大型 AI 叢集需高頻寬、低功耗互連。
 - [[報告_SemiAnalysis_GDPx近期模型評測_20261126]]（SemiAnalysis，2026-11-26；Gemini 4 Carbon／Neon 排第五／六、快取成本）
 - [[報告_BofA_超大型雲端業者債務供給與資本支出_20261117]]（BofA 信用研究，2026-11-17；Overweight、2027 資本支出 US$350bn）

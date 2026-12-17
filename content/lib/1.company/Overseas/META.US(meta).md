@@ -271,6 +271,7 @@ Meta 未納創意的基準模型：30萬顆、TK3 毛利假設下約增創意年
 
 ## 來源
 
+- [[報告_MorganStanley_Anthropic首次覆蓋_20261214]]（Morgan Stanley，2026-12-14；MS 估 Meta YE28 訓練／研發／內部使用算力 17.1 GW，次於 Anthropic 18.7 GW；Meta 以既有本業資金支應前沿模型，被列為壓低 token 價格的主要風險，estimate／中）
 - [[活動_MorganStanley_新經濟熱點前瞻直播_20261211]] — Morgan Stanley 週五直播，2026-12-11；MS 推估 Meta 網通晶片為世芯第二大客戶。
 - [[報告_中信_晶心科6533_20261204]] — 中信投顧，2026-12-04；晶心科報告列 Meta 為公開 RISC-V IP 客戶，北美另有 3 家 CSP 與指標大廠客戶。
 - [[報告_BofA_超大型雲端業者債務供給與資本支出_20261117]] — BofA 信用研究，2026-11-17；Marketweight、2027 資本支出 US$250bn、發債預估與利差。

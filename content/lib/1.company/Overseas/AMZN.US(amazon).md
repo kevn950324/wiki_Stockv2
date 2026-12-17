@@ -168,6 +168,7 @@ FOMOSoc 引 Business Insider（10 月中）稱 AWS 內部「早期機櫃接收�
 
 ## 來源
 
+- [[報告_MorganStanley_Anthropic首次覆蓋_20261214]]（Morgan Stanley，2026-12-14；Anthropic 對 Amazon 算力承諾 US$110.0bn（2026-05～2036-04），MS 估 Anthropic 在 AWS 的算力 '25／'26／'27／'28 為 1.0／2.0／3.5／5.0 GW；Amazon 開源權重 Ergo 列為壓價風險，estimate／中）
 - [[活動_MorganStanley_新經濟熱點前瞻直播_20261211]]（Morgan Stanley 週五直播，2026-12-11；Trainium3 對外銷售、2027 年 ≤200 萬顆、Trainium4 每美元 token 約 5 倍）
 - [[報告_GF_CPO加速與個股影響_20260929]]（GF Securities (HK)，2026-09-29；Trainium 4 tape-out 能見度低，上市延到 1Q28；AWS 6.4T NPO OE 用量 2H27E／2028E 為 0／12M 個，estimate／中）
 - [[報告_BofA_超大型雲端業者債務供給與資本支出_20261117]]（BofA 信用研究，2026-11-17；US$80bn 供應商融資、資本支出與發債預估）
@@ -292,6 +293,8 @@ FOMOSoc 引 Business Insider（10 月中）稱 AWS 內部「早期機櫃接收�
 - [[報告_Citi_信邦3023_20261209]]（2026-12-09）
 
 - [[報告_MorganStanley_AI供應鏈_20261208]]（2026-12-08）
+
+- [[報告_玉山_信邦3023_20261217]]（2026-12-17）
 
 ## 相關頁面
 

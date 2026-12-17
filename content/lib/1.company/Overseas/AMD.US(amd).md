@@ -344,6 +344,7 @@ MI550 半配置 2H27、完整配置 1H28，16／32 GPU rack 約 100／200kW+、5
 
 ## 來源
 
+- [[報告_MorganStanley_Anthropic首次覆蓋_20261214]]（Morgan Stanley，2026-12-14；Anthropic 對 AMD 算力採購 CY2027 逾 US$20bn、無固定金額承諾，AMD GPU 為 Anthropic 四種可調度晶片之一，estimate／中）
 - [[報告_GF_CPO加速與個股影響_20260929]]（GF Securities (HK)，2026-09-29；AMD 6.4T NPO OE 2027E／2028E 為 0.5M／1.7M 個，estimate／中）
 - [[memo_Notion_AceCamp_Microsoft_FY27資本支出與Maia300_70569696_20261127]]（Azure 調研（三），Notion 日期 2026-11-27；Microsoft 加速卡份額約 4%、框架協議成因，匿名專家／低至中）
 - [[活動_日月光投控3711_專家會議_20261125]]（日月光專家會議，2026-11-25；2028 封裝需求預測、CPU／MI450 供應鏈分工、Amkor 1 萬片合約、MI600 CPO 與 150×240mm 封裝趨勢）

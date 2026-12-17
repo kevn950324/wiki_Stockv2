@@ -608,6 +608,7 @@ Aletheia 估 2027 生產 950 萬顆 NVIDIA 加速器；單位是 production，�
 
 ## 來源
 
+- [[報告_MorganStanley_Anthropic首次覆蓋_20261214]]（Morgan Stanley，2026-12-14；Anthropic 經 SpaceXAI 租用 NVIDIA GPU 最高 US$120.5bn（至 2029 年、2027 年初後可提前 90 天解約），NVIDIA GPU 為 Anthropic 四種可調度晶片之一；Nemotron 開源權重模型列為壓價風險，estimate／中）
 - [[報告_GoldmanSachs_京元電子2449_20261208]] — Goldman Sachs，2026-12-08；次世代 AI GPU 2027 年起放量、測試時間拉長，京元電為主要 final test 夥伴。
 - [[報告_GF_CPO加速與個股影響_20260929]] — GF Securities (HK)，2026-09-29；Spectrum-X CPO 交換器已量產，出貨 4Q26／1Q27／2Q27／2027 為 15k／16k／30k／100k 台；NVL576 scale-up 2H27E 導入、預期全面採 NPO（每顆 ASIC 配 4 個 3.2T OE）；Feynman 的 CPO 版為 QM6 配 6 個 6.4T OE。estimate／中。
 - [[memo_Notion_AceCamp_Microsoft_FY27資本支出與Maia300_70569696_20261127]] — Azure 調研（三），Notion 日期 2026-11-27；Microsoft AI 加速卡採購配比。匿名專家，低至中。
@@ -1042,6 +1043,11 @@ Aletheia 估 2027 生產 950 萬顆 NVIDIA 加速器；單位是 production，�
 - [[報告_Citi_萬潤6187_20261210]]（2026-12-10）
 
 - [[報告_MorganStanley_NVL72機櫃出貨_20261210]]（2026-12-10）
+
+- [[報告_中信_富喬1815_20261216]]（2026-12-16）
+
+- [[報告_MorganStanley_ODM與OEM_20261215]]（2026-12-15）
+- [[報告_凱基_太空資料中心與Neocloud_20261216]]（2026-12-16）
 
 ## 相關頁面
 

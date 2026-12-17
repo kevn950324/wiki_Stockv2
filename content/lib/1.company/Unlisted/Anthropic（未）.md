@@ -21,6 +21,8 @@ aliases:
   - Claude Mythos 5.2
   - Claude Cowork
   - Cyber Verification Program
+  - Anthropic Direct
+  - Lake Mariner
 related_companies:
   - "[[AMZN.US(amazon)]]"
   - "[[GOOGL.US(alphabet)]]"
@@ -203,6 +205,25 @@ SemiAnalysis 調查 >50 家企業（Databricks AI Summit，2026-06）：
 
 ## 近期營運與研究更新
 
+### 2026-12-14 Morgan Stanley 首次覆蓋：Overweight、TP US$175、Top Pick
+
+- **評等與估值（estimate／中）**：Morgan Stanley（Brian Nowak 等）於上市後靜默期結束時首次覆蓋，給 **Overweight**、列 **Top Pick**、產業觀點 Attractive，目標價 **US$175**（2026-12-10 收盤 US$116.20，上檔約 50%）。估值為 2028E 營收約 US$276bn × **12x EV/Sales**，扣除 YE27 淨負債 US$11.2bn 後除以 YE27 完全稀釋股數 189.8 億股；12x 等於雲端大廠／軟體同業 2028E EV/Sales 平均，比 DDOG／SNOW（約 9x）溢價約 30%，理由是 2027–2030E 營收 CAGR 72%（DDOG／SNOW 16%／21%）。經成長調整後約 0.17x '28 EV/Sales/Growth，比雲端大廠／軟體中位數（約 0.3x）折價約 40%。上檔與下檔比約 4:1。
+- **情境**：樂觀 US$275（2028E 營收 US$314bn × 17x，2027–30E CAGR 81%、2030E 調整後 EBIT 利潤率 24%）；基本 US$175（US$276bn × 12x，CAGR 72%、利潤率 20%）；悲觀 US$75（US$218bn × 7x，CAGR 58%、利潤率 14%，對照 MSFT／SPCX 約 6x）。悲觀情境為 Google、Meta 或開源權重模型（AMZN Ergo、NVDA Nemotron）壓低 token 價格並搶走市占，屆時市場會用資本密集的雲端業者估值看待 Anthropic。
+- **營收（estimate／中）**：2026E–2031E 營收 CAGR **78%**，由 2026E US$52.7bn 到 2031E 約 **US$945bn**（2027E 137.4、2028E 275.8、2029E 470.3、2030E 702.5，單位 US$bn）。占企業 IT 支出 TAM 由 2026 年 1.0% 升至 2031 年 10.8%；MS 估 2031 年企業 IT 支出約 US$9tn、Fortune 500 營運費用約 US$17tn、全球知識工作支出約 US$40tn，Anthropic 2031 年只占後者約 2%。MS 2027E 營收 US$137.4bn 高於市場共識 US$133.7bn；2027E Non-GAAP EPS −US$1.29（共識 +US$0.48）。
+- **算力規模（estimate／中）**：年底可用算力 2025 年 1.4 GW → 2026E 4.1 → 2027E 10.9 → 2028E **23.4 GW**（2026–28 CAGR 139%），其中 Anthropic Direct 2027E 3.5 GW、2028E 7.5 GW，其餘來自雲端大廠與 Neocloud。雲端來源拆分（'25／'26／'27／'28）：Amazon 1.0／2.0／3.5／5.0、Google 0.4／1.4／2.4／8.4、Microsoft 0／0／1.0／1.5、Neocloud 0／0.5／0.5／1.0 GW。MS 說明此口徑與雲端大廠自身容量重複計算。約 75–80% 算力用於研究與訓練，MS 估 YE28 用於訓練／研發／內部使用的算力 Anthropic 18.7 GW，高於 Meta 17.1、Google 14.2、SpaceX 3.5 GW。
+- **算力支出與 Anthropic Direct**：算力與基礎設施費用 2026E US$37.9bn → 2028E US$202.6bn → 2031E 約 US$520bn（2026–31 年約 14 倍），占營收由 72% 降至 55%。Anthropic Direct 的做法是先以營運租賃鎖定已供電的機房外殼，晶片則以融資租賃取得、機房上線後才開始付款；占算力支出由 2027 年約 20% 升至 2031 年近一半（2026–31 CAGR 223%）。首例是與 TeraWulf、Fluidstack 合作的紐約 Lake Mariner，3Q26 以 TPU 上線。
+- **算力倍增器（thesis／中）**：MS 認為 Anthropic 正接近遞迴自我改進（RSI）拐點：3Q26 約 90% 程式碼由 Claude 撰寫，Claude 也在找新的「算力倍增器」（架構、資料、較小模型、機房與推論路由最佳化）。每 US$1 算力換得的營收由 2023 年 0.1x 升至 2026 年 1.4x，2027 年因訓練加碼降至 1.1x，2031 年回升至 1.8x。算力可在 Trainium、TPU、NVIDIA GPU、AMD GPU 四種晶片間調度；2028 年每多撥 2 個百分點算力給推論，營收約多 10%（US$25–30bn）。
+- **獲利與現金流（estimate／中）**：調整後 EBIT 2026E −US$1.0bn（−2%）、2027E **−US$19.6bn（−14%）**、2028E +US$3.1bn（1%，損益兩平）、2031E US$241bn（26%）；2026–31 年約 2,750bp 利潤率擴張中約 60% 來自算力與基礎設施的規模槓桿。FCF 2027E 約 −US$59bn 為谷底，2029E 轉正約 US$18bn（4%），2031E 約 US$153bn（16%）。MS 假設不需再增資或舉債：IPO 後現金與約當現金約 US$225–230bn，另有約 US$90bn 策略夥伴與銀行信用額度。
+- **主要風險（MS 列示）**：Google／Meta 及開源權重模型壓低定價；Anthropic Direct 占算力成本由 2% 升至 2028 年 35%，夥伴、融資或監管（如資料中心暫停令）延誤會壓抑成長；模型領先地位在各實驗室間輪替；模型世代失誤；企業從試點到量產變慢；安全考量延後發布（Mythos 先只給 Glasswing 夥伴）；政府監管。
+- **算力合約明細（MS Exhibit 34）**：Google US$121.3bn（2026-04～2033-07）、Amazon US$110.0bn（2026-05～2036-04）、SpaceXAI（NVIDIA GPU）最高 US$120.5bn（2026-05～2029，2027 年初後可提前 90 天解約）、Nscale US$44.6bn（2026-08～2033）、Lambda US$41.3bn（2026-05～2034，其中 US$34.9bn 雙方可終止）、Microsoft US$47.2bn（最高 US$49.2bn，2026-11～2033-06）、AMD 逾 US$20bn（CY2027，無固定金額）。
+- 來源：[[報告_MorganStanley_Anthropic首次覆蓋_20261214]]（Morgan Stanley，2026-12-14；公司揭露數字為 fact，財測、估值與 RSI 論點為 estimate／thesis，信心中）。
+
+![[報告_MorganStanley_Anthropic首次覆蓋_20261214_p05.png]]
+*圖（Morgan Stanley，2026-12-14，Exhibit 2）：藍柱為雲端大廠與 Neocloud 提供的算力，金柱為 Anthropic Direct 自建算力，年底合計由 2025 年 1.4 GW 升至 2028E 23.4 GW；綠線為算力與基礎設施費用（右軸），由 US$7.3bn 升至 US$202.6bn。自建比重自 2027 年起明顯放大。*
+
+![[報告_MorganStanley_Anthropic首次覆蓋_20261214_p32.png]]
+*圖（Morgan Stanley，2026-12-14，Exhibit 34）：Anthropic 七家算力供應商的承諾金額與期間。Google、Amazon、Microsoft 為 7–10 年長約，SpaceXAI 只到 2029 年且可提前解約，AMD 為 2027 年機櫃採購；可看出短期靠 NVIDIA GPU 租賃補缺口、長期轉向 TPU 與自建。*
+
 ### 2026-12-11 Evercore ISI：首次覆蓋後投資人回饋（Outperform，TP US$160）
 
 - **評等與估值（estimate／中）**：Evercore ISI（Kirk Materne 等）於首次覆蓋後彙整投資人五大核心討論焦點，維持 **Outperform**、目標價 **US$160.00**（報告日股價 US$116.20；市值 US$2,115B、EV US$1,893B；52 週區間 US$73.85–128.27）。目標價對應約 **10.7x CY28E EV/Revenue**：以 **65% hyperscaler（4.8x）＋35% 軟體（21.5x）**混合倍數（約 10.6x）乘上 CY28E 營收 US$270B，加計 YE27E 淨現金約 US$102B，除以 YE27 完全稀釋股數 18.7B；短期偏重軟體倍數，後期隨 Anthropic Direct 擴張逐步向 hyperscaler 靠攏。投資人共識為長期上行大於短期風險、企業 AI 採用仍處極早期，爭點在於需要多少耐心。
@@ -245,6 +266,9 @@ SemiAnalysis 調查 >50 家企業（Databricks AI Summit，2026-06）：
 > - **2028E／2030E 營收**：Evercore ISI 估 US$270.3B／US$679.8B，顯著高於 William Blair（US$223.28B／US$414.0B）與富邦（2028F US$213.2B）。
 > - **目標價／合理價**：Evercore ISI 給出目標價 **US$160**（10.7x CY28E EV/Rev，65/35 混合 hyperscaler 與軟體倍數）vs William Blair 合理價 **US$130–150**（17–20x 營收）vs 富邦估市值 US$2.26 兆（17x EV/S）。
 > - **SpaceXAI 退出時點**：Evercore ISI 圖表假設 SpaceXAI 2027E–2029E 維持 0.8 GW、2030E 歸零；AceCamp（2026-11-27）評論則估 SpaceX 算力費用占比 2027 年降至 15%、2028 年起歸零。兩者對合作延續期假設不同，並列保留。
+> - **Morgan Stanley（2026-12-14）加入後**：2027E／2028E 營收 US$137.4B／US$275.8B，與 Evercore ISI（135.6／270.3）接近，高於 William Blair 與富邦；2030E US$702.5B 略高於 Evercore ISI US$679.8B。目標價 **US$175**（12x 2028E EV/Sales）為目前收錄券商最高，對照 Evercore ISI US$160（10.7x）、William Blair US$130–150。
+> - **算力 GW 口徑**：MS 年底可用算力 2026E／2027E／2028E 為 4.1／10.9／23.4 GW（含雲端大廠容量、與其自身容量重複計算），Evercore ISI 總算力容量為 2.2／5.5／10.5 GW，差距約兩倍；Anthropic Direct 2027E／2028E MS 估 3.5／7.5 GW、Evercore ISI 估 1.0／2.9 GW。兩家口徑（年底可用 vs 上線容量）可能不同，並列保留。
+> - **獲利谷底**：MS 估 2027E 調整後 EBIT 利潤率 −14%、2028E 損益兩平；Evercore ISI 以 Compute Margin 2027E 16% 為谷底；William Blair 估 FCF 2027E／2028E 為 −US$23.6bn／−US$20.1bn，MS 為約 −US$59bn／−US$39bn，皆指向 2029 年轉正。
 
 ### 2026-11-30～12-04 格密碼論文、CIRG 評估與 PQC 遷移加速
 
@@ -474,6 +498,7 @@ SemiAnalysis 調查 >50 家企業（Databricks AI Summit，2026-06）：
 
 ## 來源
 
+- [[報告_MorganStanley_Anthropic首次覆蓋_20261214]] — Morgan Stanley，2026-12-14；首次覆蓋 Overweight／Top Pick、目標價 US$175（12x 2028E EV/Sales）、2026–31E 營收 CAGR 78%、算力 23.4 GW（YE28）、Anthropic Direct 與七家算力合約明細、損益兩平 2028E（estimate／中）。
 - [[報告_EvercoreISI_Anthropic首次覆蓋投資人回饋_20261211]] — Evercore ISI，2026-12-11；Outperform、目標價 US$160（10.7x CY28E EV/Rev）、2026E–2030E 每 GW 經濟學、算力來源、產品別營收、TAM 與 12 大風險（estimate／中）。
 - [[報告_GFHK_資安產業_20261208]] — 廣發證券（香港），2026-12-07；AI Labs 資安營收占 2027 年營收 6–8% 估算。
 - [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]] — Notion 主題頁，2026-12-04；格密碼論文、CIRG 評估、NSA／8 巨頭 PQC 聲明與受惠排序。
@@ -616,6 +641,9 @@ Akamai（AKAM，未建頁）於2026-09-24公告與Anthropic擴大合作，提供
 | 2027-03-31 前 | 完成 Class E 員工投票股發行與贖回文件 | 治理 | ⭐ | 依 8-K Exhibit 10.1 Stockholders' Agreement Section 4.1 |
 | 2027 | 算力投資壓抑 Compute Margin 下探低谷（Evercore ISI 估 16%，2026E 為 30%）；總算力升至 5.5 GW（Direct 1.0 GW） | 財務／產能 | ⭐⭐⭐ | [[報告_EvercoreISI_Anthropic首次覆蓋投資人回饋_20261211]] estimate／中 |
 | 2028 | 上線算力由 ~7 GW 升至 ~13 GW（Evercore ISI 估每季須新增 US$31–51B net new ARR 支撐門檻） | 放量／驗證 | ⭐⭐⭐ | [[報告_EvercoreISI_Anthropic首次覆蓋投資人回饋_20261211]] estimate／中 |
+| 2027 | MS 估調整後 EBIT 虧損約 US$19.6bn（−14%）、FCF 約 −US$59bn 為谷底；Anthropic Direct 占算力支出約 20%、自建算力 3.5 GW | 財務／產能 | ⭐⭐⭐ | [[報告_MorganStanley_Anthropic首次覆蓋_20261214]] estimate／中 |
+| 2028 | MS 估調整後 EBIT 損益兩平、年底算力 23.4 GW（Direct 7.5 GW）；2028E 營收 US$276bn 為 TP US$175 估值基礎 | 財務／驗證 | ⭐⭐⭐ | [[報告_MorganStanley_Anthropic首次覆蓋_20261214]] estimate／中 |
+| 2029 | MS 估 FCF 轉正約 US$18bn（利潤率約 4%） | 財務 | ⭐⭐ | [[報告_MorganStanley_Anthropic首次覆蓋_20261214]] estimate／中 |
 跨公司追蹤：[[時程_2026-2027高速互連與分散式算力]]、[[時程_2027-2029十二月法說與券商催化劑]]。
 
 ## 2026-10-19 自有 ASIC 專案（券商調查）
