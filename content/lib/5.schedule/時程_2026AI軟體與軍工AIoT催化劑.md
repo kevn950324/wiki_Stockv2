@@ -15,7 +15,7 @@ tags:
   - 公司/CrowdStrike
   - 公司/數聯資安
   - 公司/中華資安
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 # 時程_2026AI軟體與軍工AIoT催化劑
@@ -64,6 +64,8 @@ updated: 2026-12-09
 | 2026-12-01 | 數聯資安登錄興櫃（認購價 65 元） | [[7974_數聯資安（興）]] | 資本市場 | ⭐⭐ | 櫃買公告，fact／高 |
 | 2026-12-02 | NSA 要求國安系統「立即加速」PQC 遷移；8 家科技巨頭聯名支持 NIST PQC 標準 | [[PANW.US(palo alto networks)]]、[[NET.US(cloudflare)]]、[[Anthropic（未）]] | 政策／標準 | ⭐⭐⭐ | [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]，fact／高 |
 | 2026-12-03 | Cloudflare 全面 PQC 遷移目標由 2029 年提前至 2027 年，並延伸至供應商；德國 BSI 同步呼籲加速 | [[NET.US(cloudflare)]] | 政策／標準 | ⭐⭐⭐ | [[報告_GFHK_資安產業_20261208]]，fact／中高 |
+| 2027-02 | Microsoft 預計從 Windows 移除 ECC P256 加密之根憑證 | [[MSFT.US(microsoft)]]、[[NET.US(cloudflare)]]、[[ZS.US(zscaler)]]、[[FTNT.US(fortinet)]]、[[PANW.US(palo alto networks)]] | 政策／憑證 | ⭐⭐⭐ | [[活動_統一投顧_資安產業PQC遷移_20261216]]，券商轉述／中 |
+| 2027-03 前 | Google Chrome 與 Microsoft Edge 對使用 ECC P256 CA 金鑰之網站跳出警告 | [[GOOGL.US(alphabet)]]、[[MSFT.US(microsoft)]]、[[NET.US(cloudflare)]]、[[FTNT.US(fortinet)]]、[[PANW.US(palo alto networks)]] | 政策／憑證 | ⭐⭐⭐ | [[活動_統一投顧_資安產業PQC遷移_20261216]]，券商轉述／中 |
 | 2027 | Cloudflare 完成全面 PQC 遷移目標年；GFHK 預期帶動防火牆、ADC、HSM 汰換與 CPU／FPGA／安全 NOR 需求 | [[NET.US(cloudflare)]]、[[INTC.US(intel)]]、[[FTNT.US(fortinet)]]、[[IBM.US(ibm)]]、[[LSCC.US(lattice semiconductor)]]、[[SILC.US(silicom)]]、[[QUIK.US(quicklogic)]]、[[3529_力旺（市）]]、[[6533_晶心科（市）]]、[[2344_華邦電子（市）]] | 法規／汰換 | ⭐⭐⭐ | [[報告_GFHK_資安產業_20261208]]，thesis／中 |
 | 2026-12 | 中華資安啟動 PQC POC | [[7765_中華資安（市）]] | 驗證 | ⭐ | 同上，公司說法／中；尚無法遵驅動力 |
 | 2027Q1 | 中華資安推出 PQC WAF | [[7765_中華資安（市）]] | 新產品 | ⭐⭐ | 同上，公司說法／中；營收貢獻時點未定 |
