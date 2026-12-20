@@ -14,7 +14,7 @@ tags:
   - 主題/Gemini
   - 主題/Waymo
   - 環節/雲端服務
-updated: 2026-12-01
+updated: 2026-12-20
 aliases:
   - Google
   - Alphabet
@@ -40,6 +40,7 @@ related_companies:
   - "[[COHR.US(coherent)]]"
   - "[[MA.US(mastercard)]]"
   - "[[AMD.US(amd)]]"
+  - "[[3529_力旺（市）]]"
 ---
 
 # GOOGL.US(alphabet)
@@ -293,6 +294,8 @@ Alphabet Inc.（Google 母公司），全球最大數位廣告公司、全球第
 
 ## 相關公司
 
+[[3529_力旺（市）]] 為 TPU 安全 IP 供應關聯：力旺董事陳莉菁 2026-12-17 稱 Google TPU 是力旺客戶，先從小晶片試用、會常確認可靠度；品項與規模未揭露，屬供應方內部人說法，信心中。來源：[[活動_力旺3529_午茶交流會_20261217]]。
+
 [[005930.KR(samsung)]] 為 TPU HBM 需求關聯。高盛 2026-09-30 認為三星在 Google TPU 等 ASIC HBM 供應具較強位置，屬渠道 estimate／中；未披露 Google 確認採購金額、份額或新增協議。
 
 UBS 2026-09-29 的四 die TPUv9／高功率機架屬供給模型情境；2027 年底起的升級窗口與既有 UBS 2026-09-23 聯發科 2028 EMIB-T 放量口徑不直接等同。日期、SKU 及正式規格須分別核實，見 [[時程_2026-2028九月底AI材料與算力驗證]]、[[分析_AgenticAI需求到供電與材料獲利的驗證_20260929]]。
@@ -347,6 +350,8 @@ COT 路線保有核心 compute 設計，[[2454_聯發科（市）]] 提供部分
 
 ## 來源
 
+- [[活動_力旺3529_午茶交流會_20261217]]（力旺午茶交流會，2026-12-17；Google TPU 為力旺安全 IP 客戶，供應方內部人說法）
+- [[報告_GFHK_Intel_20261217]]（2026-12-17；TPU v9 EMIB-T 專案）
 - [[報告_MorganStanley_Anthropic首次覆蓋_20261214]]（Morgan Stanley，2026-12-14；Anthropic 對 Google 算力承諾 US$121.3bn（2026-04～2033-07），MS 估 Anthropic 在 Google 的算力 '25／'26／'27／'28 為 0.4／1.4／2.4／8.4 GW；YE28 Google 訓練／研發算力 14.2 GW 對 Anthropic 18.7 GW，Gemini 為主要競爭者，estimate／中）
 - [[報告_群益講座_3.2T光電晶片測試與量產_20261208]] — 群益講座（Latitude Design Systems），2026-12-08；Google AI Hong Liu 參與 Tower TGS USA 2026 AI 資料中心座談：大型 AI 叢集需高頻寬、低功耗互連。
 - [[報告_SemiAnalysis_GDPx近期模型評測_20261126]]（SemiAnalysis，2026-11-26；Gemini 4 Carbon／Neon 排第五／六、快取成本）

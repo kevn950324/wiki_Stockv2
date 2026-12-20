@@ -10,7 +10,7 @@ tags:
   - 產業/半導體
   - 環節/IDM
   - 環節/PCIe交換
-updated: 2026-11-06
+updated: 2026-12-20
 image_status: "待補來源圖"
 aliases:
   - Microchip Technology
@@ -18,7 +18,8 @@ aliases:
   - MCHP
   - Hailo
   - Vorago
-related_companies: []
+related_companies:
+  - "[[3529_力旺（市）]]"
 ---
 
 # MCHP.US(microchip)
@@ -86,7 +87,11 @@ flowchart LR
 
 ## 相關公司
 
-原文未點名具體客戶或供應商（僅以「主要代工廠」「主要 OSAT」描述），暫不填 `related_companies`。
+國泰 call memo 未點名具體客戶或供應商（僅以「主要代工廠」「主要 OSAT」描述）。
+
+| 公司 | 關係 | 說明 |
+|------|------|------|
+| [[3529_力旺（市）]] | 安全 IP 供應商（PUF） | 力旺董事陳莉菁 2026-12-17 稱 Microchip 原用對手 SRAM PUF（每顆約 1 美分），要求力旺降價遭拒，數日後接受力旺按晶圓抽成的報價；產品與規模未揭露（供應方內部人說法／中） |
 
 ## 近期營運與研究更新
 
@@ -103,7 +108,9 @@ flowchart LR
 ## 來源
 
 - [[活動_MicrochipMCHP_國泰CallMemo_20261105]] — 國泰證期研究部 call memo，2026-11-05；FY2Q27 財報會議
+- [[活動_力旺3529_午茶交流會_20261217]] — 力旺午茶交流會逐字稿，2026-12-17；Microchip 由 SRAM PUF 轉用力旺 PUF（供應方內部人說法／中）
 
 ## 相關頁面
 
 - [[時程_2026Q3Q4_AI網通與硬體催化劑]]
+- [[分析_力旺PUF原理與SRAMPUF競爭_20261207]] — Microchip 由 SRAM PUF 轉用力旺 NeoPUF 的競爭脈絡

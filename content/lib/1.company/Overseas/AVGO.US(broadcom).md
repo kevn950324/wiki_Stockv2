@@ -273,6 +273,7 @@ v8i Sunfish、v8.5 Whalefish 與 v10 Merope 延續 Broadcom 方案；2027 TPU �
 
 ## 來源
 
+- [[活動_光環3234_法說彙整_20261217]]（2026-12-17）
 - [[報告_GFHK_博通AVGO_20261210]] — 廣發證券（香港），2026-12-10；F4Q26 review（Buy，TP US$500）
 
 - [[活動_BroadcomAVGO_國泰CallMemo_20261210]] — 國泰證期，2026-12-10；FY4Q26 法說、FY27 AI 營收 1,250 億美元。

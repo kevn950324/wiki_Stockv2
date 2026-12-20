@@ -229,6 +229,8 @@ Nomura 在「Greater China Semi Renaissance」Anchor Report 中提出的光互�
 
 ## 相關頁面
 
+- [[6568_宏觀（櫃）]] — PAM4 Driver／TIA（LPO／NPO）開發中
+- [[6278_台表科（市）]] — 光收發模組 SMT 代工（Daiwa 2026-12-17）
 - [[分析_TPU架構卸載與ASIC合約口徑_日期待確認]]
 - [[分析_光互連架構選擇與驗證良率瓶頸_20261030]]
 - [[分析_光互連缺口到有效交付與價值分配_20261112]]

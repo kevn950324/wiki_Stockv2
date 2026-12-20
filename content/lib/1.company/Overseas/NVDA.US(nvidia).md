@@ -14,7 +14,7 @@ tags:
   - 環節/IC設計
   - 產業/半導體
   - 產業/AI伺服器
-updated: 2026-12-07
+updated: 2026-12-20
 aliases:
   - NVIDIA
   - 輝達
@@ -42,6 +42,7 @@ related_companies:
   - "[[INTC.US(intel)]]"
   - "[[ANET.US(arista)]]"
   - "[[6213_聯茂（市）]]"
+  - "[[3529_力旺（市）]]"
 ---
 
 # NVDA.US(nvidia)
@@ -167,6 +168,8 @@ flowchart LR
 ## 相關公司
 
 [[005930.KR(samsung)]] 為 HBM 供應關聯：高盛 2026-09-30 認為其 NVIDIA HBM4 份額持續改善，屬渠道 estimate／中，未揭露新份額或合約。來源 [[報告_高盛_三星HBM與獲利預估_20260930]]。
+
+[[3529_力旺（市）]] 為潛在安全 IP 供應關聯：力旺董事陳莉菁 2026-12-17 稱 7nm 時競爭對手搶下 NVIDIA，至今仍在洽談；NVIDIA 過去以 eFuse 做 SRAM 修補與降規。此說法與媒體轉引「Vera Rubin 採用力旺信任根」不同，見力旺頁 warning。供應方內部人說法，信心中。來源 [[活動_力旺3529_午茶交流會_20261217]]。
 
 | 公司 | 關係 | 說明 |
 |------|------|------|
@@ -324,6 +327,11 @@ NVIDIA 承諾向 SemiAnalysis InferenceX 平台提交 **Vera Rubin** 可驗證�
 - 相關觀察與 ELS-COS 架構假說詳見 [[分析_光通_CPO與ELS-COS_20260901]]；目前僅列為低信心 rumor／thesis。
 
 ## 近期營運與研究更新
+
+### 2026-12-17 Morgan Stanley：NVIDIA 提議保留 neocloud GPU 所有權的商業模式
+- Forbes（12/11）報導 NVIDIA 在美國眾議院情報常設特別委員會的聲明中，提議對特定「區域雲端業者」保留完整 Vera Rubin 系統在使用年限內的所有權，以完整掌握服務的終端客戶並防止硬體轉售至受限地區；NVIDIA 已證實該提議，但尚無政府接受條款的跡象（fact＋rumor／中）。
+- MS 解讀僅涉及 neocloud 業務，租賃模式細節尚不明朗；若推進，預期 NVIDIA 直接與 NPI ODM 夥伴（鴻海／FII 或緯創）合作打造出租機櫃。對 NVIDIA NPI ODM 夥伴正面，對目前供應 neocloud 的 ODM／OEM（華碩、技嘉、仁寶、和碩）負面（thesis／中）。
+- 來源：[[報告_MorganStanley_GPU伺服器商業模式_20261217]]。
 
 ### 2026-11-18 FY3Q27 法說：營收 US$115.8bn、FY28 成長預期上修至 75%、CEO 交接
 
@@ -608,6 +616,13 @@ Aletheia 估 2027 生產 950 萬顆 NVIDIA 加速器；單位是 production，�
 
 ## 來源
 
+- [[活動_力旺3529_午茶交流會_20261217]] — 力旺午茶交流會逐字稿，2026-12-17；力旺稱仍在與 NVIDIA 洽談安全 IP（供應方內部人說法／中）
+- [[報告_MorganStanley_GPU伺服器商業模式_20261217]] — Morgan Stanley，2026-12-17；NVIDIA 擬保留 neocloud GPU 所有權、對台系 ODM／OEM 影響
+
+- [[報告_中信_美光MU_20261218]] — 中信投顧，2026-12-18；美光與 NVIDIA 合作開發業界首款客製化 HBM4E（NVHBM）。
+- [[活動_MicronMU_國泰CallMemo_20261218]]（2026-12-18）
+- [[活動_華擎3515_法說彙整_20261217]]（2026-12-17）
+- [[活動_光環3234_法說彙整_20261217]]（2026-12-17）
 - [[報告_MorganStanley_Anthropic首次覆蓋_20261214]]（Morgan Stanley，2026-12-14；Anthropic 經 SpaceXAI 租用 NVIDIA GPU 最高 US$120.5bn（至 2029 年、2027 年初後可提前 90 天解約），NVIDIA GPU 為 Anthropic 四種可調度晶片之一；Nemotron 開源權重模型列為壓價風險，estimate／中）
 - [[報告_GoldmanSachs_京元電子2449_20261208]] — Goldman Sachs，2026-12-08；次世代 AI GPU 2027 年起放量、測試時間拉長，京元電為主要 final test 夥伴。
 - [[報告_GF_CPO加速與個股影響_20260929]] — GF Securities (HK)，2026-09-29；Spectrum-X CPO 交換器已量產，出貨 4Q26／1Q27／2Q27／2027 為 15k／16k／30k／100k 台；NVL576 scale-up 2H27E 導入、預期全面採 NPO（每顆 ASIC 配 4 個 3.2T OE）；Feynman 的 CPO 版為 QM6 配 6 個 6.4T OE。estimate／中。

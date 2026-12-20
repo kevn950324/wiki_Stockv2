@@ -1,9 +1,10 @@
 ---
 title: "分析_力旺PUF原理與SRAMPUF競爭_20261207"
 query_date: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-20
 sources:
   - "[[research_力旺3529_董事陳莉菁Threads貼文_2026-12-07]]"
+  - "[[活動_力旺3529_午茶交流會_20261217]]"
   - "[[報告_MorganStanley_力旺量子安全_20260908]]"
   - "[[活動_Synopsys_FY2026Q3法說_20260826]]"
   - "[[報告_MorganStanley_力旺3529_20261115]]"
@@ -15,6 +16,7 @@ related_companies:
   - "[[SNPS.US(synopsys)]]"
   - "[[5274_信驊（市）]]"
   - "[[ARM.US(arm)]]"
+  - "[[MCHP.US(microchip)]]"
 related_topics: []
 ---
 
@@ -86,6 +88,9 @@ related_topics: []
 > [!tip] 一句話 thesis
 > 力旺用穩定的 NeoPUF 切高階 AI／先進製程信任根，Synopsys 的 SRAM PUF 守住量大的 MCU／IoT；勝負看的是高階市場的 design-win 能否在 2027–2028 年轉成權利金。
 
+> [!warning] 2026-12-17 反例訊號：MCU 大廠轉用 NeoPUF
+> 力旺董事陳莉菁 2026-12-17 稱，MCU 大廠 [[MCHP.US(microchip)]] 原用 SRAM PUF（每顆約 1 美分），要求力旺降價（按晶圓抽成約貴 30 倍）遭拒，數日後接受力旺報價。她並稱 SRAM PUF 在台積電高品質製程下 0／1 分布約 90／10、不夠亂，需約 10 倍種子並另存金鑰；Synopsys 的 OTP 與 PUF「都出過問題」。若屬實，本頁「SRAM PUF 守住 MCU／IoT」的分層推論需下修，力旺在高可靠需求的 MCU 也有轉換案例。但這是競爭對手的單方說法，未見 Microchip 或 Synopsys 證實，信心低至中，暫不改寫 thesis。來源：[[活動_力旺3529_午茶交流會_20261217]]。
+
 ## 數據彙整
 
 | 項目 | 數值 | 來源 | 日期 |
@@ -104,6 +109,8 @@ related_topics: []
 | Synopsys 安全 IP「市場地位強」但不揭露規模 | fact（管理層說法） | [[活動_Synopsys_FY2026Q3法說_20260826]] | 2026-08-26 | 高 |
 | Intrinsic ID 2024 年被 Synopsys 收購、SRAM PUF 市占最大 | 背景知識 | AI 背景知識，待查證 | — | 中低 |
 | MCU／IoT 出貨顆數以 SRAM PUF 為主 | thesis（推論） | 本頁推論 | 2026-12-07 | 低 |
+| Microchip 由 SRAM PUF 轉用力旺；SRAM PUF 在台積電製程 0／1 約 90／10、需另存金鑰 | 內部人說法（競爭對手單方） | [[活動_力旺3529_午茶交流會_20261217]] | 2026-12-17 | 低–中 |
+| 力旺為全球唯一取得 PSA Certified Level 4 的 PUF IP | 內部人說法 | [[活動_力旺3529_午茶交流會_20261217]] | 2026-12-17 | 中 |
 
 > [!todo] 反證條件 / 待確認
 > - [ ] 查 Intrinsic ID 被收購前揭露的累計裝置數，與力旺 PUF tape-out 數、PUF 營收做量化對照
@@ -114,6 +121,7 @@ related_topics: []
 ## 來源引用
 
 - [[research_力旺3529_董事陳莉菁Threads貼文_2026-12-07]]（2026-12-07；董事 Threads 貼文原文）
+- [[活動_力旺3529_午茶交流會_20261217]]（2026-12-17；午茶交流會逐字稿，Microchip 轉換案例與 SRAM PUF 隨機性評論）
 - [[報告_MorganStanley_力旺量子安全_20260908]]（Morgan Stanley，2026-09-08）
 - [[報告_MorganStanley_力旺3529_20261115]]（Morgan Stanley，2026-11-15）
 - [[活動_Synopsys_FY2026Q3法說_20260826]]（AlphaMemo.ai，2026-08-26）

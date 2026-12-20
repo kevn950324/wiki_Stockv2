@@ -230,6 +230,7 @@ Maia 2027E 約120萬顆（p2／15），Cobalt 2026E 24萬、2027E p2／15 20萬�
 
 ## 來源
 
+- [[報告_GFHK_Intel_20261217]]（2026-12-17；Microsoft 2027E CPU 小幅下修）
 - [[報告_MorganStanley_Anthropic首次覆蓋_20261214]]（Morgan Stanley，2026-12-14；Anthropic 對 Microsoft 算力承諾 US$47.2bn（最高 US$49.2bn，2026-11～2033-06），MS 估 Anthropic 在 Azure 的算力 2027E／2028E 為 1.0／1.5 GW，estimate／中）
 - [[research_ArmNeoverseCSSV3與力旺PUFrt生態系_2026-12-07]] — Web Research，2026-12-07；Azure Cobalt 200 採用 Arm Neoverse CSS V3（3nm、132 核心、雙 Chiplet）與 PUFrt RSE 整合。
 - [[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]] — SemiAnalysis 電子報，2026-11-30；agent-framework 套件投毒、M365 全球當機（轉述）。

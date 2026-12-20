@@ -96,6 +96,8 @@ flowchart LR
 - High-NA 採用、10 月財報的 2027 成長展望、Intel potential CMD 與 1 月 backlog 揭露為後續驗證事件；UBS 估年底 backlog €55–60bn，較共識約 €45bn 高。
 
 ## 來源
+
+- [[活動_MicronMU_國泰CallMemo_20261218]]（2026-12-18）
 - [[活動_MorganStanley_新經濟熱點前瞻直播_20261211]]（Morgan Stanley 週五直播，2026-12-11；MATCH 法案 150 天申請期＋90 天寬限期、中國 DUV 急單、2028 年台積電 EUV 預訂高於 2027 年）
 - [[20260721_歐洲半導體：全球科技網路直播—ASML管理層路演、儲存創新與蘋果AI_MS]]（Morgan Stanley，2026-07-21）
 - [[報告_UBS_ASML_20260901]]（UBS，2026-09-01；定價權、記憶體 EUV、High-NA 與 backlog estimate）

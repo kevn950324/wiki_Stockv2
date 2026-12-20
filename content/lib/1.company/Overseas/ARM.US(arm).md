@@ -9,7 +9,7 @@ tags:
   - 公司/Arm
   - 產業/半導體
   - 環節/IC設計
-updated: 2026-12-07
+updated: 2026-12-20
 image_status: "待補來源圖"
 aliases:
   - Arm Holdings
@@ -148,8 +148,15 @@ flowchart LR
 - **安全整合（fact／高）**：[[3529_力旺（市）]] 旗下 PUFsecurity 的 PUFrt 已納入 Neoverse CSS V3 的 RSE 核心組件，免工廠預注金鑰即可提供硬體綁定身分與遠端認證，支援代理式 AI 與機密運算安全需求。
 - 來源：[[research_ArmNeoverseCSSV3與力旺PUFrt生態系_2026-12-07]]（Web Research，2026-12-07）。
 
+### 2026-12-17 力旺午茶會：Arm 帶動力旺 3nm 放量
+
+- [[3529_力旺（市）]] 董事陳莉菁稱 2026 年力旺 3nm 突然放量歸功於 Arm（雙方合作 10 年，Arm 被 SoftBank 推動自研晶片），並帶出國防與記憶體大廠訂單。Arm 用力旺 OTP 做四件事：取代 ROM、SRAM Repair（Arm 無 eFuse 歷史包袱）、類比校準加 PUF／TRNG／PQC，以及機密運算／Runtime Security，即以晶片指紋綁定運算核心與記憶體的隔離空間（稱是 Arm 賣給 Meta 的應用）。供應方內部人說法，信心中。
+- 來源：[[活動_力旺3529_午茶交流會_20261217]]（2026-12-17）。
+
 ## 來源
 
+- [[活動_力旺3529_午茶交流會_20261217]]（2026-12-17；力旺稱 Arm 帶動其 3nm 放量、OTP 四種用途）
+- [[報告_MorganStanley_力旺3529_20261217]]（2026-12-17；Neoverse CSS V3 RSE 採 PUF）
 - [[報告_富邦_ArmARM財報CallMemo_20261105]] — 富邦證券法人業務處，2026-11-05；FY2Q27 財報會議紀要
 
 - [[報告_群益_台積電投資Anthropic與OpenAI_20261111]]（2026-11-11）

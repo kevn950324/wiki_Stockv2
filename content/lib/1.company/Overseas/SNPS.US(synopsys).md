@@ -8,12 +8,13 @@ tags:
   - 公司/Synopsys
   - 環節/IC設計
   - 產業/半導體
-updated: 2026-08-31
+updated: 2026-12-20
 aliases:
   - Synopsys
   - SNPS
 related_companies:
   - "[[NVDA.US(nvidia)]]"
+  - "[[3529_力旺（市）]]"
 ---
 
 # SNPS.US(synopsys)
@@ -54,6 +55,7 @@ A-->D[IP授權]
 |公司|關係|說明|
 |---|---|---|
 |[[NVDA.US(nvidia)]]|EDA客戶|AI加速器設計需求|
+|[[3529_力旺（市）]]|PUF／OTP 安全 IP 競爭|力旺董事 2026-12-17 稱 Synopsys（原 Intrinsic ID）SRAM PUF 在台積電先進製程 0／1 分布不夠亂、需另存金鑰，並稱 Synopsys OTP 與 PUF 都出過問題，Microchip 已改用力旺；屬競爭對手單方說法，信心低至中|
 
 > [!warning] 風險與注意事項
 > - Ansys 併購整合、攤銷與成本協同落地速度影響利潤。
@@ -65,6 +67,8 @@ A-->D[IP授權]
 - [[活動_巨有科技8227_國泰CallMemo_20261203]]（2026-12-03）
 
 - [[活動_MorganStanley_新經濟熱點前瞻直播_20261211]]（2026-12-11）
+
+- [[活動_力旺3529_午茶交流會_20261217]]（力旺午茶交流會，2026-12-17；競爭對手對 SRAM PUF 的評論，單方說法）
 
 ## 相關頁面
 
