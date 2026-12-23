@@ -10,343 +10,254 @@ tags:
   - 環節/SaaS平台
   - 主題/AI驅動資安
   - 主題/SASE
-updated: 2026-12-18
+updated: 2026-12-24
 aliases:
   - Palo Alto Networks
   - PANW
   - 帕洛阿爾托網路
   - Quantum Readiness Dashboard
   - Venafi
+  - Prisma AIRS
+  - Cortex XSIAM
+  - Idira
+  - CyberArk
+  - Chronosphere
 related_companies:
   - "[[CRWD.US(crowdstrike)]]"
   - "[[ZS.US(zscaler)]]"
   - "[[OKTA.US(okta)]]"
   - "[[DDOG.US(datadog)]]"
   - "[[Anthropic（未）]]"
+  - "[[FTNT.US(fortinet)]]"
+  - "[[CHKP.US(check point software)]]"
+  - "[[IBM.US(ibm)]]"
+  - "[[CSCO.US(cisco)]]"
 ---
 
 # PANW.US(palo alto networks)
 
 ## 基本資料
 
-Palo Alto Networks 是全球最大的資安平台公司，總部位於美國加州聖塔克拉拉，2005 年由 Nir Zuk 創辦，2012 年在 NASDAQ 上市。公司從次世代防火牆（NGFW）起家，歷經多輪策略性收購（Demisto、Twistlock、Expanse、Bridgecrew、Unit 42 擴張、CyberArk 2026 年收購），演化為覆蓋網路安全（PAN-OS/SASE）、雲端安全（Prisma Cloud）、AI 驅動 SOC（Cortex/XSIAM）的三平台公司。
+Palo Alto Networks 2005 年由前 Check Point 工程師 Nir Zuk 創辦，總部在加州聖塔克拉拉，靠次世代防火牆起家。這種防火牆不只看連接埠與協定，還能辨識流量屬於哪個應用、哪個使用者，再決定放行或阻擋。公司現在是規模最大的獨立資安公司，客戶超過 7 萬家，美洲以外也經營歐非中東與亞太市場。（[[報告_TD_PANW_4Q26Preview_20260817]]、[[報告_Barclays_PANW_4Q26Preview_20260805]]、[[報告_Zacks_PANW_20260630]]）
 
-Anthropic Project Glasswing 的 12 家創始夥伴中，PANW 是資安廠商僅有的兩席之一（另一席為 CRWD），代表 Anthropic 對其防禦資安能力的最高信任認定。
+它和同業最大的差別是**橫跨最多資安領域**。CrowdStrike 從端點（員工電腦與伺服器）出發，Zscaler 專注雲端連線，Fortinet 偏硬體防火牆；Palo Alto 則用併購把網路、資安營運、雲端、身分與 AI 防護收在一家，勸客戶把零散工具換成同一平台。公司稱這套做法為「平台化」。
 
-**近期財務規模**
+網路安全仍是主體，約占營收七成。公司的會計年度結束於 7 月，2027 會計年度（2026 年 8 月起）改按三大平台揭露營收。下表是 2026 會計年度的估計：
 
-| 指標 | 數值 | 來源 |
-|---|---|---|
-| 市值（2026-06-29） | $270.6B | Zacks，2026-06-30 |
-| 股價（2026-06-29） | $332.00 | Zacks |
-| 52 週區間 | $139.57 – $341.83 | Zacks |
-| YTD 漲幅 | +80.2% | Zacks |
-| Beta | 0.94 | Zacks |
-| P/E TTM | 88.3x | Zacks |
-| P/E F1（FY27） | 60.6x | Zacks |
-| P/S TTM | 25.5x | Zacks |
-| NTM EV/FCF（2026-06） | 41.7x | BMO |
-| FCF Margin（CY2026E） | 37.5% | BMO |
-| Revenue Growth（CY2026E） | 22.4% | BMO |
+| 平台 | 主要產品 | 占營收 | 占經常性收入 |
+|------|----------|--------|--------------|
+| 網路安全 | 硬體與軟體防火牆、Prisma SASE、Prisma AIRS | 約 72% | 約 56% |
+| Cortex | XSIAM、XDR、Cortex Cloud、Chronosphere | 約 16% | 約 27% |
+| 身分安全（Idira，前 CyberArk） | 特權帳號管理、機器身分、憑證管理 | 約 12% | 約 16% |
 
----
+*來源：[[報告_UBS_PANW_4Q26Preview_20260818]]，為 UBS 對 2026 會計年度的估計，非公司揭露。經常性收入只計次世代產品，不含硬體與舊式防火牆訂閱，因此兩欄比重不同。*
 
-## 三大平台架構
+2026 年 8 至 10 月這一季，營收 34.4 億美元、年增 39%；次世代產品的年化經常性收入（NGS ARR）97.3 億美元、年增 66%（[[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]]，整理自財報新聞）。這個增速含併購：前一次可拆分的數據是 2026 年 4 月底，整體年增 60%，扣除 CyberArk 與 Chronosphere 後為 28%（[[報告_Zacks_PANW_20260630]]）。
 
-### 1. Strata（網路安全 / SASE）
+## 核心技術／競爭優勢
 
-| 產品 | 說明 |
-|---|---|
-| PAN-OS NGFW | 次世代防火牆，業界市占率最高；2026 年硬體更新週期受益 |
-| Prisma SASE | 單一廠商 SASE 解決方案；Jefferies VAR 調查中 PANW 連續排名 SASE 動能第一 |
-| AI-powered NGFW | 結合 Precision AI 的智慧防火牆，支援超大流量（AI 訓練 / 推論場景） |
+**1. 同時握有端點與網路兩個控制點，這是 AI agent 防護的關鍵條件。** AI agent 會自己呼叫工具、讀資料、執行動作，只看端點或只看網路都拼不出全貌。Deutsche Bank 在 2026 年 8 月 Black Hat 大會訪談多家競爭對手，對方也肯定 Prisma AIRS 的完整度，並認為 Palo Alto 因為兩端都有布點，在架構上占優勢（[[報告_DeutscheBank_PANW_4Q26_20260810]]）。
 
-### 2. Prisma Cloud（雲端安全）
+**2. 資料量大到能訓練自動化防禦。** 平台每天處理超過 17 PB 的資安遙測資料。偵測異常靠的是比對大量正常與惡意行為，後進者可以買到同樣的模型，但買不到多年累積的現場資料。公司稱多數 XSIAM 客戶的威脅回應時間已由數天或數週縮到 10 分鐘內（[[報告_Zacks_PANW_20260630]]，公司說法）。
 
-| 產品 | 說明 |
-|---|---|
-| Prisma AIRS（AI Security Posture Management） | AI 工作負載的安全態勢管理，含 Shadow AI 發現 |
-| CSPM / CWPP | 雲端組態安全 + 工作負載防護 |
-| 代碼安全 / IaC 掃描 | Bridgecrew 技術，shift-left 雲端安全 |
+**3. 大型合約能把新產品帶進既有客戶。** 企業常與它簽一份涵蓋多項產品的總約，之後再往上加模組。通路商表示，客戶在防火牆之外陸續加購 Prisma Browser、Chronosphere、AIRS 與 XSIAM；其中用 XSIAM 換掉舊系統的案子，單筆金額可再增加 30–40%（[[Cybersec 260707 Barclays_Security VaR Call]]，單一通路說法）。平台化客戶的淨收入留存率超過 120%，代表老客戶一年後平均多花兩成以上；最新一季新增約 170 家平台化客戶（[[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]]）。
 
-### 3. Cortex（AI-SOC / XDR）
+**4. 併購後的整合速度快。** CyberArk 於 2026 年 2 月 11 日完成併入，團隊與通路方案在 4 月就整併完，早於原先預期的 8 月（[[Cybersec 260707 Evercore_Cybercheck round 1]]）。不過快速整合也有另一面：有專家認為，不到 10 個月就能完成 CyberArk 遷移，說明身分系統的轉換成本沒有想像中高，這道牆同樣擋不住別人來搶（[[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]]，專家觀點）。
 
-| 產品 | 說明 |
-|---|---|
-| Cortex XSIAM | 自主 SOC 平台，整合 SIEM + SOAR + EDR；Tier 1/2 工作自動化 |
-| Precision AI | PANW 品牌 AI 引擎，驅動自動威脅分類與回應 |
-| Idira（AI Identity） | 跨域身份可視性平台（UBS Gartner 峰會提及） |
-| Cortex Xpanse | 外部攻擊面管理（ASM），前身為 Expanse |
+## 產品與應用
 
-### CyberArk 收購（2026 年）
+### 防火牆：硬體換機與軟體化同時進行
 
-Jefferies VAR 調查（2026-04-16）報告顯示 PANW 已完成對 CyberArk（CYBR）的收購，CyberArk 在特權存取管理（PAM）和 Agentic Identity Security 市場中是公認的領導者（VAR 調查 Agentic Identity 得票率 44%，遠超 MSFT 32%）。此收購大幅強化 PANW 在身份安全市場的地位。
+- **市場地位**：2025 年「網路存取與防護」市場，Palo Alto 市占 18% 居首，Fortinet 與 Cisco 各 11%，Zscaler 8%，Check Point 5%（[[報告_中信_AI密碼學PQC資安升級_20261215]]，引用市調）。
+- **換機需求**：客戶正換到第五代機型。加密流量必須先解開才能檢查，網路速度又持續提高，舊機的運算力因此不敷使用。2026 年 2 至 4 月是公司十年來最好的硬體季，管理層並提到初期的 AI 資料中心訂單。
+- **漲價與提前採購**：記憶體漲價推升設備價格，不少客戶搶在調價前下單；記憶體供應也拉長了交期。這讓短期數字偏強，但 UBS 認為防火牆成長率在 2026 年第一季已見頂。
+- **軟體化**：硬體只剩約一成營收。產品營收中來自經常性軟體的比重，三年內由 22% 升到 46%；軟體防火牆的經常性收入年增 25%。
+
+來源：[[報告_Zacks_PANW_20260630]]、[[報告_Barclays_PANW_4Q26Preview_20260805]]、[[Cybersec 260707 Evercore_Cybercheck round 1]]、[[報告_UBS_PANW_4Q26Preview_20260818]]。
+
+### Prisma SASE：從 Zscaler 手上搶市占
+
+SASE 把網路連線與資安檢查搬到雲端，員工不論在哪裡都走同一套政策。2026 年 4 月底，這項業務的經常性收入為 16 億美元、年增 40%，公司稱是市場增速的兩倍以上。
+
+優勢在於已用它防火牆的客戶，可以直接把政策延伸過去，不必另外維護一套。通路商指出，它在較基本的網頁閘道用途持續搶下份額，但在複雜的內部應用存取上仍不如 Zscaler，因為那類部署的政策細、難搬動（[[Cybersec 260707 Evercore_Cybercheck round 1]]）。
+
+AI agent 正在成為新的流量來源，最新一季 SASE 上的 agent 流量年增約 9 倍。執行長曾提到，SASE 未來可能由按人數改成按流量計價。統一投顧認為接受度要看客戶，例如政府機關難以預估流量，也沒有彈性預算（[[活動_統一投顧_資安產業PQC遷移_20261216]]）。
+
+### Cortex：把資安監控中心自動化
+
+XSIAM 是核心產品，把日誌蒐集、事件調查與自動回應合在一起，目標是接手監控中心第一、二線人員的例行工作。2026 年 4 月底有 740 家客戶，經常性收入超過 6 億美元、年增一倍。
+
+成長有兩個來源，難度差很多：
+
+- **承接 IBM QRadar 客戶**：公司 2024 年買下 QRadar 的雲端資產。雲端客戶轉換順利，但地端客戶遷移落後預期。UBS 觀察到，原估 6.55 億美元的遷移相關付款已調降約三分之一。
+- **取代 Splunk 等既有系統**：這類系統累積大量客製化流程，換掉的風險與成本都高。Barclays 訪談的通路看到不少取代案例，UBS 訪談的通路看法不一，有人說很少看到，也有人認為它在大型企業案領先。
+
+XSIAM 要發揮完整效果，通常得搭配自家端點產品 Cortex XDR，因此推廣 XSIAM 也等於進攻 CrowdStrike 的端點地盤（[[報告_UBS_PANW_4Q26Preview_20260818]]）。
+
+Prisma Cloud、Expanse 與 XSOAR 等較早期的產品合計約 6–7 億美元經常性收入，目前沒有成長，功能正併入 Cortex Cloud 與 XSIAM（[[報告_Barclays_PANW_IRMeeting_20260608]]，Barclays 估計）。
+
+### Chronosphere：靠大型 AI 實驗室放大的可觀測性業務
+
+可觀測性是監看系統運作狀況的工具。公司 2025 年 11 月宣布以 33.5 億美元收購 Chronosphere，之後經常性收入由 2 億多美元增至 3 億美元以上。
+
+成長集中在一家前沿 AI 實驗室，它正把監控由原有廠商遷過來。UBS 引述管理層稱，前五大前沿實驗室中有兩家採用；遷移接近完成後，成長會回到正常速度。一般企業的採用仍少，因為它強在雲原生基礎設施，應用效能監控與日誌功能較弱；公司另收購 Embrace 來補使用者端監測（[[報告_UBS_PANW_4Q26Preview_20260818]]）。
+
+### 身分安全：Idira（前 CyberArk）
+
+CyberArk 是特權帳號管理的領導者，也就是控管能動到關鍵系統的高權限帳號。Palo Alto 看中的是下一步：企業內的機器與 AI agent 都需要身分，數量會遠超過員工。Jefferies 2026 年 4 月調查 25 家通路商，問誰最可能贏得 AI agent 身分安全市場，CyberArk 獲 44% 選擇居首，Microsoft 32%，SailPoint 與 Okta 各 16%（[[報告_Jefferies_資安_20260416]]，可複選）。
+
+跨系統的身分可視性仍沒有廠商完全解決，Gartner 專家也只把 Idira 列為候選之一（[[報告_UBS_Gartner資安峰會_20260609]]）。
+
+### Prisma AIRS：AI 應用與 agent 的防護
+
+AIRS 是成長最快的新產品。客戶數由 2026 年 1 月底約 100 家，增至 4 月底的 300 多家，再到 10 月底的 1,100 家以上；經常性收入約 1.7 億美元。相對於全公司 97 億美元仍很小。
+
+它的組成是一連串自製與併購的結果，分別管四個位置：
+
+| 位置 | 元件 | 做什麼 |
+|------|------|--------|
+| 模型與應用 | Prisma AIRS 3.0（2026-03-23 發表） | 盤點 agent 與模型、模擬攻擊、執行時阻擋 |
+| 端點 | Koi（2026-04-14 完成收購） | 看管 Claude Code、OpenClaw 等在員工電腦上執行的工具 |
+| 閘道 | Portkey（2026-05 完成收購） | agent 呼叫模型與工具的統一出入口，可接 3,000 多個模型、工具與 agent |
+| 身分 | Idira | 每個動作都要認證，只給最小權限 |
+
+*來源：[[research_PaloAlto_Agent防護_20261005]]（公司新聞稿與部落格）、[[報告_Zacks_PANW_20260630]]、[[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]]。*
+
+需求仍在早期。Deutsche Bank 的訪談認為，廠商宣傳比客戶需求快約一年：多數企業還在處理員工私用 AI 與資料外洩，agent 防護要到 2027 年才會成為普遍的優先項目。十家資安公司的做法比較見 [[分析_資安十強Agent端防護比較_20261005]]。
+
+### 後量子密碼：帶動換機，但不是獨立收費項目
+
+量子電腦成熟後可能破解現行加密，各國因此推動改用後量子密碼（PQC）。Palo Alto 有兩個切入點：以 Quantum Readiness Dashboard 盤點舊加密、以 CyberArk 旗下的 Venafi 管理憑證；另外銷售算力足夠的新一代 PA-Series 防火牆，透過 PAN-OS 軟體優先的密碼敏捷性架構結合專用安全加速，針對 GlobalProtect／IPsec VPN 與 TLS 解密深度封包檢測（DPI）導入混合式 PQC，兼顧 CNSA 2.0 遷移與吞吐效能（[[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]、[[research_PQC硬體設備與CNSA2.0合規全景_2026-12-24]]）。
+
+統一投顧認為，實體防火牆廠的實際營收受惠會大於雲端代理商，但受惠程度排在硬體比重更高的 Fortinet 之後。依 5–7 年換機週期推估，可能已有約半數客戶換到支援的硬體，剩餘空間沒有想像中大（[[活動_統一投顧_資安產業PQC遷移_20261216]]，推估）。
+
+## 圖片 / 架構圖
 
 ![[報告_JPMorgan_資安_20260427_006.png]]
-*JPMorgan（2026-04-27）：各資安廠商在 AI 相關資安細分領域的曝光度——PANW 在 Network / Endpoint / Identity / Data / Cloud 五大領域均有廣泛覆蓋，是涵蓋最廣的平台廠商。*
 
----
+*圖：J.P. Morgan 整理的 AI 資安八大領域參與者。Palo Alto 在八個領域全部出現，CrowdStrike 出現在七個，缺的是網路安全；Okta 只列在身分安全。這張圖說明了平台化策略的範圍，但只代表有產品，不代表份額。（2026-04-27）*
 
-## Agent 端防護：Prisma AIRS 3.0 + Koi + Portkey + Idira（網路搜尋補強，2026-10-05）
+```mermaid
+flowchart LR
+    A["員工與裝置"] --> E["端點<br/>Cortex XDR、Koi"]
+    B["AI agent"] --> G["AI 閘道<br/>Portkey"]
+    E --> N["網路與雲端<br/>防火牆、Prisma SASE"]
+    G --> N
+    N --> D["企業應用與資料"]
+    I["身分<br/>Idira"] -.認證與權限.-> N
+    I -.-> G
+    E --> S["Cortex XSIAM<br/>集中分析與自動回應"]
+    N --> S
+    G --> S
+```
 
-PANW 是十家資安廠商中唯一以併購把 agent 防護的端點、閘道、身份三層都補齊的公司；Prisma AIRS 是中心，其他元件都接到 AIRS。來源：[[research_PaloAlto_Agent防護_20261005]]（公司新聞稿 2026-03-23、2026-04-14，公司 Blog 2026-05，Futurum）。
+*圖：各產品在一條存取路徑上的位置。Prisma AIRS 涵蓋端點到閘道的 AI 流量；XSIAM 收集所有控制點的資料。依公司產品說明整理。*
 
-| 元件 | 時間 | 內容 | 狀態 |
-|---|---|---|---|
-| Prisma AIRS 3.0 | 2026-03-23 | 盤點雲端、SaaS 與端點上的 agent、模型與連線；Agent Artifact Security 掃描 agent 架構弱點；AI Red Teaming for agents 模擬情境式攻擊並推薦 runtime 政策 | 發表；AI Agent Gateway 當時為 limited preview |
-| Koi → Agentic Endpoint Security（AES） | 2026-04-14 完成 | 保護 vibe coding agent 與端點自主工具（新聞稿點名 Claude Code、OpenClaw）；整合進 AIRS，另推 Cortex XDR 新模組；Koi 仍可獨立購買、與既有 EDR 並存 | 收購完成 |
-| Portkey → Prisma AIRS AI Gateway | 2026-05 完成 | 統一 LLM API、agent registry、語意路由與快取；Portkey 已服務數家財星 500 大、每月處理數兆 token，可接 3,000+ LLM／MCP server／agent；閘道內嵌 Agent Artifact 掃描、自動 Red Teaming、Runtime Security | 公司稱「will」整合 |
-| Idira（前 CyberArk） | — | AI Gateway 透過 Idira 強化 Agent Identity Security，讓每個自主動作都經過認證並套用最小權限 | 整合規劃 |
-| Prisma SASE | 2026-03 | 同步把 agentic 控制延伸到網路層（Futurum 引 PANW Blog） | 已更新 |
+## 供應鏈位置
 
-> [!warning] 資訊並列：Idira 的定位
-> - 本頁既有「Cortex」表依 UBS Gartner 峰會（2026-06-09）把 Idira 寫成「跨域身份可視性平台」。
-> - PANW Blog（2026-05，見 [[research_PaloAlto_Agent防護_20261005]]）寫「Idira (formerly CyberArk)」，即 CyberArk 併入後的身份品牌。
-> - 狀態：兩者不互斥，以公司 Blog 為準理解為 CyberArk 改名後的身份平台；可視性功能是否為其子集待確認。
+**上游：防火牆硬體受記憶體供應影響。** 硬體占營收雖低，卻是進入客戶的入口。2026 年中通路反映，記憶體短缺使設備交期變長，價格也上調。漲價有兩種效果，一是客戶提前下單，二是分支據點多、需要更換數百台設備的客戶，轉而評估改用 SASE。
 
-- **Futurum 反方觀點**（2026）：其調查 43.0% 的組織計畫增加資安廠商數、34.6% 計畫整併，代表「單一平台包辦 agent 安全」尚未被買方接受；Microsoft 對 Azure 上的 agent 有原生可視性，雲端大廠可能自建；且企業多半還沒定義 agent 可以做什麼，工具沒有政策可執行。
-- **商業化**：AIRS 3Q FY26 季末客戶 300+ 家（見上方財報段落），但 TD（2026-08-17）稱仍處早期評估；Koi、Portkey 收購金額於本頁收購表維持「未揭露」。
-- 十家公司比較見 [[分析_資安十強Agent端防護比較_20261005]]。
+**下游：經由加值經銷商賣給大型企業與政府。** 大型企業傾向把預算集中給少數平台。Evercore 訪談的客戶並未因擔心過度集中而離開 Palo Alto 或 CyberArk，更常問的是「整合之後我多得到什麼」。
 
-## Glasswing 與 AI 驅動資安定位
+不過整合並非共識。Futurum 在 2025 年下半年調查 1,008 位資安決策者，43.0% 計畫增加廠商數，34.6% 計畫減少（[[research_PaloAlto_Agent防護_20261005]]）。
 
-- **Project Glasswing 創始夥伴（2026-04-07）**：PANW 獲得 Anthropic Mythos Preview 的獨家防禦存取權，與 CRWD 並列資安廠商的最高信任地位
-- **Cortex XSIAM → Agentic SOC**：部署於生產環境的 Agentic Security Workforce，完整接管 SOC Tier 1/2 自動化調查
-- **平台化深化**：PANW「platformization」策略——企業整合多個安全工具至 PANW 平台，帶動 billing arrangements 和 ARR 加速
+**競爭：對手也在補成完整平台。**
 
----
+- **CrowdStrike 收購 Zscaler**：2026 年 11 月 24 日宣布，以約 439 億美元全股票進行，預計 2028 會計年度下半年完成。一旦合併，端點加雲端網路的組合會直接對上 Palo Alto 的核心主張；整合期間也可能讓部分客戶重新評估。
+- **資安營運平台**：Evercore 的通路認為 CrowdStrike 新一代日誌平台的勝率較高；UBS 的通路則有人認為兩者相當，也有人認為大型企業案由 XSIAM 領先。
+- **防火牆**：Check Point 調整銷售組織後，效果還沒反映到通路，新客戶很少，但既有客戶穩定、沒有明顯流失市占（[[Cybersec 260710 Barclays_Another Security VaR Call]]、[[Cybersec 260720 WF_2Q26 on-cycle security reseller survey]]）；Fortinet 以效能、成本與支援服務，爭取對 Palo Alto 換機報價不滿的客戶；[[CSCO.US(cisco)]] 則以交換器／路由器搭售防火牆服務偏好單一廠商維運的傳統財富 500 強企業，而在安全獨立招標、新雲端業者或對安全效能要求極高的進取型客戶，仍以 Palo Alto Networks 居首（[[memo_專家訪談_Cisco_PQC與園區網換機_20261224]]，專家觀點）。
+- **雲端大廠與晶片商**：Microsoft 對自家雲端上的 agent 有原生可視性。NVIDIA 的 OpenShell 平台把部分執行監控移到 DPU（網路處理晶片），Palo Alto 雖列名合作夥伴，軟體資安的價值是否被壓縮仍待觀察（[[memo_大叔美股筆記_NVIDIA_OpenShell代理安全_20261022]]，作者觀點）。
 
-## 券商評等與目標價
-
-| 報告日 | 券商 | 評等 | 目標價 | 當時股價 | 備註 |
-|---|---|---|---|---|---|
-| 2026-06-30 | Zacks | Neutral（自 2024-11-22；前 Outperform） | $349 | $332.00（6/29）| 21.01x fwd 12m sales；Rank 3-Hold；VGM:F |
-| 2026-06-10 | BMO Capital Markets | Outperform | $335 | $279.53 | 上漲空間 19.8% |
-| 2026-06-08 | Barclays | Overweight | $315 | $272.05（6/5） | IR meeting；NNARR FY27 $1.9B+；FCF 40% FY28 |
-| 2026-06-08 | Truist Securities | Buy | — | $272.05 | Rise of the Models |
-| 2026-04-27 | J.P. Morgan | Overweight | — | $178.54（4/24） | Glasswing 創始夥伴 |
-| 2026-04-16 | Jefferies VAR | 正面 | — | — | PANW 2H26 net score 64%（全場最高） |
-| 2026-08-05 | Barclays | Overweight | $370（由 $315 上調） | FY27 NGS ARR 約 $10.9B；FY28 FCF margin 40% 路徑 |
-| 2026-08-17 | TD Securities | Buy | $400（由 $360 上調） | FY27 營收成長估計 21%；Prisma AIRS 仍處早期評估 |
-| 2026-08-18 | UBS | Neutral | $390（由 $300 上調） | CY28 FCF margin 41%；估值已反映中高雙位數成長 |
-
----
-
-## NNARR 與 FCF 路徑（Barclays，2026-06-08 IR Meeting）
-
-Barclays（Saket Kalia）與 PANW IR Hamza Fodderwala 會後三大要點：
-
-- **4Q26 有機 NNARR 上調 $20M+**：4Q26 NNARR 中位數 $795M（vs 前引導 $620M），增量 $175M 中 $150-160M 為 Chronosphere（frontier lab 客戶）+ CyberArk 貢獻，有機上調 ~$20M
-- **FY27 NNARR 路徑 $1.9B+（→ ARR $10.8-10.9B）**：三個變數：(1) Chronosphere 因 frontier lab 大客戶 comp 趨難，FY27 NNARR 可能 YoY 下降；(2) Prisma Cloud / Expanse / XSOAR 合計 ~$600-700M ARR 不成長，FY27 headwind 收斂；(3) Mythos 在 FY27 是否有助益尚未入模型
-- **NetSec 佔 70% 且加速 → 支撐 FY28 FCF 40% 路徑**：TTM 防火牆訂單 +19%（vs 11%），SASE ARR YoY +40%；NetSec 加速可縮短 billings duration 下行，疊加 CYBR 費用協同效應，強化 FY28 FCF margin 40% 目標
-
-> 訂閱收入成長討論：軟體防火牆 rev-rec 前置比例從 30% 升至 40%（導致訂閱比例下降），加上 Prisma Cloud 拖累，是「訂閱收入減速」的機制性原因而非基本面惡化。FY27 起將改為揭露三產品族（NetSec / Identity / Cortex）及 Total Recurring Revenue，雜訊將降低。
-
-### 財報前更新（2026-08）
-
-本批 Barclays、TD、Deutsche Bank 與 UBS 報告共同指向：PANW F4Q26（2026-09-01 盤後）仍有防火牆刷新、平台化與大型企業 ELA 擴張支撐，但對 AI 資安需求的短期變現速度看法分歧。
-
-| 面向 | 新資訊 | 判讀 | 信心 |
-|---|---|---|---|
-| F4Q26 預估 | Barclays 估 NGS NNARR 約 $795M、NGS ARR 約 $8.925B；TD 估營收 $3.35B、調整後 EPS $0.99 | 季節性與硬體刷新偏正面，屬券商 estimate | 中 |
-| FY27 | Barclays 估 NGS ARR 約 $10.9B；TD 估營收 $13.8B、年增 21%；UBS 估營收 $14.059B、NGS ARR $10.978B | 新分部揭露有助拆解成長，但 ARR 與營收不會完全同步 | 中 |
-| 平台與產品 | TD 指 organic platformization deals 3Q 年增 32%；AIRS 被管理層稱為歷史成長最快產品，但仍在早期評估 | 平台交叉銷售較接近近期收入，AIRS 的 ARR 仍待驗證 | 中 |
-| AI 資安需求 | Barclays 通路認為 Mythos 使大型交易較容易成交；Deutsche Bank 訪談則認為客戶 AI security 需求落後供應商敘事約一年 | 安全預算改善不等同 AI SKU 立即放量，保留並列 | 中 |
-| XSIAM／SIEM | UBS 通路仍看好 XSIAM，但對大規模 Splunk displacement 較保守 | XSIAM 成長可持續，全面替換既有 SIEM 的速度仍是執行風險 | 中 |
-
-![[報告_UBS_PANW_4Q26Preview_20260818_005.png]]
-*UBS（2026-08-18）估值情境：基準價 $390、上行 $550、下行 $175；上行需要更快的 Network Security、AIRS／XSIAM 交叉銷售與 CyberArk 整合。*
-
----
-
-## EPS 記錄
-
-| 年度 | 季度 | Revenue | Non-GAAP EPS | Billings | 備註 |
-|------|------|---------|-------------|----------|------|
-| FY25A | — | $9,222M | $3.34 | — | +15% YoY |
-| FY26A | 1Q | $2,474M | $0.93 | — | Actual |
-| FY26A | 2Q | $2,594M | $1.03 | — | Actual |
-| FY26A | 3Q | $3,002M（+31%）| $0.85（beat $0.81+4.9%）| — | NGS ARR $8.13B +60%；RPO $18.4B +36% |
-
-## EPS 預估
-
-| 年度 | Q1 Rev E | Q2 Rev E | Q3 Rev E | Q4 Rev E | Annual Rev | EPS（Annual）|
-|------|---------|---------|---------|---------|-----------|------------|
-| FY26E | 2,474A | 2,594A | 3,002A | 3,351E | $11,359M | $3.71（Non-GAAP） |
-| FY27E | 3,193E | 3,295E | 3,436E | 3,727E | $13,684M | $3.99（Non-GAAP） |
-
-> 管理層 FY26 Guidance：Revenue $11.41-11.42B（+24%）、Non-GAAP EPS $3.77-3.79、FCF Margin 37.5%；4Q26E Rev $3.34-3.35B（+32%）、EPS $0.96-0.98
-
----
-
-## 3Q FY26 財報重點（2026-06 公布）
-
-- **Revenue $3.0B** (+31% YoY)；Non-GAAP EPS $0.85（beat 街頭 $0.81 by 4.9%）
-- **NGS ARR $8.13B** (+60% YoY)，包含 CyberArk + Chronosphere；有機 NGS ARR +28%
-- **RPO $18.4B** (+36% YoY)；有機 RPO +22%
-- **SASE ARR $1.6B** (+40% YoY)，市場成長 2 倍速；12 個月 SASE NNARR +50%
-- **Prisma AIRS**：季末客戶 300+ 家（vs 2Q 末 100 家），最快速成長產品
-- **SecOps**：740 客戶，ARR $600M+，YoY +100%；多數客戶威脅回應 <10 分鐘
-- **Product Revenue $594M** (+31%)；硬體佔總收入 ~10%，3Q 為十年最佳硬體季
-- **Adjusted FCF $910M**（vs 去年 $578M）；TTM FCF Margin 38.5%（+430bps）
-- **下季指引（4Q26E）**：Revenue $3.34-3.35B (+32%)、NGS ARR $8.90-8.95B、RPO $20.9-21.0B
-
-> **財報日（FY4Q26 / FY26 Full Year）**：2026-08-17
-
----
-
-## 近期重大收購
-
-| 完成時間 | 收購對象 | 金額 | 戰略目的 |
-|---------|---------|------|--------|
-| 2026 年初 | CyberArk | $25B | PAM + Agentic Identity；首季超內部預期；1,000+ 聯合客戶接觸 |
-| 2025-11 宣布→2026 完成 | Chronosphere | $3.35B | AI-driven 觀測性（Observability）；ARR $300M+，收購後幾乎翻倍 |
-| 2026-05-29 | Portkey | 未揭露 | Prisma AIRS AI Gateway；監控、協調、治理 AI Agent |
-| 2026-04-14 | Koi | 未揭露 | Agentic Endpoint Security；保護 AI 代理、工具與腳本 |
-
----
-
-## VAR 調查關鍵數據（Jefferies，2026-04-16）
-
-| 指標 | PANW | 說明 |
-|---|---|---|
-| 單一廠商 SASE 動能 | 第一（遠領先） | FTNT 16%、ZS 12% |
-| 2H26 vs 1H26 加速預期（net score） | **+64%**（全場最高） | 平均 +20%；PANW 大幅領先 |
-| 1Q26 performance delta（yoy比較） | -3.4%（下於平均） | 季節性軟化；2H 更看好 |
-| 硬體刷新預期（2026 年） | 56% VARs 選擇 2026 | 2H26 更集中（44%） |
-
----
-
-## 2026Q2 資安通路與 AI 安全更新
-
-- Truist（2026-06-08）與 UBS（2026-06-09／07-14）將 PANW 視為平台化與 AI-SOC 受惠者；Project Glasswing 創始夥伴、Cortex XSIAM、Prisma AIRS 與既有平台整合是正面 thesis，仍須由訂單與 ARR 驗證。
-- Barclays（2026-07-07）通路回饋顯示硬體刷新、Prisma Browser、Chronosphere、Prisma AIRS 與 XSIAM 可擴大企業協議金額；XSIAM 取代舊 SIEM 的案例使單筆機會增加約 30–40%，屬通路觀察。
-- Evercore（2026-07-07）維持對 PANW 正面，並指出 AI 資安急迫性升高、硬體需求仍強；Wells Fargo（2026-07-20）將 CYBR／PANW 列為調查中較佳的 2Q26 表現組合，評價與後續執行仍需觀察。
-
-## 2026-11-18 F1Q27 財報、Applied Compute 收購與訴訟（Notion 主題追蹤）
-
-- **F1Q27（官方數字，研究頁整理自新聞摘要卡）**：營收 34.4 億美元（年增 39%）；NGS ARR 97.3 億美元（年增 66%）；FY27 營收指引 145.5 億美元，FY27 營收與 NGS ARR 財測各上修約 3%；本季新增平台化客戶約 170 個，平台化客戶 NRR 超過 120%；Prisma AIRS ARR 約 1.7 億美元（10 月約 1.2 億美元）、客戶逾 1,100 家；SASE 的 agentic traffic 年增約 9 倍。毛利率 75.2%（年減 1.7 ppt），部分防火牆訂單可能為提前採購。（fact／中）
-- **收購 Applied Compute**：45 億美元全股票，FY27／FY28 營業利益率最多稀釋 100／200 bps，FY28 FCF margin 目標由 40% 以上下修至 38% 以上。（fact／中）
-- **訴訟**：11-26 前區域副總裁向紐約南區聯邦法院提告，指控提前認列訂單（兩筆合計約 900 萬美元）與不當解僱；公司否認，尚未經法院認定。（fact／中）
-- **身分安全護城河的反證**：AC 專家（11-24）稱 PANW 不到 10 個月完成 CyberArk 遷移，顯示 identity 遷移成本不再是堅固壁壘，對 [[OKTA.US(okta)]] 是競爭訊號。（expert thesis／中）
-- **PQC 受惠位置**：研究筆記將 PANW 列為 PQC 遷移兩個環節的受惠者：盤點與憑證管理（Quantum Readiness Dashboard；CyberArk 旗下 Venafi 做憑證生命週期管理）與設備汰換（針對 PQC 運算優化的新一代防火牆）。白宮 2024 年估聯邦非國安系統 2025–2035 年遷移成本約 71 億美元，多數用於汰換舊設備；研究筆記認為 PQC 對大型資安公司是加分而非成長主引擎。12-02 PQC 消息日 PANW 僅漲 1.8%。（thesis／中）
-- 來源：[[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]]、[[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]。
+- 相關技術：[[技術_SASE]]、[[技術_EDR與XDR]]、[[技術_可觀測性]]、[[技術_後量子密碼PQC]]
+- 產業比較：[[分析_AI驅動資安支出2026]]
+- 本庫目前沒有資安主題的供應鏈頁，上下游關係以上述技術頁與分析頁為準。
 
 ## 相關公司
 
-| 關係 | 公司 | 備註 |
-|---|---|---|
-| 主要競品（整合） | [[CRWD.US(crowdstrike)]] | 雙雄格局；均為 Glasswing 創始夥伴 |
-| 主要競品（SASE） | [[ZS.US(zscaler)]] | SASE 市場直接競爭 |
-| 主要競品（觀測性+安全） | [[DDOG.US(datadog)]] | Chronosphere 後衝擊 DDOG |
-| 子品牌（收購） | CyberArk（已並入） | Agentic Identity、PAM 市場領導者 |
-| AI 模型合作夥伴 | [[Anthropic（未）]] | Glasswing 創始夥伴；2026-11-30 格密碼論文為 PQC 遷移加速背景 |
-| 收購標的 | Applied Compute（未建頁） | 2026-11 宣布 45 億美元全股票收購 |
-| 相關技術 | [[技術_可觀測性]] | PANW Chronosphere vs DDOG |
-
----
+| 公司 | 關係 | 說明 |
+|------|------|------|
+| [[CRWD.US(crowdstrike)]] | 主要競爭 | 端點與資安營運平台的直接對手；宣布收購 Zscaler |
+| [[ZS.US(zscaler)]] | SASE 競爭 | 大型企業雲端連線案的主要對手，複雜私有存取較強 |
+| [[FTNT.US(fortinet)]] | 防火牆競爭 | 硬體比重高，以成本與效能競爭 |
+| [[CHKP.US(check point software)]] | 防火牆競爭 | 2026 年新客戶動能較弱，既有客戶黏著度高 |
+| [[OKTA.US(okta)]] | 身分安全競爭 | CyberArk 併入後，在 agent 身分領域正面競爭 |
+| [[DDOG.US(datadog)]] | 可觀測性競爭 | 與 Chronosphere 爭取雲原生與 AI 實驗室客戶 |
+| [[Anthropic（未）]] | 合作夥伴 | Project Glasswing 創始夥伴之一，可用 Claude Mythos Preview 做防禦研究 |
+| [[IBM.US(ibm)]] | 資產賣方／合作 | 出售 QRadar 雲端資產，地端客戶遷往 XSIAM 的進度影響後續付款 |
+| [[CSCO.US(cisco)]] | 防火牆競爭 | Cisco 主打傳統大企業網路設備搭售；PANW 搶攻獨立招標與高性能／高流量客戶 |
 
 ## 時間軸
 
-```mermaid
-gantt
-    title PANW 關鍵時間軸（2025–2026）
-    dateFormat YYYY-MM-DD
-    section 策略里程碑
-    CyberArk 收購完成 :milestone, 2026-01-01, 0d
-    Project Glasswing 創始夥伴（2026-04-07） :milestone, 2026-04-07, 0d
-    硬體 NGFW 刷新週期（2H26 主力） :2026-07-01, 90d
-    Prisma AIRS 3.0 發表 :milestone, 2026-03-23, 0d
-    Koi 收購完成（Agentic Endpoint Security） :milestone, 2026-04-14, 0d
-    Portkey 收購完成（AIRS AI Gateway） :milestone, 2026-05-29, 0d
-    section 重要報告
-    JPM Weapons of Mass Disruption :milestone, 2026-04-27, 0d
-    Jefferies VAR 調查（PANW 2H net score 64%） :milestone, 2026-04-16, 0d
-    Truist Rise of the Models :milestone, 2026-06-08, 0d
-    BMO 評等 OP TP $335 :milestone, 2026-06-10, 0d
-    Barclays IR Meeting（OW TP $315；FY27 NNARR $1.9B+；FCF 40% FY28） :milestone, 2026-06-08, 0d
-    Zacks Neutral TP $349（3Q FY26 beat；FY26E $11.36B；Prisma AIRS 300+客戶） :milestone, 2026-06-30, 0d
-    section 財報
-    FY4Q26 / FY26 Full Year 財報發布 :milestone, 2026-08-17, 0d
-    F4Q26 財報與 FY27 指引（預計 2026-09-01 盤後） :milestone, 2026-09-01, 0d
-    F1Q27 財報（NGS ARR +66%） :milestone, 2026-11-18, 0d
-    前主管提告（紐約南區） :milestone, 2026-11-26, 0d
-    section 政策
-    NSA 要求加速 PQC 遷移 :milestone, 2026-12-02, 0d
-```
+| 時間 | 事件 | 為什麼重要 |
+|------|------|------------|
+| 2026-02-11 | 完成收購 CyberArk（250 億美元） | 補上身分安全，成為第三個平台 |
+| 2026-03-23 | 發表 Prisma AIRS 3.0 | 防護對象由 AI 對話擴及自主執行的 agent |
+| 2026-04-07 | 成為 Project Glasswing 12 家創始夥伴之一 | 早期取得可大量找出漏洞的模型，用於防禦 |
+| 2026-04 至 05 | 完成收購 Koi 與 Portkey | 補齊 agent 防護的端點與閘道 |
+| 2026-11 | 宣布以 45 億美元全股票收購 Applied Compute | 再加碼 AI 能力，但會稀釋獲利率 |
+| 2026-11-24 | CrowdStrike 宣布收購 Zscaler | 競爭由單點產品轉為平台對平台 |
+| 2027 年 | agent 防護需求擴大 | 驗證 AIRS 能否由試用轉為大規模部署 |
+| 2030–2035 年 | 美國逐步淘汰易受量子攻擊的公鑰加密 | 帶動憑證盤點與舊防火牆汰換 |
 
----
+→ 跨公司時程見 [[時程_2026AI軟體與軍工AIoT催化劑]]、[[時程_2026Q3Q4_AI網通與硬體催化劑]]
 
-## 2026-12-16 統一投顧資安產業會議：PQC 防火牆汰換與 SASE 流量計價討論
+## 風險與注意事項
 
-- **實體防火牆受惠與換機進度（券商觀點＋estimate／中低）**：PQC 遷移時間軸壓縮使實體防火牆潛在實際營收受惠大於純軟體／邊緣雲代理，惟硬體占比低於 [[FTNT.US(fortinet)]]，概念排序位於其後。PANW 與 Fortinet 2022–2023 年推軟體方案、2025 年推支援硬體，依 5–7 年換機週期推估約半數客戶可能已完成支援硬體更新。
-- **SASE 流量計價觀點（券商觀點／中）**：針對執行長曾提及 SASE 從席次轉流量計價，講者認為無統一標準且視客戶屬性而定（如政府客戶難以預估民眾流量且缺乏彈性預算），但可確定 **PQC 本身不會成為獨立以量計價項目**。
-- 來源：[[活動_統一投顧_資安產業PQC遷移_20261216]]（統一投顧，2026-12-16）。
+> [!warning] 風險
+> - **硬體需求提前透支**：漲價前搶單墊高 2026 年基期，2027 年需要新客戶與新產品接棒。最新一季也有部分防火牆訂單可能是提前採購，毛利率年減 1.7 個百分點至 75.2%。
+> - **總約折讓**：有通路商擔心，公司以優惠重談大型合約，會吃掉之後的訂單。
+> - **連續併購**：CyberArk、Chronosphere、Koi、Portkey 尚在整合，又加上 Applied Compute。後者預計在 2027、2028 會計年度分別壓低營業利益率最多 1 與 2 個百分點。
+> - **AI 資安需求落後**：企業多半還沒定義 agent 可以做什麼，沒有政策，工具就無從執行。
+> - **訴訟**：2026 年 11 月 26 日，前區域副總裁在紐約南區聯邦法院提告，指控提前認列兩筆合計約 900 萬美元的訂單與不當解僱。公司否認，法院尚未認定。
+> - **Chronosphere 客戶集中**：近期成長多來自單一 AI 實驗室，遷移結束後增速會放緩。
+
+> [!warning] 資訊衝突（未裁定）
+> - **XSIAM 取代 Splunk 的速度**：Barclays 7 月訪談的通路稱需求強勁；UBS 7 至 8 月訪談中，部分通路稱取代案例不多，也有客戶認為這是最難更換的系統之一。
+> - **Mythos 模型對資安支出的拉動**：Barclays 的通路認為它讓大型案更容易成交；Deutsche Bank 與 UBS 認為它提高了董事會關注，但尚未轉成明顯的新採購。
+> - **CyberArk 併購的意義**：Evercore 的通路視為打開身分安全市場的助力；AceCamp 專家則認為遷移太快，反而證明身分安全的黏著度不如預期。
 
 ## 來源
 
-- [[活動_統一投顧_資安產業PQC遷移_20261216]] — 統一投顧資安產業會議，2026-12-16；PQC 實體防火牆實際受惠、約半數客戶已換機推估、SASE 流量計價受客戶預算彈性限制。
-- [[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]] — Notion 主題追蹤頁，2026-12-04；F1Q27、Applied Compute 收購、訴訟與反面證據（多數為新聞摘要卡）。
-- [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]] — Notion 主題頁，2026-12-04；PQC 盤點、憑證管理與防火牆汰換受惠定位。
-- [[memo_Notion_AceCamp_匿名_Agent資安零信任與用量收費_70569192_20261114]] — 2026-11-14（Notion 日期），資安產業專家比較。追蹤機器身分、用量與平台續約。判讀見 [[分析_AI商業化從交付到變現的五項檢查_20261118]]。
-
-- [[research_PaloAlto_Agent防護_20261005]] — 網路搜尋，2026-10-05 擷取：Prisma AIRS 3.0 新聞稿（2026-03-23）、Koi 收購完成新聞稿（2026-04-14）、Portkey／AI Gateway Blog（2026-05）、Futurum 評論。
-- [[報告_EvercoreISI_OpenAIDevDay資安影響_20260929]] — Evercore ISI，2026-09-29；正文將本公司列為核心 runtime 防護廠商，近期直接替代風險仍較集中於上線前工作流（券商 thesis／中信心）；本次只補來源追溯，跨公司財務附表保留於 Raw。
-
-- [[報告_JPMorgan_資安_20260427]] — J.P. Morgan，Weapons of Mass Disruption，2026-04-27
-- [[報告_Truist_MythosAndDaybreak_20260608]] — Truist，Rise of the Models，2026-06-08
-- [[報告_UBS_Gartner資安峰會_20260609]] — UBS，Gartner 安全峰會，2026-06-09
-- [[報告_BMO_資安可觀測性_20260612]] — BMO，資安可觀測性，2026-06-12
-- [[報告_Jefferies_資安_20260416]] — Jefferies VAR Survey，2026-04-16
-- [[報告_Barclays_PANW_IRMeeting_20260608]] — Barclays，IR Meeting 三大要點，2026-06-08
-- [[報告_Zacks_PANW_20260630]] — Zacks，Neutral TP $349，3Q FY26 beat 詳析，2026-06-30
-- [[報告_Barclays_PANW_4Q26Preview_20260805]] — Barclays，F4Q26 preview，2026-08-05
-- [[報告_DeutscheBank_PANW_4Q26_20260810]] — Deutsche Bank，Black Hat 2026 AI 資安觀察，2026-08-10
-- [[報告_TD_PANW_4Q26Preview_20260817]] — TD Securities，F4Q26 preview，2026-08-17
-- [[報告_UBS_PANW_4Q26Preview_20260818]] — UBS，F4Q26 preview，2026-08-18
-
-### 本批新增來源
-
-- [[Cybersec 260608 Truist_The age of Mythos & Daybreak]] — Truist，2026-06-08
-- [[Cybersec 260609 UBS_Themes from Gartner security conference]] — UBS，2026-06-09
-- [[Cybersec 260707 Barclays_Security VaR Call]] — Barclays，2026-07-07
-- [[Cybersec 260707 Evercore_Cybercheck round 1]] — Evercore ISI，2026-07-07
-- [[Cybersec 260714 UBS_Positive June Q checks]] — UBS，2026-07-14
-- [[Cybersec 260720 WF_2Q26 on-cycle security reseller survey]] — Wells Fargo，2026-07-20
-
+- [[memo_專家訪談_Cisco_PQC與園區網換機_20261224]]（2026-12-24）
+- [[research_PQC硬體設備與CNSA2.0合規全景_2026-12-24]]（2026-12-24）
+- [[活動_統一投顧_資安產業PQC遷移_20261216]]（2026-12-16）
+- [[報告_中信_AI密碼學PQC資安升級_20261215]]（2026-12-15）
+- [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]（2026-12-04）
+- [[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]]（2026-12-04）
+- [[memo_Notion_AceCamp_匿名_Agent資安零信任與用量收費_70569192_20261114]]（2026-11-14）
+- [[memo_國泰證期_晨會日月光台達電譜瑞廣達AMZN_INTC_20261030]]（2026-10-30）
+- [[memo_FOMOSoc_KP商周專欄記憶體資安NAND_20261027]]（2026-10-27）
+- [[memo_大叔美股筆記_NVIDIA_OpenShell代理安全_20261022]]（2026-10-22）
+- [[報告_凱基_美國軟體3Q26預覽_20261015]]（2026-10-15）
+- [[報告_EvercoreISI_OpenAIDevDay資安影響_20260929]]（2026-09-29）
+- [[報告_UBS_PANW_4Q26Preview_20260818]]（2026-08-18）
+- [[報告_TD_PANW_4Q26Preview_20260817]]（2026-08-17）
+- [[報告_DeutscheBank_PANW_4Q26_20260810]]（2026-08-10）
+- [[報告_Barclays_PANW_4Q26Preview_20260805]]（2026-08-05）
+- [[Cybersec 260720 WF_2Q26 on-cycle security reseller survey]]（2026-07-20）
+- [[Cybersec 260714 UBS_Positive June Q checks]]（2026-07-14）
 - [[Cybersec 260710 Barclays_Another Security VaR Call]]（2026-07-10）
 - [[Cybersec 260710 WF_Preventive security sees temporary boost]]（2026-07-10）
-
-- [[報告_凱基_美國軟體3Q26預覽_20261015]]（2026-10-15）
-
-- [[memo_大叔美股筆記_NVIDIA_OpenShell代理安全_20261022]]（2026-10-22）
-
-- [[memo_FOMOSoc_KP商周專欄記憶體資安NAND_20261027]]（2026-10-27）
-
-- [[memo_國泰證期_晨會日月光台達電譜瑞廣達AMZN_INTC_20261030]]（2026-10-30）
-
-- [[報告_中信_AI密碼學PQC資安升級_20261215]]（2026-12-15）
+- [[Cybersec 260707 Evercore_Cybercheck round 1]]（2026-07-07）
+- [[Cybersec 260707 Barclays_Security VaR Call]]（2026-07-07）
+- [[報告_Zacks_PANW_20260630]]（2026-06-30）
+- [[報告_BMO_資安可觀測性_20260612]]（2026-06-12）
+- [[報告_UBS_Gartner資安峰會_20260609]]（2026-06-09）
+- [[Cybersec 260609 UBS_Themes from Gartner security conference]]（2026-06-09）
+- [[報告_Truist_MythosAndDaybreak_20260608]]（2026-06-08）
+- [[Cybersec 260608 Truist_The age of Mythos & Daybreak]]（2026-06-08）
+- [[報告_Barclays_PANW_IRMeeting_20260608]]（2026-06-08）
+- [[報告_JPMorgan_資安_20260427]]（2026-04-27）
+- [[報告_Jefferies_資安_20260416]]（2026-04-16）
+- [[research_PaloAlto_Agent防護_20261005]]（原日期未標）
 
 ## 相關頁面
 
-- [[IBM.US(ibm)]]
-- [[技術_後量子密碼PQC]]
+- [[分析_AI商業化從交付到變現的五項檢查_20261118]]
 - [[分析_RBRK_Rubrik]]
-- [[時程_2026AI軟體與軍工AIoT催化劑]] — PQC 遷移與 EO 14412 期限節點
-- [[時程_2026Q3Q4_AI網通與硬體催化劑]]
-- [[CHKP.US(check point software)]]
 - [[分析_Check Point_GTM轉型與AI資安2026]]
-- [[FTNT.US(fortinet)]]
 - [[NET.US(cloudflare)]]
 - [[RBRK.US(rubrik)]]
 - [[SAIL.US(sailpoint)]]
-- [[分析_AI驅動資安支出2026]]
 - [[分析_DevSecOps_AI安全衝擊]]
-- [[技術_EDR與XDR]]
-- [[技術_SASE]]
 - [[分析_Zscaler與Okta_Agent防護分工_20261005]]
-- [[分析_資安十強Agent端防護比較_20261005]]
-
-### 2026-10-22 NVIDIA 代理安全平台
-
-- Palo Alto 列名 NVIDIA OpenShell 平台投影片；作者列為「要觀察」：部分 runtime 監控搬到 DPU 硬體後，傳統軟體資安價值是否被壓縮。來源：[[memo_大叔美股筆記_NVIDIA_OpenShell代理安全_20261022]]（大叔美股筆記，2026-10-22；整理媒體報導與作者觀點，信心中）

@@ -490,6 +490,7 @@ Semtech（[[SMTC.US(semtech)]]）以 AEC SerDes、1.6T CopperEdge／FiberEdge TI
 - [[分析_20260918-29專家紀要公司辨識與光互連供給觀察]]
 - [[分析_20260929-30專家紀要受訪公司辨識與供給驗證]]
 - [[ANET.US(arista)]] — 乙太網交換器品牌商；XPO MSA 主導、1.6T 交換器 2H26 試量產，光模組廠須通過其平台驗證。
+- [[CSCO.US(cisco)]] — 企業與資料中心網通龍頭；Silicon One、與 NVIDIA 共同發表 400G/lane USFP 可插拔光模組外型，並透過 Acacia 切入相干光模組。
 - [[技術_EBO擴束連接器]] — EBO 擴束連接器原理、參數、概念股與 MMC 並存判斷
 
 ## 2026-12-04 兆豐：1.6T 為 2027 年主力，InP 基板仍吃緊

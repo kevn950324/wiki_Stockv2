@@ -4,7 +4,7 @@ tags:
   - 技術/AI推論
   - 技術/ASIC
   - 產業/AI伺服器
-updated: 2026-12-11
+updated: 2026-12-23
 image_status: "已有來源圖"
 aliases:
   - Stand-alone Vera
@@ -293,6 +293,43 @@ CPU 的序列控制、工具執行與記憶體 I/O，和 GPU／ASIC 的模型運
 - ASIC 設計服務：NRE 毛利率 50%–80%、Turnkey 約 10%–25%；Broadcom 2027 年 ASIC 市占估 50%–60%，Marvell 為第二供應選擇（AWS Trainium、Microsoft Maia 300 4Q26）。
 - 台系：聯發科取得 Google TPU 多代 I/O 與後段設計（TPU v8i 起），ASIC 營收目標 2026 年 US$2.5bn、2027 年 US$16bn；創意 2027 年雲端營收占比 90%、3nm 以下 76%（Axion2／3、Tesla AI5、Cobalt 200）；世芯 Trainium3 量產延續至 2027、Trainium4 4Q26 tape-out、4Q27 小量試產、2028 放量，北美第二大客戶 2Q27 起每年數十億美元；巨有 2H26 轉單受限台積電產能、2027 兌現。
 - 來源：[[報告_中信_GPU與ASIC雙線並進_20261119]]（中信投顧產業簡報，2026-11；estimate／中）。
+
+## 2026-12-22 亞東投顧：ASIC 出貨量過半、金額僅約一成
+
+- **核心結構（estimate）：** 2027 年 ASIC／XPU 出貨約 1,250 萬顆，首度超過 GPU 的 1,090 萬顆（JPM）；但 AI 加速器 ASIC 市場約 800 億美元（聯發科），相對 SemiAnalysis 估的加速器相關支出 7,260 億美元僅約一成。預算收縮時，砍少量 GPU 就能省下同樣金額，因此先調整的會是 GPU 採購量。
+![[報告_亞東_2027Q1展望_ASIC與IP產業_20261222_005.png]]
+
+*亞東以 JPM 出貨與聯發科、SemiAnalysis 金額推算 2027 年占比：ASIC 占出貨量 53%，金額只占 11%。IP 授權與設計服務看的是開案數與投片量，因此出貨顆數比金額更能反映台廠機會。*
+
+- **2028 年分歧：** TrendForce 將 2027 年九大 CSP 資本支出由逾 1.5 兆下修至約 1.46 兆美元（YoY 約 55%），2028 年近 1.67 兆美元（YoY 約 14%）；SemiAnalysis 把 2028 年新增算力由 50.5GW 降至 38GW、加速器支出由 7,580 億降至 5,900 億美元。
+- **單價：**
+
+| 晶片 | 單價（美元，MS 估／亞東整理） |
+|---|---|
+| NVIDIA Rubin／Blackwell | 約 55,000／35,000 |
+| Google TPU v9／AWS Trainium4（2nm） | 約 13,000／10,000 |
+| TPU v8t／Trainium3（3nm） | 4,500–4,900／4,400–4,600 |
+| Google Axion 下一代 CPU | 約 1,400 |
+
+- **推論成本：** FP8 下每百萬 token 成本 TPU v7 0.181 美元，較 B200、B300 低 18%、34%（SemiAnalysis，B200／B300 為推算）。Futurum 估推論占 AI 平台基礎設施支出由 2025 年 58.6% 升至 2030 年 71.7%。
+- **CPU 配比：** 傳統訓練約 8 顆加速器配 1 顆 CPU，TPU v8 為 4:2，代理型 AI 接近 1:1；前五大資料中心 CPU 出貨由 2025 年 2,470 萬顆增至 2027 年 5,000 萬顆。
+- **設計服務分工：** Counterpoint 估 2027 年份額 Broadcom 60%、[[3661_世芯-KY（市）]] 18%、Marvell 8%。CSP 轉向 COT，台廠接案機會增加，但報酬多事先約定，營收放大不必然帶動毛利率。
+
+| 專案 | 製程 | 設計服務商 | 時程 |
+|---|---|---|---|
+| TPU v8t | 3nm | [[2454_聯發科（市）]] | 4Q26 量產、2027 放量 |
+| TPU v9 | 2nm | 聯發科、Broadcom | 1Q28 起量產 |
+| TPU v10 | 1.4nm | COT：聯發科、創意、世芯 | 2029 |
+| Axion 3 CPU | 3nm | [[3443_創意電子（市）]] | 2026 年底 tape-out、2H27 起量產 |
+| Trainium4 | 2nm | 世芯 | 4Q26 底 tape-out、1Q28 量產 |
+| Maia 300 | 2nm | Marvell | 2027 量產 |
+| Maia 400 | A16 | 競標中 | 2H28 以後 |
+| Tesla AI5 | 3nm | 創意 | 2H27 放量 |
+
+> [!note] 性質
+> 本篇為亞東投顧彙整 TrendForce、JPM、Counterpoint、SemiAnalysis 等第三方預估，非一手揭露；ASIC 超越 GPU 的時點 Omdia 與 Counterpoint 認為在 2028 年。
+
+來源：[[報告_亞東_2027Q1展望_ASIC與IP產業_20261222]]。
 
 ## 來源
 

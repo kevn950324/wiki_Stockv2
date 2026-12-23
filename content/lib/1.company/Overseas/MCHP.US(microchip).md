@@ -10,7 +10,8 @@ tags:
   - 產業/半導體
   - 環節/IDM
   - 環節/PCIe交換
-updated: 2026-12-20
+  - 技術/PQC
+updated: 2026-12-24
 image_status: "待補來源圖"
 aliases:
   - Microchip Technology
@@ -18,6 +19,7 @@ aliases:
   - MCHP
   - Hailo
   - Vorago
+  - TS1800 TrustFLEX
 related_companies:
   - "[[3529_力旺（市）]]"
 ---
@@ -38,7 +40,7 @@ related_companies:
 
 - 廣泛型產品：MCU、類比、電源、乙太網路 Switch、USB Hub、安全、時序；工業、車用、航太國防、通訊、消費廣泛曝險。
 - 資料中心：數位電源控制器（伺服器電源到電池備援）、系統管理、管理網路 Gigabit Ethernet Switch；PCIe Gen5 Switch 上市太晚失去業務，Gen6 Switch／Retimer 奪回市占。
-- 航太國防：抗輻射安全 FPGA、衛星通訊、雷射終端、無人系統；安全方案支援抗量子加密。
+- 航太國防與平台安全：抗輻射安全 FPGA、衛星通訊、雷射終端、無人系統；安全方案支援抗量子加密，並推出專用平台信任根控制器（**TS1800 TrustFLEX**、**TS500／TS501**），串接於主 SoC 與 SPI Flash 之間以滿足 NIST SP 800-193 平台韌體韌性（PFR）規範，在喚醒主處理器前執行傳統／PQC 混合安全開機驗證（[[research_PQC硬體設備與CNSA2.0合規全景_2026-12-24]]，fact／高；詳見 [[技術_後量子密碼PQC]]）。
 - IDM 產能：近 40 座內部晶圓廠與外部代工並用；FPGA 與 DCS 有部分硬體 AI 加速，自有 MCU／MPU 無硬體 AI 加速，Hailo roadmap 取代原 MPU 兩款開發中產品。
 
 ## 產品與應用
@@ -107,10 +109,13 @@ flowchart LR
 
 ## 來源
 
+- [[research_PQC硬體設備與CNSA2.0合規全景_2026-12-24]] — Web Research，2026-12-24；TS1800 TrustFLEX、TS500／TS501 平台信任根控制器支援 NIST SP 800-193 混合 PQC 安全開機。
 - [[活動_MicrochipMCHP_國泰CallMemo_20261105]] — 國泰證期研究部 call memo，2026-11-05；FY2Q27 財報會議
 - [[活動_力旺3529_午茶交流會_20261217]] — 力旺午茶交流會逐字稿，2026-12-17；Microchip 由 SRAM PUF 轉用力旺 PUF（供應方內部人說法／中）
 
 ## 相關頁面
 
+- [[技術_後量子密碼PQC]]
+- [[時程_2026AI軟體與軍工AIoT催化劑]]
 - [[時程_2026Q3Q4_AI網通與硬體催化劑]]
 - [[分析_力旺PUF原理與SRAMPUF競爭_20261207]] — Microchip 由 SRAM PUF 轉用力旺 NeoPUF 的競爭脈絡

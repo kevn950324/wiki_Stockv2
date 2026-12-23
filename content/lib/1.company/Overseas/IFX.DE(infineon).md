@@ -7,15 +7,17 @@ sector: 功率半導體 / 車用與工業半導體
 tags:
   - 公司/Infineon
   - 技術/800VDC
+  - 技術/PQC
   - 環節/功率半導體
   - 產業/功率半導體
   - 產業/AI資料中心
-updated: 2026-11-14
+updated: 2026-12-24
 aliases:
   - Infineon
   - Infineon Technologies
   - 英飛凌
   - IFNNY
+  - OPTIGA TPM SLB 9678
 related_companies:
   - "[[NVDA.US(nvidia)]]"
   - "[[2308_台達電（市）]]"
@@ -48,6 +50,7 @@ Infineon（英飛凌，法蘭克福 Xetra：IFX，美國 ADR：IFNNY）是全球
 | CoolSiC MOSFET | PSU 前端、SST／SSCB | 電源廠、電力設備廠 |
 | 多相控制器＋智慧功率級 | GPU／ASIC VRM | AI 伺服器板卡 |
 | 27 kW 三相 PSU 方案 | AI 伺服器電源 | [[2308_台達電（市）]]、[[2301_光寶科（市）]] 等電源廠（採購關係未揭露） |
+| OPTIGA TPM SLB 9678 | 支援 TCG TPM 2.0 v1.85（ML-DSA／ML-KEM）之抗量子可信平台模組 | 伺服器、工控與 10–20 年長生命週期硬體 OEM 出廠裝置身分認證（[[research_PQC硬體設備與CNSA2.0合規全景_2026-12-24]]） |
 
 ## 圖片 / 架構圖
 
@@ -85,7 +88,7 @@ flowchart LR
 - **上游**：自有晶圓廠（Si、SiC、GaN）與代工。
 - **下游**：AI 伺服器電源廠（[[2308_台達電（市）]]、[[2301_光寶科（市）]] 等）、系統廠與 [[NVDA.US(nvidia)]] 參考設計生態。
 - **同業／競爭**：[[NVTS.US(navitas)]]（GaN）、MPS（VRM）、onsemi、Wolfspeed、TI。
-- **所屬主題**：[[技術_800VDC供電架構]]；AI 散熱與電力整合見 [[供應鏈_AI伺服器散熱]]。
+- **所屬主題**：[[技術_800VDC供電架構]]、[[技術_後量子密碼PQC]]；AI 散熱與電力整合見 [[供應鏈_AI伺服器散熱]]。
 
 ## 相關公司
 
@@ -117,6 +120,7 @@ Infineon 與 Innsbruck 研究人員的論文指出，Villach 廠製作的一片 
 
 ## 來源
 
+- [[research_PQC硬體設備與CNSA2.0合規全景_2026-12-24]] — Web Research，2026-12-24；OPTIGA TPM SLB 9678 符合 TCG TPM 2.0 v1.85（ML-DSA／ML-KEM）抗量子硬體身分。
 - [[memo_使用者_Analog載板資料中心與AI晶片_日期待確認_收錄20261114]] — 使用者提供，原日期未提供，2026-11-14 收錄。
 
 - [[memo_PhotonCap_量子晶圓代工與隔離產線_20261024]] — PhotonCap（Substack），2026-10-24；Villach 200mm 熔融石英離子阱晶片。
@@ -138,3 +142,5 @@ Infineon 與 Innsbruck 研究人員的論文指出，Villach 廠製作的一片 
 - [[技術_800VDC供電架構]]
 - [[技術_功率MOSFET]]
 - [[技術_量子晶圓代工]]
+- [[技術_後量子密碼PQC]]
+- [[時程_2026AI軟體與軍工AIoT催化劑]]

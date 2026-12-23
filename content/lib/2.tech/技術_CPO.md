@@ -5,7 +5,7 @@ tags:
   - 產業/AI伺服器
   - 環節/光通訊
 maturity: developing
-updated: 2026-12-02
+updated: 2026-12-23
 aliases:
   - ELSFP
   - 雙極隔離器
@@ -713,6 +713,14 @@ Goldman Sachs「The next mega trend in AI infrastructure」深入分析 GB300→
 - 供需：800G+／NPO／CPO 光晶片出貨由 2026F 4.8 億顆增至 2028F 15.42 億顆，供給缺口由 17% 收斂至 7%；資料中心 InP 基板供給 2026F 85.6 萬片增至 2028F 249 萬片（CAGR 70%）。InP 基板與光纖兩年內有供過於求風險；中國掌握逾 70% 銦、80% 磷，若 FCC 限制中國光通訊業者，可能以 InP 出口許可反制。見 [[技術_InP磷化銦]]。
 - 來源：[[報告_Nomura_中國AI產業展望2027_20261130]]（Nomura，2026-11-30；estimate／中）。
 
+## 2026-12-21 國票投顧：NVIDIA CPO 若放緩，先由可插拔與 NPO 接手
+
+- 國票認為 NVIDIA 執行長更換可能延緩其 CPO 進程，短期對光通股偏空；可插拔光模組會先逐代走向 NPO，2028 年後 2–3 年內能否過渡到 CPO 尚待觀察。2027–2028 年 CPO 滲透率估 10–15%（estimate／中低）。
+- **受影響程度取決於客戶分散度：** 磊晶廠 [[3081_LandMark光電（市）]] 供應多家 ASIC 客戶，封裝形式不影響出貨；FAU／MPO 廠 [[3363_上詮（櫃）]]、波若威目前已知 CPO 客戶只有 NVIDIA，影響較大；[[3008_大立光（市）]] 另有一家 EC 客戶，2028 年才出貨。
+- 前提檢查見 [[NVDA.US(nvidia)]] 2026-12-21 小節的 warning。
+
+來源：[[報告_國票_2027年電子展望_20261221]]。
+
 ## 來源
 
 - [[報告_Nomura_中國AI產業展望2027_20261130]] — Nomura，2026-11-30；800G／1.6T／NPO／CPO 出貨、光晶片與 InP 供需、PCB／CCL 規格、中國 CSP 資本支出。
@@ -1054,7 +1062,7 @@ Goldman Sachs「The next mega trend in AI infrastructure」深入分析 GB300→
 
 - **IPO（interposer optics）**：中國 CSP（阿里巴巴）在 OCP 提出由 XPO／NPO 走向 IPO 與 CPO 的光學外形，並將 IPO 與 ICA（interposer copper attach）整合；TE Connectivity 展出 224G／448G NPO／CPO socket 與 0.4mm pitch、最多 10,000 pin 的 ICA socket，強調高密度、低串擾與可重工。MS 看到 ICA／IPO 熱度上升，可能 2027 年量產，但成本仍是門檻。
 - **測試流程**：Insertion 1–2 為晶圓級（TSMC，EIC＆PIC、EIC die to PIC wafer），Insertion 3／3.5 為光學引擎 die／package 級、Insertion 4 為 CPO package（ASIC＋OE），由 SPIL 執行；2025–2026 為電性測試，2027E 起光電混合測試，並出現 scale-up CPO 交換器。
-- **設備／耗材**：PIC ATE 為 Advantest＋TEL＋FormFactor，[[2360_致茂（市）]] 認證中；Insertion 1 另一組為 Advantest＋[[6223_旺矽（櫃）]]；die-to-die prober 為 TEL 與旺矽；光學引擎 E/O 測試機、雷射可靠度與 ELS 光源測試頭為致茂；測試座／Hypersocket 為 [[6515_穎崴（市）]]；FT handler＋ELS 測試頭＋光學對位平台為 [[7769_鴻勁精密（市）]]；CPO SLT 測試機為致茂（認證中）。
+- **設備／耗材**：PIC ATE 為 Advantest＋TEL＋FormFactor，[[2360_致茂（市）]] 認證中；Insertion 2 為 Advantest＋[[6223_旺矽（櫃）]]；die-to-die prober 為 TEL 與旺矽；光學引擎 E/O 測試機、雷射可靠度與 ELS 光源測試頭為致茂；測試座／Hypersocket 為 [[6515_穎崴（市）]]；FT handler＋ELS 測試頭＋光學對位平台為 [[7769_鴻勁精密（市）]]；CPO SLT 測試機為致茂（認證中）。
 - **測試服務**：Daiwa 2026-10-16 指 [[3264_欣銓（櫃）]] 子公司 Giga Solution 已通過美系一線客戶 CPO 測試認證並放量，目前在 insertion 1，未來可延伸至 insertion 2、3。
 
 ![[261018_ms_OCP-wrap-up_001.png]]

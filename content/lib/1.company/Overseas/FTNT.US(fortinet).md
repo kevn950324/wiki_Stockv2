@@ -11,11 +11,12 @@ tags:
   - 主題/NGFW
   - 主題/SASE
   - 主題/AI-SecOps
-updated: 2026-12-18
+updated: 2026-12-24
 aliases:
   - Fortinet
   - FTNT
   - FortiAIGate
+  - FortiHSM
   - Equinix Distributed AI Hub
 related_companies:
   - "[[INTC.US(intel)]]"
@@ -23,6 +24,7 @@ related_companies:
   - "[[PANW.US(palo alto networks)]]"
   - "[[CRWD.US(crowdstrike)]]"
   - "[[ZS.US(zscaler)]]"
+  - "[[CSCO.US(cisco)]]"
 ---
 
 # FTNT.US(fortinet)
@@ -168,9 +170,9 @@ FTNT 走「防火牆／閘道看得懂 agent 協定」的路線：在既有 Fort
 
 - **市場定位**：UTM / NGFW 市場領導者（全球出貨量第一），面向企業、電信商、政府
 - **競爭優勢**：FortiOS 全棧整合、最低 TCO、自製晶片（ASIC）差異化
-- **競爭者**：PANW（高端企業）、CRWD（EDR / cloud-native）、CHKP（CheckPoint）、ZS（純雲端 SASE）
+- **競爭者**：[[PANW.US(palo alto networks)]]（高端企業與極致性能客戶）、[[CRWD.US(crowdstrike)]]（EDR／雲端原生）、[[CHKP.US(check point software)]]（Check Point）、[[ZS.US(zscaler)]]（純雲端 SASE）、[[CSCO.US(cisco)]]（網路設備搭售傳統大企業；Fortinet 則與 PANW 同屬主打獨立招標、可接受多廠商架構的純網安廠，定位略低於 PANW 高效能端，[[memo_專家訪談_Cisco_PQC與園區網換機_20261224]]）。
 - **AI 受惠角度**：AI DC 建設帶動高端防火牆（FG-4000/5000）採購；SASE / SecOps 需求跟進
-- **自製晶片夥伴**：與 [[INTC.US(intel)]] 策略合作開發、製造下一代 Security Processor 6（SP6）；GFHK 認為 PQC 遷移會加速防火牆等設備汰換（[[報告_GFHK_資安產業_20261208]]，2026-12-07）
+- **自製晶片夥伴與 PQC 硬體**：與 [[INTC.US(intel)]] 策略合作開發、製造下一代 Security Processor 6（SP6）；自研 SPU（NP／CP 與 SP5／SP6）將 PQC 繁重數學運算自 CPU 卸載以維持 IPsec／SSL VPN 線速，並輔以 FortiHSM 建立硬體信任根與密碼敏捷性，因應 CNSA 2.0 換機需求（[[報告_GFHK_資安產業_20261208]]，2026-12-07；[[research_PQC硬體設備與CNSA2.0合規全景_2026-12-24]]）。
 
 ## 相關公司
 
@@ -179,6 +181,7 @@ FTNT 走「防火牆／閘道看得懂 agent 協定」的路線：在既有 Fort
 | [[PANW.US(palo alto networks)]] | 主要競品（高端企業）| 平台化策略競爭；PANW SASE 領先 |
 | [[CRWD.US(crowdstrike)]] | 主要競品（EDR/雲端）| 端點安全 + AI-SOC 直接競爭 |
 | [[ZS.US(zscaler)]] | 主要競品（SASE/SSE）| 純雲端 SASE vs FortiSASE |
+| [[CSCO.US(cisco)]] | 防火牆競爭 | Cisco 以網路設備搭售傳統大企業；Fortinet 主打獨立安全招標與自研 SPU 性價比 |
 
 > [!warning] 下行風險
 > 1. FortiGate 硬體更新週期結束後的增長放緩
@@ -210,6 +213,8 @@ FTNT 走「防火牆／閘道看得懂 agent 協定」的路線：在既有 Fort
 
 ## 來源
 
+- [[memo_專家訪談_Cisco_PQC與園區網換機_20261224]] — 匿名產業專家訪談，2026-12-24；Cisco 網路搭售 vs 純資安廠獨立招標客群分工。
+- [[research_PQC硬體設備與CNSA2.0合規全景_2026-12-24]] — Web Research，2026-12-24；SPU ASIC 卸載 PQC 運算與 FortiHSM 硬體信任根。
 - [[活動_統一投顧_資安產業PQC遷移_20261216]] — 統一投顧資安產業會議，2026-12-16；實體防火牆 PQC 實際受惠大於雲端、硬體比重排序先於 PANW、推估約半數客戶已完成支援硬體更新。
 - [[報告_GFHK_資安產業_20261208]] — 廣發證券（香港），2026-12-07；Intel 合作開發 SP6、PQC 帶動防火牆汰換。
 - [[memo_Notion_財報狗_Fortinet2026Q1法說_36b4d050_20260507]] — Notion 儲存來源；原日期與口徑見正文。
@@ -241,6 +246,7 @@ FTNT 走「防火牆／閘道看得懂 agent 協定」的路線：在既有 Fort
 ## 相關頁面
 
 - [[技術_後量子密碼PQC]]
+- [[時程_2026AI軟體與軍工AIoT催化劑]]
 - [[分析_DevSecOps_AI安全衝擊]] — 2026-09-29 Evercore 的上線前／runtime 替代風險框架。
 
 - [[時程_2026Q3Q4_AI網通與硬體催化劑]]

@@ -174,7 +174,7 @@ flowchart LR
 圖說：NVIDIA 在 OCP 2026 公布的 NVLink PTFE PCB 供應商名單：VGT（勝宏）、TTM、Taiflex（臺虹）、SYTECH（生益）、SCC（深南電路）、Kinwong（景旺）、Flexium（台郡）。名單代表參與展示，MS 認為仍有遺漏，且不等於 Rubin Ultra 已確定採用。（來源：NVIDIA，MS 2026-10-19 拍攝）
 
 - 背景：MS 先前調查 NVIDIA 原規劃 Kyber 超高層 midplane 採 PTFE CCL；Kyber 延後、Rubin Ultra 改回 Oberon 後，NVIDIA 重新評估在 Oberon 上的 Rubin Ultra 用 PTFE，實際導入仍不確定。
-- MS 調查：[[2368_金像電（市）]]（WUS）與 [[3037_欣興（市）]] 也在開發，Flexium 可能只負責少數製程；目前深南、金像電、VGT 良率相對較高、居領先。
+- MS 調查：滬電（WUS）與 [[3037_欣興（市）]] 也在開發，Flexium 可能只負責少數製程；目前深南、滬電、VGT 良率相對較高、居領先。
 - MS 整理的優缺點：Dk／Df 為主流材料最低（低於 M9 級 CCL），電性隨頻率與溫度穩定、吸濕極低，並可少用或不用昂貴且供給緊的 [[技術_Q布]]；缺點是模量低難以控公差、壓合需極高溫或 PFA／熱固性黏結層並在真空／惰性氣氛下延長週期、鑽孔易膠渣撕裂且孔壁需鈉蝕刻或電漿活化才能化學鍍銅，材料與加工成本較高、合格供應鏈窄、高層數良率有風險（channel_check／thesis，中）。
 
 ### Nvidia CCL 供應格局演變

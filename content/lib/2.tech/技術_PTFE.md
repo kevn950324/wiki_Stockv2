@@ -81,7 +81,7 @@ flowchart LR
     Cu[特殊粗化銅箔<br/>三井 SI3-VSP、古河、德福] --> C
     C --> H[混壓疊構<br/>PTFE 訊號層＋CH／M9 PP 支撐層]
     G[Low-Dk 二代／Q 布] -.有布方案.-> H
-    H --> P[PCB 廠壓合、鑽孔、孔壁活化<br/>深南、金像電、VGT、景旺、滬電]
+    H --> P[PCB 廠壓合、鑽孔、孔壁活化<br/>深南、滬電、VGT、景旺]
     P --> N[NVL576 switch board<br/>Rubin Ultra／VR300]
     N -.Feynman.-> B[純 PTFE 背板／更多板型]
     classDef material fill:#b2f2bb,stroke:#2b8a3e,color:#111;
@@ -142,8 +142,8 @@ flowchart LR
 
 ## 產業動能
 
-- **NVIDIA 公開展示**：OCP Global Summit 2026（10 月中）首度展示 NVLink PTFE Board 與 7 家夥伴；MS 認為名單有缺，[[2368_金像電（市）]]、[[3037_欣興（市）]] 也在開發，深南、金像電、VGT 良率相對領先（[[261019_ms_OCP-MGX]]，2026-10-19）。GF 認為這強化了 PTFE 混壓是 VR300 NVL576 switch board 最可能方案的看法（[[報告_GF_PTFE導入_20261015]]，2026-10-15）。
-- **Kyber 延後後回到 Oberon**：MS 指 NVIDIA 原規劃 Kyber 超高層 midplane 用 PTFE，Kyber 延後後改評估 Rubin Ultra（Oberon）switch tray，midplane 與小板目前未見轉 PTFE（[[報告_MorganStanley_AI隱形基礎建設_20260913]]，2026-09-13）。SemiAnalysis 指目標板為 Portia（NVSwitch 7），生益已投入逾 12 個月、WUS（金像電）已交 PTFE PCB 樣品（[[報告_SemiAnalysis_PTFE延伸銅互連_20260820]]，2026-08-20）。
+- **NVIDIA 公開展示**：OCP Global Summit 2026（10 月中）首度展示 NVLink PTFE Board 與 7 家夥伴；MS 認為名單有缺，滬電（WUS）、[[3037_欣興（市）]] 也在開發，深南、滬電、VGT 良率相對領先（[[261019_ms_OCP-MGX]]，2026-10-19）。GF 認為這強化了 PTFE 混壓是 VR300 NVL576 switch board 最可能方案的看法（[[報告_GF_PTFE導入_20261015]]，2026-10-15）。
+- **Kyber 延後後回到 Oberon**：MS 指 NVIDIA 原規劃 Kyber 超高層 midplane 用 PTFE，Kyber 延後後改評估 Rubin Ultra（Oberon）switch tray，midplane 與小板目前未見轉 PTFE（[[報告_MorganStanley_AI隱形基礎建設_20260913]]，2026-09-13）。SemiAnalysis 指目標板為 Portia（NVSwitch 7），生益已投入逾 12 個月、滬電（WUS）已交 PTFE PCB 樣品（[[報告_SemiAnalysis_PTFE延伸銅互連_20260820]]，2026-08-20）。
 - **NVL576 才用，單櫃 NVL72 仍是 M8**：JPM 認為 M10／PTFE 混壓用於 NVL576 switch tray，單櫃格式即使到 Rubin Ultra 仍為 M8；Feynman 才可能用全 PTFE（[[JPM_PCB__CCL_and_Substra_2026-09-01_5431668(1)]]，2026-09-01）。
 - **驗證歷程**：生益訪談稱 2026-01 起中背板測試 PTFE，4 月有布 PTFE 因雷射鑽孔掉屑被否決，無布 PTFE 疊高後剝離，6 月第三輪改為有布板與 PTFE 混壓，可做到 50 層以上；8 月 PTFE 板月出貨僅數千張，4Q26 起訂單密集下達但交期分散在 6–9 個月（[[memo_AceCamp_生益科技PTFE混壓CCL_20260908]]，2026-09-08）。
 - **客戶偏好無布，但爆板未解**：台光電相關訪談稱客戶極力推動 PTFE 無布方案，但回流焊持續爆板；M9＋二代布＋PTFE 的可行性高於無布 PTFE 與 M10（[[memo_AceCamp_台光電_CCL與PTFE_20260901]]，2026-09-01）。
@@ -162,7 +162,7 @@ flowchart LR
 | 高階 CCL | [[6274_台燿（市）]] | 非 NVIDIA 品牌主力，曝險在網通與 ASIC | MS 認為 PTFE 風險有限，因 PTFE 疑慮下跌視為買點 |
 | CCL／垂直整合 | [[1303_南亞（市）]] | 有低 Df PTFE CCL 生產紀錄，但非主力產品 | M10 配方為含布 Epoxy 系，若 NVIDIA 選 PTFE 需再調整（JPM） |
 | 海外 CCL | Rogers（美，未建頁） | 全球 PTFE 主要廠商 | 生益訪談稱為 NVIDIA 供應鏈主要競爭者之一 |
-| PCB | [[2368_金像電（市）]] | 已交 PTFE PCB 樣品；MS 稱良率居領先 | 未列在 NVIDIA 展示名單，需看量產份額 |
+| PCB | [[2368_金像電（市）]] | 產業筆記稱台廠中僅其對位技術跟得上陸廠（信心中） | 不在 NVIDIA 體系，未列在展示名單 |
 | PCB | 深南電路、勝宏（VGT）、景旺、滬電（中，未建頁）；TTM（美） | NVIDIA 名單內／主要量產候選 | 景旺有射頻 PTFE 製程經驗；福邦預期量產廠為深南、景旺、勝宏、滬電 |
 | PCB | [[3037_欣興（市）]] | 台光電 PTFE 主要驗證夥伴、收到台光電＋台虹樣品 | 福邦、台光電訪談皆認為欣興偏 RD 配合，量產訂單可能不在欣興 |
 | PCB 製程 | [[6269_台郡（市）]] | 入列 NVIDIA 名單；福邦稱負責燒結部分、設備有限；宏遠稱鎖定光互連軟板 | 實際角色兩種說法並列 |

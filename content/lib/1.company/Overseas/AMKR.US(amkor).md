@@ -13,7 +13,7 @@ tags:
   - 環節/先進封裝服務
   - 產業/半導體
   - 產業/AI伺服器
-updated: 2026-11-25
+updated: 2026-12-21
 aliases:
   - Amkor
   - Amkor Technology
@@ -193,6 +193,7 @@ flowchart LR
 > - 狀態：競爭對手視角與賣方／客戶口徑並存，待 Amkor 財報與實際營收拆解驗證。
 
 ## 來源
+- [[報告_JPM_台積電2330_CoWoS與先進封裝_20261218]] — J.P. Morgan，2026-12-18；NVIDIA Vera CPU 2027 年多數於 Amkor 封裝（CoWoS-R）、Amkor 2028 年可望取得 AMD Venice 認證；2028 年日月光＋Amkor 合計 CoWoS 類產能 10 萬片／月（estimate）。
 - [[活動_日月光投控3711_專家會議_20261125]]（日月光專家會議，2026-11-25；台積電 OS 外包份額、before CoW NPI 良率、AMD 1 萬片合約與 2–3 年追趕期，同業視角）
 - [[research_產業合作技術發表_2026-10-22]]（NVIDIA 官方新聞稿彙整，2026-10-21；韓國 interposer 產能 2028 底 +300% 以上）
 - [[報告_MorganStanley_台積電3Q26預覽與聯電2027_20261005]]（Morgan Stanley，2026-10-05；Amkor CoWoS 2027／2028 年底 30／55–60 kwpm）

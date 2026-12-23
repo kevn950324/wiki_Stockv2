@@ -15,7 +15,7 @@ tags:
   - 技術/800G乙太網路
   - 技術/1.6T乙太網路
   - 技術/scale-across
-updated: 2026-11-13
+updated: 2026-12-24
 aliases:
   - Arista
   - Arista Networks
@@ -32,6 +32,7 @@ related_companies:
   - "[[2368_金像電（市）]]"
   - "[[7907_源傑科技（興）]]"
   - "[[MRVL.US(marvell)]]"
+  - "[[CSCO.US(cisco)]]"
 image_status: "已有來源圖"
 ---
 
@@ -49,7 +50,8 @@ Arista Networks 是美國資料中心乙太網交換器與網路軟體公司，�
 ## 核心技術／競爭優勢
 
 - **EOS 軟體與營運工具**：同一套 EOS 跑在不同世代與型號的交換器上，客戶可以統一管理大規模網路；MIC 指出客戶甚至可以把 EOS 搭配其他硬體使用，對追求快速部署的 CSP 吸引力高。申萬宏源認為交換器品牌商的門檻在超大規模網路的壅塞調度演算法，而非晶片。
-- **與 Broadcom 的緊密關係**：能優先拿到最新世代交換器 ASIC，產品迭代速度快（MIC）。Meta Prometheus 的跨建築 Backend Aggregation 即採 Arista 7800 系列，搭配 Broadcom Jericho3 深緩衝晶片（[[research_產業合作技術發表_2026-10-26]]，官方 fact）。
+- **與 Broadcom 的緊密關係與 PQC 路線**：能優先拿到最新世代交換器 ASIC，產品迭代速度快（MIC）。Meta Prometheus 的跨建築 Backend Aggregation 即採 Arista 7800 系列，搭配 Broadcom Jericho3 深緩衝晶片（[[research_產業合作技術發表_2026-10-26]]，官方 fact）。在 [[技術_後量子密碼PQC]] 遷移上，由於採用商用晶片（Broadcom Trident／Tomahawk 等），硬體加密能力隨晶片週期演進，並透過 EOS 推進資料中心東西向流量與 DCI 的 MACsec／IPsec 密碼敏捷性（[[research_PQC硬體設備與CNSA2.0合規全景_2026-12-24]]）。
+- **企業園區網通路規模受限**：相較 [[CSCO.US(cisco)]] 運作約 30 年、由各地具備 CCIE 認證的整合商充當現場技術外包的龐大線下通路，Arista 人員規模僅數千人，難以支撐廣覆蓋的企業園區網線下服務，因此在企業網主要聚焦華爾街大型銀行等少數頭部客戶，整體園區份額偏低（[[memo_專家訪談_Cisco_PQC與園區網換機_20261224]]，專家觀點／中）。
 - **主導 XPO MSA、推 LPO**：2026 年 3 月主導成立 XPO MSA，推出更大尺寸的可插拔光模組外型，每模組 12.8T（約 8 個傳統光模組整合），1U 交換器最多裝 16 個 XPO、面板總頻寬 204.8T，保留熱插拔，並可搭配液冷、LPO 省掉 DSP；目標與 Tomahawk 7（1,024 條 200G SerDes）同期上市（[[報告_SemiAnalysis_NPO光互連接棒_20260713]]、[[memo_光通信大厂调研_CPO出货量_FAU_MPC方案_acecamptech_20260529]]）。
 - **大型叢集的 Spine／DCI 地位**：Spine 與 DCI 結構較複雜，CSP 多採品牌交換器；微軟的 Spine 與 DCI、Meta 的 Leaf／Spine 都以 Arista 為主要品牌（[[報告_福邦_PCB載板產業展望_20260401]]，引 650 Group）。
 
@@ -151,6 +153,7 @@ flowchart LR
 | [[2368_金像電（市）]] | 上游 PCB | 400G 交換器 PCB |
 | [[7907_源傑科技（興）]] | 上游光模組（驗證中） | 1.6T LPO＋OEQ 送測；NPO 由 Arista 先導入 |
 | [[MRVL.US(marvell)]] | 標準生態夥伴 | XPO MSA 創始成員；共同推動可插拔外型，未由此確認獨家 DSP 採購關係 |
+| [[CSCO.US(cisco)]] | 競爭 | AI 資料中心交換器與企業網對手；Cisco 擁自研 Silicon One 與龐大線下認證通路，Arista 在雲端資料中心與 EOS 領先 |
 
 > [!warning] 風險與注意事項
 > - 客戶集中：營收高度依賴 Microsoft、Meta 等少數 CSP，單一客戶資本支出調整影響大。
@@ -161,6 +164,8 @@ flowchart LR
 
 ## 來源
 
+- [[memo_專家訪談_Cisco_PQC與園區網換機_20261224]] — 匿名產業專家訪談，2026-12-24；企業網線下通路覆蓋與 Cisco 對比。
+- [[research_PQC硬體設備與CNSA2.0合規全景_2026-12-24]] — Web Research，2026-12-24；EOS 搭配 Broadcom 商用晶片安全模組推進 DCI／資料中心 PQC 密碼敏捷性。
 - [[報告_群益講座_3.2T光電晶片測試與量產_20261208]] — 群益講座（Latitude Design Systems），2026-12-08；Andy Bechtolsheim 於 TGS USA 推動 XPO 高密度 pluggable；XPO 等級 ELS 密度高 4 倍，409.6T 僅占 10U 面板 50%。
 - [[web_Arista_XPO液冷可插拔光模組_20260311]] — Arista 官方部落格，2026-03-11（XPO 架構、面板密度、液冷與可靠性設計）。
 - [[web_Marvell_加入XPOMSA_20260316]] — Marvell 官方部落格，2026-03-16（創始成員及重定時／線性架構支援）。
@@ -183,6 +188,7 @@ flowchart LR
 
 ## 相關頁面
 
+- [[技術_後量子密碼PQC]]
 - [[3665_貿聯-KY（市）]] — 貿聯子公司 Interplex 供應機殼（富邦 2026-11-27）
 - [[分析_LCO散熱外推與微冷板製程驗證_20261004]]
 - [[技術_光模塊]] — XPO 與 NVIDIA／Cisco USFP（2026-10-12）可插拔外型比較

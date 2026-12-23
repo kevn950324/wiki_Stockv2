@@ -6,7 +6,7 @@ tags:
   - 產業/半導體
   - 技術/PQC
 maturity: developing
-updated: 2026-12-18
+updated: 2026-12-24
 aliases:
   - PQC
   - 後量子密碼
@@ -28,6 +28,15 @@ aliases:
   - Q-Day
   - Root of Trust
   - RoT
+  - CNSA 2.0
+  - CNSSP 15
+  - TAm
+  - Trust Anchor Module
+  - Caliptra 2.0
+  - HSM
+  - Smart Switch
+  - OPTIGA TPM
+  - X25519MLKEM768
 ---
 
 # 技術_後量子密碼PQC
@@ -77,8 +86,10 @@ flowchart LR
 | ML-DSA（FIPS 204） | 取代 RSA／ECDSA 做數位簽章 | ML-DSA-44 簽章約 ECDSA-P256 的 38 倍、公鑰約 20 倍 |
 | SLH-DSA（FIPS 205）、LMS／XMSS（SP 800-208） | 雜湊式簽章，用於韌體與開機驗證 | 華邦電 W77Q／W77T 採 SP 800-208 抗量子簽章 |
 | 多項式運算／NTT／雜湊 | PQC 的核心運算 | 舊的 RSA／ECC 固定功能加密引擎無法有效加速，需 CPU、FPGA 或新 ASIC |
-| 硬體信任根（PUF＋OTP＋TRNG） | 產生並保護晶片專屬金鑰、開機驗證 | 開機 ROM 與熔絲公鑰雜湊設計定案後改不了，所以必須現在設計進去 |
-| Crypto agility | 能快速替換演算法的系統設計 | 若格密碼信心再降，會從加分項變採購規格，FPGA 與金鑰集中管理平台受惠 |
+| 硬體信任根（PUF＋OTP＋TRNG／TAm） | 產生並保護晶片與設備專屬金鑰、開機驗證 | 晶片端開機 ROM／OTP 定案後難改（如 OCP Caliptra 2.x 導入 ML-DSA／ML-KEM）；網通設備端如 [[CSCO.US(cisco)]] 在主機板 FPGA 內建防竄改 Trust Anchor Module（TAm），依序完成 AES-GCM-256 microloader → LMS bootloader → ML-DSA OS 映像（支援 RSA＋ML-DSA-87 雙簽） |
+| TPM 2.0 與平台韌體韌性（PFR） | 平台裝置身分與 SPI Flash 開機碼防護 | TCG TPM 2.0 v1.85 納入 ML-DSA／ML-KEM（[[IFX.DE(infineon)]] OPTIGA TPM SLB 9678）；[[MCHP.US(microchip)]] TS1800／TS500 串接主 SoC 與 SPI Flash 滿足 NIST SP 800-193 混合安全開機 |
+| 硬體安全模組（HSM）與 ADC／DPU 加速 | 企業 PKI 根金鑰庫、程式碼簽章與高併發 TLS 卸載 | HSM（Thales Luna v7.9、Entrust nShield 5、Utimaco Se-Series）以 FPGA／ASIC 加速並須嚴控 LMS／XMSS 非揮發性狀態防金鑰重用；F5 BIG-IP rSeries／VELOS、Intel QAT 與 [[NVDA.US(nvidia)]] BlueField 卸載高併發混合握手 |
+| Crypto agility | 能快速替換演算法的系統設計 | 若格密碼信心再降，會從加分項變採購規格，FPGA、模組化作業系統（如 F5OS、Junos、EOS）與金鑰集中管理平台受惠 |
 
 與一般加密升級的差異：過去換演算法多半是軟體更新；PQC 的金鑰與簽章大 20–38 倍，運算型態也不同，既有設備的加密引擎跑不動，部分無法更新的設備只能汰換。另一方面，晶片層的開機驗證演算法燒進 ROM／OTP 後就無法修改，2026–2027 年定案的晶片會在 2028–2030 年量產、服役到 2035 年後，所以晶片設計端比軟體端更早做決定。
 
@@ -88,8 +99,8 @@ flowchart LR
 |------|------|----------|
 | 金鑰／簽章大小倍數（20–38x） | 頻寬、記憶體與運算負擔 | 倍數越大，設備汰換與 CPU／加速卡需求越強，利多 [[INTC.US(intel)]]、[[SILC.US(silicom)]] |
 | 硬體加速效益 | BSC 研究：RISC-V 指令擴充加速 PQC 約為參考軟體 10 倍、最佳化軟體 2.3 倍，面積只增 8% | 支撐 RISC-V／安全處理器 IP 的增量授權，利多 [[6533_晶心科（市）]] |
-| 遷移期限 | EO 14412：聯邦高價值系統 2030 年底金鑰交換、2031 年底簽章改用 PQC；US／UK 2035 年全面完成 | 期限越近，2027–2031 年換機越集中 |
-| 政府採購規格 | 美國 2027 年起新採購資通設備須符合 PQC | 晶片信任根與安全 NOR 的設計導入時點 |
+| 遷移期限 | NSA CNSA 2.0／CNSSP 15：2027-01-01 NSS 新採購強制合規、2030-12-31 淘汰不支援舊設備、2031-12-31 強制唯一使用；EO 14412 對應聯邦高價值系統 2030／2031 年底；NSM-10 目標 2035 年 | 2027–2031 年剛好對應企業 5 年設備生命週期，網通與韌體簽章（2025／2026 起動、2030 強制）最先進入汰換視窗 |
+| 企業網通換機節奏與溢價 | 強監管客群占比約 14%（園區網）／20%（路由器）；年轉化率約 18%；POC 測試需 2–3 季；硬體 PQC 整機成交溢價 8–15%（中位數約 10%） | 並非一刀切提前換機，而是疊加在 Wi-Fi 7 等自然換機潮上以單機溢價貢獻營收；訂單爆發落後市場熱度約半年至 FY28（[[memo_專家訪談_Cisco_PQC與園區網換機_20261224]]，estimate／中低） |
 | PUF-PQC 營收占比 | 力旺 PUF 2026 年約占營收 10–15%，3Q26 PUF 營收 YoY +213% | 權利金占比由 1.8% 往上，才代表設計案轉量產 |
 | 安全 NOR ASP 倍數（3–4x） | 安全 NOR Flash 相對一般 NOR 的單價 | 位元需求不增也能改善華邦電產品組合 |
 | 聯邦遷移成本 | 白宮 2024 年估 2025–2035 年約 71 億美元，多數用於汰換設備 | 平均一年約 7 億美元，對大型資安公司是加分而非主引擎 |
@@ -107,24 +118,29 @@ flowchart LR
 - **中信投顧 PQC 資安升級週期（2026-12-15）**：NSA 呼籲加速 PQC 轉換；Global Risk Institute 預期量子電腦未來 15 年約 50% 機率破解現有公鑰演算法。[[Anthropic（未）]] 提出新型量子演算法，將部分特殊晶格問題時間複雜度由指數級降至準多項式級，尚不足以破解現行 ML-KEM／ML-DSA，但挑戰既有安全假設。美國聯邦機構須於 2030 年前支援 TLS 1.3，2030 年底與 2031 年底前分別完成高優先系統 PQC 金鑰建立與數位簽章遷移，2031–2035 年淘汰易受量子攻擊的公鑰演算法；24 個受調查聯邦機構僅 1 個完整建立優先加密資產清單。企業調查 97% 計畫未來 2 年投入 PQC 預算、58% 預計投入 6–10% 資安預算（美國 52% 至少 11%），目前僅 14% 企業採用 PQC 金鑰建立；ML-KEM 公鑰 800–1,568 bytes、密文 768–1,568 bytes，傳輸負擔較大，可能帶動舊網路與硬體提前汰換。IDC 估 2030 年全球資安市場 2,930 億美元，雲端、身分、資料安全 CAGR 21%／18%／16%。Glassnode 統計約 30% 比特幣公鑰已公開，約 70% 曝險源自資產託管等操作、約 40% 與交易所相關。受惠名單：網路基礎架構 [[PANW.US(palo alto networks)]]、[[FTNT.US(fortinet)]]；雲端與零信任 [[NET.US(cloudflare)]]、[[ZS.US(zscaler)]]；端點與平台 [[CRWD.US(crowdstrike)]]（[[報告_中信_AI密碼學PQC資安升級_20261215]]）。
 - **FPGA 與加速卡**：[[LSCC.US(lattice semiconductor)]] 低功耗 FPGA 做可重組安全功能與信任根，[[QUIK.US(quicklogic)]] eFPGA IP 讓 ASIC 保留演算法彈性，[[SILC.US(silicom)]] FPGA PCIe 加密加速卡支援 PQC（GFHK，2026-12-07）。
 - **大型主機汰換**：[[IBM.US(ibm)]] Crypto Express 8S 在 z16／z17 支援 PQC；2022 年 5 月前的舊機型可能需整機汰換（GFHK，2026-12-07）。
+- **企業網通硬體 PQC 落地與換機節奏（2026-12-24 專家訪談）**：[[CSCO.US(cisco)]] 將 PQC 分為老舊設備「純軟體升級（僅傳輸層 ML-KEM）」與新一代 Smart Switch「全棧硬體 TAm 方案（開機到傳輸全面防護）」兩層；PQC 硬體換機主要落在 Networking（園區交換器與路由器），而非 Security 板塊。園區網成長核心仍由 Wi-Fi 7 升級多千兆／10G 埠拉動，Smart Switch 預設內建硬體 PQC 並帶來 **8–15%（中位數約 10%）** 整機成交溢價；強監管客戶占比園區網約 14%、路由器約 20%，估 FY27 相關整機規模約 4.3 億美元，因關鍵企業與政府須經 2–3 季 POC 測試，較顯著放量預期落在 2H27（FY28）（[[memo_專家訪談_Cisco_PQC與園區網換機_20261224]]，estimate／中低）。
+- **PQC 硬體設備全景與 CNSA 2.0 驗證（2026-12-24 網路研究）**：NSA CNSA 2.0 明確切分軟體／韌體簽章（2025 起動、2030 強制 LMS／XMSS）與傳統網通設備（2026 起動、2030 強制），並以 **2027-01-01** 為美國國安系統（NSS）新採購強制關卡。硬體層形成四大戰線：① **企業網通**：[[CSCO.US(cisco)]] Catalyst C9350／C9550／C9610（Silicon One A100／K100＋FPGA TAm）與 Catalyst 8000 G2 路由器（IOS XE 26.2 雙簽）、HPE／Juniper（Express 4／5 ASIC 與 Junos 混合握手）、[[ANET.US(arista)]]（EOS＋Broadcom 商用晶片安全模組）；② **防火牆與 ADC**：F5 BIG-IP 舊款 iSeries 於 2026-12 終止軟體支援（EoSS），推動遷移至 rSeries／VELOS（F5OS＋TMOS 17.5+ 支援 `X25519MLKEM768`），[[FTNT.US(fortinet)]] 以 SPU ASIC 卸載與 FortiHSM 強化，[[PANW.US(palo alto networks)]] 推 PA-Series 與 PAN-OS 混合 DPI；③ **HSM**：Thales Luna v7.9、Entrust nShield XC／5 與 Utimaco Se-Series Quantum Protect 均已原生支援 FIPS 203／204 與 LMS／XMSS；④ **晶片信任根與 TPM**：OCP Caliptra 2.x 導入硬體加速 ML-DSA／ML-KEM（[[5274_信驊（市）]] AST2700／1840／1080 與 [[3529_力旺（市）]] PUFrt 配合），[[IFX.DE(infineon)]] 推出符合 TCG TPM 2.0 v1.85 的 OPTIGA TPM SLB 9678，[[MCHP.US(microchip)]] 推出 NIST SP 800-193 平台信任根 TS1800／TS500，NXP 則導入 i.MX 94／95、S32N 與 MCX（[[research_PQC硬體設備與CNSA2.0合規全景_2026-12-24]]，fact／高）。
 
 ## 概念股 / 族群
 
 | 類型 | 廠商 | 角色 | 觀察點 |
 |------|------|------|--------|
 | 盤點與憑證管理 | [[PANW.US(palo alto networks)]]、[[CRWD.US(crowdstrike)]]、[[IBM.US(ibm)]] | Quantum Readiness Dashboard、Venafi 憑證管理、Falcon for IT、Quantum Safe 服務 | 法說是否量化 PQC 訂單 |
-| 資安設備 | [[FTNT.US(fortinet)]]、[[PANW.US(palo alto networks)]] | PQC 最佳化防火牆、自製資安 ASIC | 換機週期是否提前 |
-| CPU | [[INTC.US(intel)]] | Xeon／Atom 資安設備、Fortinet SP6 | 資安設備 CPU 規格升級 |
+| 企業網通設備 | [[CSCO.US(cisco)]]、[[ANET.US(arista)]]（未建頁：HPE／Juniper） | Smart Switch（C9350／C9550／C9610＋TAm）、Catalyst 8000 G2 路由器、資料中心交換器 | Wi-Fi 7 換機疊加 PQC 8–15% 溢價、2H27（FY28）強監管訂單放量 |
+| 應用交付／HSM | （未建頁：F5、Thales、Entrust、Utimaco） | BIG-IP rSeries／VELOS（ADC TLS 卸載）、Luna v7.9／nShield 5／Se-Series HSM | F5 iSeries 2026-12 EoSS 換機、HSM FIPS 140-3 Level 3 升級 |
+| 資安設備 | [[FTNT.US(fortinet)]]、[[PANW.US(palo alto networks)]] | PQC 最佳化防火牆、自製資安 ASIC（SP5／SP6）、FortiHSM | 換機週期是否提前、獨立招標與綁定搭售分層 |
+| CPU／DPU 加速 | [[INTC.US(intel)]]、[[NVDA.US(nvidia)]] | Xeon／Atom、Intel QAT 加密卸載、Fortinet SP6、BlueField DPU | 資安與雲端硬體密碼卸載升級 |
 | FPGA／加速卡 | [[LSCC.US(lattice semiconductor)]]、[[QUIK.US(quicklogic)]]、[[SILC.US(silicom)]] | 可重組安全功能、eFPGA、PQC 加速卡 | 小型股題材波動大，需看接單 |
-| 硬體安全 IP | [[3529_力旺（市）]]、[[6533_晶心科（市）]] | PUF-PQC 信任根、RISC-V 安全處理器 | PUF 權利金占比、AndeSentry 授權 |
+| 硬體安全 IP | [[3529_力旺（市）]]、[[6533_晶心科（市）]] | PUF-PQC 信任根（支援 Caliptra 2.x）、RISC-V 安全處理器 | PUF 權利金占比、AndeSentry 授權 |
+| TPM／平台信任根晶片 | [[IFX.DE(infineon)]]、[[MCHP.US(microchip)]]（未建頁：NXP） | OPTIGA TPM SLB 9678（TPM 2.0 v1.85）、TS1800／TS500（SP 800-193 PFR） | 10–20 年長生命週期工控／伺服器出廠導入 |
 | 安全記憶體 | [[2344_華邦電子（市）]] | W77Q／W77T 安全 NOR Flash | 伺服器、車用滲透率 |
-| 信任根採用方 | [[5274_信驊（市）]]、[[4919_新唐（市）]] | BMC 導入 PUF-PQC | 首款 PQC BMC 量產時點 |
+| 信任根採用方 | [[5274_信驊（市）]]、[[4919_新唐（市）]] | BMC（AST2700／1840／1080）導入 Caliptra 2.x 與 PUF-PQC | 首款 PQC BMC 量產時點 |
 | 大型主機／量子電腦 | [[IBM.US(ibm)]] | z16／z17 PQC 加速卡、Quantum System Two | 舊主機汰換節奏 |
 | 台股軟體 | [[7765_中華資安（市）]] | PQC POC、2027Q1 PQC WAF | 2028 年後才可能貢獻營收 |
 | CDN／雲 | [[NET.US(cloudflare)]] | 內建 PQC、不另收費 | 護城河，不是新營收線 |
 
 > [!note] 信心水準
-> 政策時程（NIST、NSA、EO 14412、Cloudflare 2027 年目標）與力旺 NIST 驗證為官方或公司揭露，信心高。設備汰換規模、CPU／FPGA 需求增量、安全 NOR ASP 3–4 倍為券商 estimate 或 thesis，信心中。Lattice、QuickLogic、Silicom 只有 GFHK 一份來源點名，尚無公司端 PQC 營收揭露，信心中低。
+> 政策時程（NIST、NSA CNSA 2.0／CNSSP 15、EO 14412、Cloudflare 2027 年目標）、Cisco Smart Switch／TAm 架構、F5／HSM／TPM 2.0 v1.85／Caliptra 2.x 規格與力旺 NIST 驗證為官方或公司揭露，信心高。Cisco 強監管客群占比（14%／20%）、FY27 約 4.3 億美元規模、8–15% 成交溢價、CPU／FPGA 需求增量與安全 NOR ASP 3–4 倍為專家或券商 estimate／thesis，信心中至中低。Lattice、QuickLogic、Silicom 只有 GFHK 一份來源點名，尚無公司端 PQC 營收揭露，信心中低。
 
 ![[報告_中信_AI密碼學PQC資安升級_20261215_004.png]]
 
@@ -147,6 +163,8 @@ flowchart LR
 
 ## 來源
 
+- [[memo_專家訪談_Cisco_PQC與園區網換機_20261224]] — 匿名產業專家訪談，2026-12-24
+- [[research_PQC硬體設備與CNSA2.0合規全景_2026-12-24]] — Web Research（Cisco、NSA CNSA 2.0、F5、HSM 與晶片信任根公開資料彙整），2026-12-24
 - [[活動_統一投顧_資安產業PQC遷移_20261216]] — 統一投顧資安產業會議，2026-12-16
 - [[活動_力旺3529_野村台灣企業日_20261209]] — 力旺野村台灣企業日 IRD 小組會議，2026-12-09
 - [[報告_中信_AI密碼學PQC資安升級_20261215]] — 中信投顧美股策略，2026-12-15
@@ -161,6 +179,10 @@ flowchart LR
 
 ## 相關頁面
 
+- [[CSCO.US(cisco)]]
+- [[IFX.DE(infineon)]]
+- [[MCHP.US(microchip)]]
+- [[6243_迅杰（市）]]
 - [[分析_力旺PUF原理與SRAMPUF競爭_20261207]]
 - [[分析_AI驅動資安支出2026]]
 - [[時程_2026AI軟體與軍工AIoT催化劑]]
