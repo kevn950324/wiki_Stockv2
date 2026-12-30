@@ -8,7 +8,7 @@ tags:
   - 技術/矽光子（SiPh）
   - 產業/AI伺服器
   - 環節/光通訊
-updated: 2026-12-11
+updated: 2026-12-30
 ---
 
 # 供應鏈_AI光互聯
@@ -173,20 +173,69 @@ flowchart TD
 | **CPO 封裝（COUPE）** | [[2330_台積電（市）]] | PIC N65 + EIC N7；SoIC 混合鍵合 | TW |
 | **ELS 主供** | [[LITE.US(lumentum)]] | NVIDIA CPO 初批主供；AIXTRON MOCVD 下游 | US |
 | **ELS 第二供** | [[COHR.US(coherent)]] | 2H26 進入；德州 InP 廠；NVIDIA $20B 入股 | US |
+| **高速可插拔光模組／NPO** | [[300308.CN(innolight)]] | 800G／1.6T 龍頭，自研矽光晶片；NPO、CPO 用 ELS／FAU、2.4T 2027 下半年起出貨（公司說法） | CN |
 | **高速可插拔光模組／EML** | [[索爾思光電（未）]] | 800G／1.6T 模組與 EML 路線；1.6T 於 2026-09 小量生產為匿名專家說法 | 未上市 |
-| **FAU 光學塊 NIL** | HIMX.US(himax)（2379.TW） | NIL 奈米壓印製程；微透鏡 + 稜鏡 + V-groove；TSMC COUPE 供應鏈 | US/TW |
+| **FAU 光學塊 NIL** | [[HIMX.US(himax)]] | NIL 奈米壓印製程；微透鏡 + 稜鏡 + V-groove；TSMC COUPE 供應鏈 | US/TW |
 | **FAU 組裝（Scale-Up）** | [[3363_上詮（櫃）]]（FOCI） | 組裝 HIMX 光學塊為 FAU；NVIDIA Scale-Up 主供 | TW |
 | **FAU 主供（Scale-Out）** | TFC Optical（300394.SH） | X800-Q3450 主供；亦供 ELS 模組 | CN |
 | **FAU（Spectrum-X / AVGO）** | Senko（9069.JP） | SEAT 可拆 FAU；Spectrum-X / Tomahawk6 | JP |
 | **Shuffle Box** | Browave（3. 深交所） | NVIDIA COUPE shuffle 主供 | CN |
 | **MOCVD 設備** | AIXTRON（AIXA.GR） | 70-90% 市場份額；光子訂單 2026E >+100% | DE |
-| **SiPh 代工** | [[TSEM.US(tower semiconductor)]] | SiPh 5× 擴產；$1.3B 2027 合約；3.2T 路線圖 | US/IL |
+| **SiPh 代工** | [[TSEM.US(tower semiconductor)]] | SiPh 5× 擴產；$1.3B 2027 合約；3.2T 路線圖；專家估 12 吋產能約 65% 給中際旭創與新易盛 | US/IL |
 | **SiPh 元件 Gold Bump** | [[6147_頎邦（櫃）]] | TIA／PD／Driver／Modulator 短距離互連；2026-05-27 時 [[MRVL.US(marvell)]] 已大量下單，Testing／Dicing 延伸待驗證 | TW |
 | **OSAT（Nvidia Rubin-rack）** | [[3711_日月光投控（市）]] | Rubin-rack CPO 核心 OSAT | TW |
-| **FAU 光耦合設備** | [[6187_萬潤（市）]] | FAU 貼合 + 光耦合機台；CPO 3Q26 首現業績 | TW |
+| **FAU 光耦合設備** | [[6187_萬潤（櫃）]] | FAU 貼合 + 光耦合機台；CPO 3Q26 首現業績 | TW |
 | **CPO ATE + 光對準** | [[2360_致茂（市）]] | Insertion 3 ATE + 光對準；Insertion 4 FT/SLT | TW |
 | **SiPh 材料（SOI）** | Soitec（SOI.FP） | SOI 晶圓；Nomura Buy TP €250 | FR |
+| **資料中心互連使用方** | [[2412_中華電（市）]] | 投資 IOWN 全光網路，串接 AI 資料中心、海纜與陸纜（[[報告_國泰_中華電2412CallMemo_20261013]]） | TW |
 | **矽晶圓（BPD/SiPh）** | [[6488_環球晶（櫃）]] | BPD/SiPh SOI 12"需求受益；LTA 重啟 | TW |
+
+## NPO 供應鏈：誰設計、誰封裝、誰供料
+
+NPO（近封裝光學）由光模組廠主導，不像 CPO 綁在晶圓廠與封測廠。[[NVDA.US(nvidia)]] 對各家的要求相同，都是 3.2T、同一介面、內建光源，差別在矽光晶片由誰設計。
+
+| 供應商 | 矽光晶片來源 | 2027 年實際出貨估計 | NVIDIA 長期份額估計 |
+|---|---|---|---|
+| [[300308.CN(innolight)]] | 自行設計，[[TSEM.US(tower semiconductor)]] 代工 | 約 300 萬個 | 約 50%（早期最高 70%） |
+| 新易盛（未建頁） | NVIDIA 設計，另向羲禾外購 | 不超過 100 萬個 | 最高 30% |
+| [[COHR.US(coherent)]] | — | 50–70 萬個 | — |
+| 天孚通信、Fabrinet（未建頁） | NVIDIA（Mellanox）設計，代工光引擎 | 天孚可能沒有完整 NPO 出貨 | 天孚最高 15% |
+
+*來源：[[報告_PEquityResearch_光互連NPO與OCS專家訪談_20261211]]（estimate，信心低至中；訪談日 2026-11-26）。NVIDIA 的訂單尚未明確分配給各供應商。*
+
+- **天孚的角色在變**：過去代工光引擎，交給 Fabrinet 組成模組；NPO 直接使用光引擎，天孚有機會繞過 Fabrinet 直接供 NVIDIA，同時賣 FAU 給 Fabrinet。弱點是主動封裝的能力與產能小。
+- **瓶頸**：NPO 封裝與矽光晶圓。Tower 2027 年 12 吋產能估約 7–8 萬片，中際旭創約四成、新易盛 20–25%。
+- **時程**：中際旭創確認 NPO、CPO 相關產品 2027 下半年開始量產出貨，並稱至少兩家客戶調高需求（[[報告_PEquityResearch_中際旭創法說紀要_20261223]]，公司說法）。各客戶需求與實際部署的差距見 [[技術_CPO]]。
+
+### 光纖重排盒（Shuffle）：只在 NPO／CPO 交換器出現的零件
+
+光引擎移到晶片旁後，機箱內光纖變得密集，進出又不是一對一，需要一個盒子把光纖交叉重排並分配到多個平面。傳統光模組沒有這個零件，所以是純增量。
+
+- **用量**：與 CPO 交換器大致 1:1，每個約 2,500 美元。以 2027 年出貨約 10 萬台估，市場約 2.5 億美元（[[memo_閱讀筆記_開源證券_Shuffle與NPO被動元件_20261217]]，estimate；為推介性電話會議，且另有專家稱 NVIDIA 的 CPO 已延後，出貨假設偏樂觀）。
+- **供應**：中國的杰普特與太辰光已出貨。台廠 [[3665_貿聯-KY（市）]] 的進度各方說法不一，見該頁。
+
+### 2027 年 NPO 需求：客戶喊多少，和能出多少
+
+匿名模組業者專家稱，NVIDIA 因 CPO 延後而加單，NPO 需求由 150–200 萬支上修到 450–550 萬支；全產業 2027 年約 1,000 萬支。報價 3.2T 約 1,300–1,400 美元、6.4T 約 1,700 美元（[[memo_閱讀筆記_PEquityResearch_EML與NPO需求專家訪談_20261218]]，信心低至中）。Stifel 較保守，認為 2027 年仍是設計導入與認證年，出貨九成以上還是可插拔（[[memo_閱讀筆記_Stifel_2027年半導體與光通訊趨勢_20261220]]）；Barclays 訪查亞洲供應鏈，也認為目前 NPO 比 CPO 受青睞（[[memo_閱讀筆記_Barclays_亞洲供應鏈訪查_20261221]]）。
+
+## OCS 供應鏈：Google 需求超過 5 萬台，能出貨破萬台的只有兩家
+
+OCS（光路交換機）直接切換光路，省去光電轉換。專家估 Google 2027 年需求超過 5 萬台，並計畫逐步停用自製機型、轉向外購，供給因此偏緊（[[報告_PEquityResearch_光互連NPO與OCS專家訪談_20261211]]，estimate，信心低至中）。
+
+| 供應來源 | 2027 年可出貨估計 | 現況 |
+|---|---|---|
+| [[LITE.US(lumentum)]] | 1.5–2 萬台，目標占 Google 約 40% | 最近一季約 1,600 台 |
+| Google 自製（128 埠） | 約 1.4 萬台（2026 年約 1 萬台） | 不再升級，未來兩年可能停止自製 |
+| [[COHR.US(coherent)]] | 至少約 5,000 台 | 最近一季數百台 |
+| 德科立（未建頁） | 3,000–4,000 台 | 爭取導入 |
+| Calient（未建頁），光庫科技代工 | 未估 | 320 埠機型已展出，尚未正式進入 Google |
+
+以上可列數字合計約 3.7–4.3 萬台，仍低於 5 萬台，差額要靠其他認證中的供應商。NVIDIA 2027 年只採購約 2,000 台原型，2028 年 Feynman 才是第二個大需求；原文代稱的「H 公司」（判讀為華為）960 超節點已開始招標，Oracle、Meta、字節與阿里仍在評估。
+
+> [!warning] 專家數字前後不一（未裁定）
+> - **Google 叢集配比**：專家稱 14 萬卡叢集用約 256 台、比例約 700:1，但相除約為 550:1。
+> - **NVIDIA 首年部署**：以 Feynman 150–200 萬顆、每 36 顆一台計算約 4.2–5.6 萬台，低於專家說的 6–7 萬台。
+> - **NVIDIA 2027 年採購**：本專家稱約 2,000 台，[[技術_光互連]] 引述的另一位專家稱約 300 台。
 
 ## Nomura 大中華半導體復興選股（2026-05-20）
 
@@ -248,11 +297,12 @@ Nomura 在「Greater China Semi Renaissance」Anchor Report 中提出的光互�
 - [[4966_譜瑞-KY（櫃）]]
 - [[6526_達發（市）]]
 - [[5803.JP(fujikura)]]
-- [[7907_源傑科技（興）]]
+- [[7917_源傑科技（興）]]
 - [[技術_CPO]]
 - [[技術_矽光子（SiPh）]]
 - [[供應鏈_CPO]]
 - [[供應鏈_光測試設備]]
+- [[300308.CN(innolight)]]
 - [[TSEM.US(tower semiconductor)]]
 - [[LITE.US(lumentum)]]
 - [[COHR.US(coherent)]]
@@ -268,6 +318,11 @@ Nomura 在「Greater China Semi Renaissance」Anchor Report 中提出的光互�
 
 ## 來源
 
+- [[memo_閱讀筆記_Stifel_2027年半導體與光通訊趨勢_20261220]]（2026-12-20）
+- [[memo_閱讀筆記_開源證券_Shuffle與NPO被動元件_20261217]]（2026-12-17）
+- [[memo_閱讀筆記_PEquityResearch_EML與NPO需求專家訪談_20261218]]（2026-12-18）
+- [[報告_PEquityResearch_中際旭創法說紀要_20261223]] — 中際旭創法說，2026-12-23（AI 中譯英紀要；新品 2H27 出貨、材料供給、2028 年指引）。
+- [[報告_PEquityResearch_光互連NPO與OCS專家訪談_20261211]] — 匿名專家訪談，2026-12-11 發布、訪談日 2026-11-26（NPO 供應商份額、OCS 供給；信心低至中）。
 - [[報告_兆豐_2027電子產業展望_20261204]]（兆豐投顧，2026-12-04；2027 電子產業展望）
 - [[活動_光聖6442_台新論壇與會後Memo_20261126]] — 光聖台新論壇與會後訪談筆記，2026-11-26；高芯數 Scale-out 光纜、大客戶協調藤倉配料、Scale-up CPO-ELS 布局。
 - [[報告_元大_光通訊產業_20260921]] — 元大投顧，2026-09-21；光收發模組零件供應商表、九檔個股 TP／EPS。
@@ -314,7 +369,7 @@ Nomura 在「Greater China Semi Renaissance」Anchor Report 中提出的光互�
 - [[260827_ms_NVDA-implication]] 估 NVIDIA 2027 年 CoWoS-L 消耗約 910k wafers、年增約 40%；光互聯需求仍與 Rubin rack 出貨、HBM／先進封裝與整機同步，屬券商 estimate，信心：中。
 
 - [[報告_申万宏源_光通信光電集成深度_20260630]] 將 AI 光互聯的價值量上移歸納為三條路線：EML 向矽光子 PIC 遷移、單通道速率提升，以及 CPO／NPO 的光電整合；2027 年 400G 以上光模組／光引擎需求 1.55 億支、TAM 超過 700 億美元為券商估計，信心中。
-- 供應鏈觀察由交換晶片／SerDes 鏈主（[[AVGO.US(broadcom)]]、[[MRVL.US(marvell)]]）延伸至 CW 光源（[[LITE.US(lumentum)]]、[[COHR.US(coherent)]]、[[7907_源傑科技（興）]]）及光電封裝（[[3450_聯鈞（市）]]）；個別客戶份額仍須驗證。
+- 供應鏈觀察由交換晶片／SerDes 鏈主（[[AVGO.US(broadcom)]]、[[MRVL.US(marvell)]]）延伸至 CW 光源（[[LITE.US(lumentum)]]、[[COHR.US(coherent)]]、[[7917_源傑科技（興）]]）及光電封裝（[[3450_聯鈞（市）]]）；個別客戶份額仍須驗證。
 
 ## 2026-09-16 NVL576 官方交換骨架基準
 
@@ -447,7 +502,7 @@ Semtech（[[SMTC.US(semtech)]]）以 AEC SerDes、1.6T CopperEdge／FiberEdge TI
 | PIC／Optical PHY | [[2303_聯電（市）]]、[[2379_瑞昱（市）]] | HyperLight |
 | FAU | [[3363_上詮（櫃）]]、波若威 | [[GLW.US(corning)]]、Coherent、Fujikura、Sumitomo、Orbray |
 | 散熱 | [[3017_奇鋐（市）]]、毅嘉、[[2486_一詮（市）]] | TE、Molex、[[APH.US(amphenol)]] |
-| Transceiver | [[7907_源傑科技（興）]]、威世波、連訊 | 中際旭創、新易盛、Acacia（Cisco）、光迅、[[LITE.US(lumentum)]]、[[COHR.US(coherent)]]、Sumitomo、[[AAOI.US(applied optoelectronics)]]、Fujikura、Jabil、TE、Molex、Amphenol、鴻騰 |
+| Transceiver | [[7917_源傑科技（興）]]、威世波、連訊 | 中際旭創、新易盛、Acacia（Cisco）、光迅、[[LITE.US(lumentum)]]、[[COHR.US(coherent)]]、Sumitomo、[[AAOI.US(applied optoelectronics)]]、Fujikura、Jabil、TE、Molex、Amphenol、鴻騰 |
 
 光晶片上游（基板、磊晶、晶粒、TOSA／ROSA 封測）的分工表見 [[技術_InP磷化銦]]。
 
@@ -456,7 +511,7 @@ Semtech（[[SMTC.US(semtech)]]）以 AEC SerDes、1.6T CopperEdge／FiberEdge TI
 | 公司 | TP | 2026E EPS | 2027E EPS | 元大重點 |
 |---|---|---|---|---|
 | [[2455_全新（市）]] | 430 | 5.6 | 8.6 | MOCVD 5→7 台；光電子占比 2027 年 51% |
-| [[3081_LandMark光電（市）]] | 3,200 | 19.3 | 47.1 | 1.6T CW 出貨；2027 年底產能 +150% |
+| [[3081_LandMark光電（櫃）]] | 3,200 | 19.3 | 47.1 | 1.6T CW 出貨；2027 年底產能 +150% |
 | [[4991_環宇-KY（櫃）]] | 600 | 5.60 | 15.10 | 800G 用 100G PD 市占約 70%；70mW CW 認證 |
 | [[3042_晶技（市）]] | 230 | 6.4 | 8.1 | 312MHz 合格供應商個位數；2027 年 AI 占 22% |
 | [[4958_臻鼎（市）]] | 680 | 11.1 | 27.3 | 伺服器＋光模組＋載板 2027 年占 37% |
@@ -471,7 +526,7 @@ Semtech（[[SMTC.US(semtech)]]）以 AEC SerDes、1.6T CopperEdge／FiberEdge TI
 
 ## 2026-11-18 國票：統新薄膜濾光片與 Scale Across
 
-- [[6426_統新（櫃）]] 為台灣光通訊薄膜濾光片廠，3Q26 營收 2.2 億元（YoY +60.6%），連續 8 季新高。2027 年需求來自二大美系雷射客戶的 Scale Out TOSA／ROSA 濾光片、NPO／CPO 超高功率雷射濾光片，以及 Scale Across 與電信 WDM 濾光片（DWDM／BWDM 約 200–250 層）。
+- [[6426_統新（市）]] 為台灣光通訊薄膜濾光片廠，3Q26 營收 2.2 億元（YoY +60.6%），連續 8 季新高。2027 年需求來自二大美系雷射客戶的 Scale Out TOSA／ROSA 濾光片、NPO／CPO 超高功率雷射濾光片，以及 Scale Across 與電信 WDM 濾光片（DWDM／BWDM 約 200–250 層）。
 - Scale Out 濾光片主力規格預期 2H27 由 800G 轉向 1.6T；2027 年新增 10 條產線（23→33 條）。國票首次評等區間操作、TP 268 元（estimate／中）。
 - 來源：[[報告_國票_統新6426_20261118]]。
 
@@ -484,6 +539,7 @@ Semtech（[[SMTC.US(semtech)]]）以 AEC SerDes、1.6T CopperEdge／FiberEdge TI
 
 ## 相關頁面
 
+- [[6146_耕興（櫃）]]
 - [[6442_光聖（市）]] — 美系 CSP 高芯數 Scale-out 光纜與配線盒主力供應商，切入 Scale-up CPO-ELS 開發。
 
 - [[分析_20260901-08專家紀要受訪公司辨識與供給觀察]]

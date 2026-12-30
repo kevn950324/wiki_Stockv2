@@ -9,7 +9,7 @@ tags:
   - 環節/IC設計
   - 產業/半導體
   - 產業/AI資料中心
-updated: 2026-10-22
+updated: 2026-12-27
 aliases:
   - Cadence
   - Cadence Design Systems
@@ -17,6 +17,7 @@ aliases:
 related_companies:
   - "[[NVDA.US(nvidia)]]"
   - "[[VRT.US(vertiv)]]"
+  - "[[3529_力旺（櫃）]]"
 ---
 
 # CDNS.US(cadence)
@@ -35,6 +36,7 @@ Cadence Design Systems（NASDAQ：CDNS）是全球兩大 EDA（電子設計自�
 - **先進封裝與系統設計**：工具涵蓋 chiplet、先進封裝與系統層級電熱模擬，對應 AI 晶片多晶粒趨勢。
 - **AI 工廠數位孿生**：Reality Digital Twin Platform 模擬資料中心供電、冷卻、氣流與熱表現，[[VRT.US(vertiv)]]（MegaMod HDX）、HPE（AI Mod POD）、Nation Data Center 已採用，並與 NVIDIA Omniverse DSX Blueprint 合作。
 - **主權雲部署**：2026-10 在慕尼黑提供符合 ISO 27001／27017、SOC 2 Type II 的主權雲，切入歐洲資料在地化需求。
+- **硬體安全 IP（Secure-IC）**：2025 年 10 月 30 日完成收購 Secure-IC（[[research_DataIntelo_PUF市場規模與廠商_2026-12-27]]），其 Securyzr 信任根平台整合金鑰管理、密碼運算與抗實體攻擊，並有利用電路延遲差異產生晶片指紋的 Strong Loop PUF。累計客戶由 2020 年約 100 家增至 2025 年逾 250 家，完成逾 500 項資安專案（[[報告_康和_矽智財PUF市場擴張_20261223]]）。
 
 ## 產品與應用
 
@@ -85,6 +87,7 @@ flowchart LR
 |------|------|------|
 | [[NVDA.US(nvidia)]] | 合作夥伴／硬體供應 | 主權 AI 設計平台硬體、Omniverse DSX Blueprint 合作 |
 | [[VRT.US(vertiv)]] | 客戶 | 以 Cadence Reality 設計與驗證 MegaMod HDX 模組化 AI 資料中心 |
+| [[3529_力旺（櫃）]] | 合作夥伴、部分競爭 | Morgan Stanley 指雙方有合作；Secure-IC 的 PUF 與信任根平台和力旺安全 IP 部分重疊 |
 
 > [!warning] 風險與注意事項
 > - **對台灣供應鏈影響間接**：本次合作屬歐洲主權雲與設計服務，與台廠硬體訂單沒有直接關係。
@@ -93,6 +96,8 @@ flowchart LR
 
 ## 來源
 
+- [[報告_康和_矽智財PUF市場擴張_20261223]]（2026-12-23）
+- [[research_DataIntelo_PUF市場規模與廠商_2026-12-27]]（2026-12-03）
 - [[research_產業合作技術發表_2026-10-22]] — Cadence Business Wire 新聞稿，2026-10-21；歐洲主權 AI 設計平台、Reality 客戶、慕尼黑擴建規劃。
 
 - [[活動_巨有科技8227_國泰CallMemo_20261203]]（2026-12-03）
@@ -101,5 +106,7 @@ flowchart LR
 
 ## 相關頁面
 
+- [[技術_後量子密碼PQC]]
+- [[分析_力旺PUF原理與SRAMPUF競爭_20261207]] — Secure-IC 與力旺、Synopsys 的安全 IP 比較
 - [[NVDA.US(nvidia)]]
 - [[技術_800VDC供電架構]]

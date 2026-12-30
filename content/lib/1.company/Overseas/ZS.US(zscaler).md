@@ -10,7 +10,7 @@ tags:
   - 環節/SaaS平台
   - 主題/SASE
   - 主題/零信任
-updated: 2026-12-23
+updated: 2026-12-30
 aliases:
   - Zscaler
   - ZS
@@ -157,11 +157,11 @@ flowchart LR
 | 2026-06 | 發表 AI Broker、Endpoint AI Security、AI Access Graph | 由保護員工擴到保護 agent |
 | 2026-09 | Agentic SOC 全球上市 | 切入資安營運預算 |
 | 2026-10-01 | 業務主管交接，Ross Tackett 接任 CRO | 新客戶策略能否延續的觀察點 |
-| 2026-11-24 | CrowdStrike 宣布收購 | 由獨立公司轉為平台的一部分 |
+| 2026-11-23 | CrowdStrike 宣布收購 | 由獨立公司轉為平台的一部分 |
 | 2027 年上半年 | Agentic SecOps 與 agent 防護進入商業化驗證（Jefferies 估 FY27 下半年） | 檢驗 AI 訂單能否轉成收入 |
 | 2027-08 至 2028-01 | 收購案預計完成（CrowdStrike FY28 下半年換算） | 需股東會與監管審查 |
 
-→ 跨公司時程見 [[時程_2026AI軟體與軍工AIoT催化劑]]、[[時程_2026Q3Q4_AI網通與硬體催化劑]]
+→ 跨公司時程見 [[時程_2026AI軟體與軍工AIoT催化劑]]、[[時程_2026Q3Q4_AI網通與硬體催化劑]]、[[時程_2027-2029十二月法說與券商催化劑]]
 
 ## 風險與注意事項
 
@@ -206,6 +206,8 @@ flowchart LR
 - [[報告_Jefferies_資安_20260416]]（2026-04-16）
 - [[research_Okta_Zscaler_Agent防護更新_20261005]]（原日期未標）
 - [[research_Zscaler_Okta_Agent防護_20261005]]（原日期未標）
+
+- [[memo_Notion_AceCamp_PaloAlto平台化與PQC換機專家訪談_70570512_20261218]]（2026-12-18）
 
 ## 相關頁面
 

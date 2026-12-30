@@ -11,7 +11,7 @@ tags:
   - 主題/NGFW
   - 主題/SASE
   - 主題/AI驅動資安
-updated: 2026-10-05
+updated: 2026-12-25
 aliases:
   - Check Point Software Technologies
   - Check Point
@@ -21,138 +21,162 @@ related_companies:
   - "[[FTNT.US(fortinet)]]"
   - "[[CRWD.US(crowdstrike)]]"
   - "[[ZS.US(zscaler)]]"
+  - "[[MSFT.US(microsoft)]]"
+  - "[[AMZN.US(amazon)]]"
+  - "[[GOOGL.US(alphabet)]]"
+  - "[[NVDA.US(nvidia)]]"
 ---
 
 # CHKP.US(check point software)
 
 ## 基本資料
 
-Check Point Software Technologies 是以網路安全為核心的以色列軟體與整合式硬體安全廠商，產品涵蓋防火牆設備、軟體 blades、雲端與訂閱服務，服務超過 100,000 個組織。公司以 FireWall-1 與 Stateful Inspection 起家，現以 Infinity Platform、ThreatCloud AI 與集中式管理，延伸至 Hybrid Mesh Network Security、Workspace Security、Exposure Management 與 AI Security。
+Check Point Software Technologies 是以色列的老牌資安公司，本業是企業防火牆（擋在內外網路之間、依規則放行或阻擋流量的設備），同時賣跑在設備上的訂閱式防護功能，以及郵件、雲端、漏洞管理與 AI 安全服務。公司稱保護超過 10 萬個組織（[[2026-08-14-CHKP.OQ-Zacks Equity Researc-Check Point Software Technologies Ltd(CHKP) Zacks Company Re...-123866992]]）。
 
-2026Q2 營收為 $673.6M、年增 1.3%；Security Subscriptions 為 $332.6M、年增 11.6%，但 Products & Licenses 為 $113.4M、年減 14.0%，反映防火牆更新週期與 GTM 重組造成的大型交易遞延。主要銷售透過經銷商、VAR、SI 與 MSP，2026Q2 美洲與 EMEA 各約佔 44% 營收、APAC 約 12%。資料來自 2026-07-30 至 2026-08-14 券商報告。
+它和同業最大的差別是「裝機基礎很黏，但新客戶很少」。通路調查中有經銷商稱續約率在 95% 以上，客戶多半不會搬走既有的防火牆政策；但同一調查也指出新客戶案件稀少，2026 年到期換機的客戶群比往年小（[[Cybersec 260720 WF_2Q26 on-cycle security reseller survey]]，通路說法）。大型對手 Palo Alto Networks 與 Fortinet 靠平台整合擴張，Check Point 走的是「開放平台」路線，也就是讓客戶混用多家產品、由它統一管理。
 
-公司 2026-07-30 財報簡報確認：Q2 營收 $674M、訂閱收入 $333M（年增 12%）、Non-GAAP EPS $2.55（年增 8%）、調整後 FCF $161M；Deferred Revenue 為 $2.025B、RPO 為 $2.552B，均年增 7%。Q2 包含約 $28M 以色列研發補助利益，公司另回購約 250 萬股、金額約 $325M。上述為 company disclosure / fact，與券商估計分開保留。
+2026 年第二季營收約 6.74 億美元、年增 1%，其中訂閱收入約 3.33 億美元、年增 12%；硬體與授權收入約 1.13 億美元、年減 14%。區域上美洲與歐非中東各約 44%、亞太 12%（[[CHKP_2Q26_Earnings_Presentation]]）。產品主要經由經銷商與系統整合商銷售。
 
 ## 核心技術／競爭優勢
 
-- **Stateful Inspection 與軟體 blades**：以連線狀態判斷流量並在同一管理架構中組合多種安全功能，支撐既有防火牆裝機基礎。
-- **Infinity Platform**：將網路、工作空間、暴露面管理與 AI 安全整合至共享威脅情報與集中管理，降低多產品治理複雜度。
-- **AI Defense Plane／AI Network Firewall**：提供 AI prompt、agent 與 model interaction 的可視性、治理與防護，並可附加在既有 appliance，不一定需要新購設備。
-- **AI Network Firewall 正式發布**：公司在 2Q26 法說同步推出 AI Network Firewall，將 AI Defense Plane 延伸至網路、私有／公有雲與 SASE，主打發現 AI app／agent、控管存取、依 prompt use case 保護敏感資料與阻擋 AI app 威脅；目前仍屬產品發布與需求驗證，尚非已確認的獨立營收驅動。
-- **訂閱與新興產品組合**：Email Security、CTEM 與 AI Security 2026Q2 合計 ARR 年增逾 40%、calculated billings 年增逾 35%；訂閱收入比重提升，改善收入可見度。
+**1. 狀態檢測與長年累積的政策管理。** 公司發明狀態檢測（Stateful Inspection，記住每條連線的前後狀態再判斷是否放行），產品始祖是 FireWall-1。大型金融與能源客戶的防火牆規則多年疊加，換廠牌等於重寫整套政策，所以留存率高（[[Cybersec 260720 WF_2Q26 on-cycle security reseller survey]]）。
+
+**2. 統一管理與跨廠牌支援。** Infinity Platform 以共享的威脅情報和單一管理介面串接網路、端點、郵件與雲端。執行長在 2026 年 7 月表示，數個月內將讓客戶用同一套管理工具管理其他廠牌的防火牆，理由是 AI 使攻擊變快，客戶沒有時間逐台處理（[[Check Point Software Technologies Ltd Earnings Call 2026730 DN000000003114523854 (1)]]）。這是規劃中的功能，尚未上市。
+
+**3. AI 防護可以直接掛在既有防火牆上。** AI Network Firewall 是附加訂閱，檢查員工與 AI agent 送出的提示詞和動作，不需要換新機器（[[2026-08-03-CHKP.OQ-Barclays-Check Point Software Technologies Ltd. Takeaways from Our M...-123591707]]）。龐大的裝機基礎因此成為推銷 AI 功能的現成通路。
+
+**4. 弱點在雲端化的遠端存取與平台廣度。** 券商通路訪查指出，它的 SASE（把網路與安全功能改由雲端提供、服務遠端員工與分支的架構）在技術、整合與廣度上落後同業（[[2026-07-30-CHKP.OQ-JPMorgan-Check Point Software GTM Disruption Persists as Unchanged FY...-123497989]]）。公司自己在 7 月法說稱容量已可支援大型企業，延遲表現有優勢，正增聘 SASE 專才。
 
 ## 產品與應用
 
-| 產品／服務 | 應用 | 相關客戶／下游 |
-|---|---|---|
-| Quantum／網路安全設備 | 企業、資料中心與混合網路防火牆 | 企業、政府、電信商 |
-| Infinity Platform／Hybrid Mesh | 多雲、分支據點、跨網路集中治理 | [[PANW.US(palo alto networks)]]、[[FTNT.US(fortinet)]] 為競爭參考 |
-| Email Security／CTEM | 郵件防護、暴露面驗證與漏洞優先排序 | 企業 SOC、SI／MSP 通路 |
-| AI Network Firewall／AI Security | AI agent、LLM 互動與 AI 應用的提示注入、資料外洩與治理 | AI 導入企業 |
+### 網路防火牆與訂閱模組
+
+Quantum 系列是實體與虛擬防火牆，服務企業總部、資料中心與分支；其上的威脅防護模組以訂閱收費。營收多數仍來自這一塊，歷史上只有個位數成長（[[2026-08-03-CHKP.OQ-Barclays-Check Point Software Technologies Ltd. Takeaways from Our M...-123591707]]）。硬體銷售大多是既有客戶換機，維護收入裡約 15% 是隨換機而來的導入服務，所以換機放緩會同時拖累兩條收入（[[CHKP 260730_2Q26 results JP]]）。
+
+11 月底公司另外推出由原廠代管的雲端防火牆服務，在 AWS、Azure、Google Cloud 市集上架，按檢測的流量 GB 數計價，SLA 99.99%（[[research_產業合作技術發表_2026-12-02]]）。
+
+### 新興產品：郵件安全、曝險管理、AI 安全
+
+三者合計年度經常性收入（ARR，把有效訂閱合約換算成一年的金額）約 2.5 億美元，年增逾 40%（[[2026-08-03-CHKP.OQ-Barclays-Check Point Software Technologies Ltd. Takeaways from Our M...-123591707]]），公司簡報另揭露其帳單金額年增逾 35%。這是訂閱收入成長的主要來源。SASE 原本列在這個組合裡，第二季改由 AI 安全取代，理由是 SASE 成長低於該組合平均（[[2026-07-30-CHKP.OQ-Deutsche Bank-Check Point 2Q - A business still in transition-123496190]]）。
+
+- **郵件安全**：過濾釣魚與惡意信件。12 月新增 Email Agent Hijacking 防護，在 AI 助理讀信之前攔下夾在郵件裡、誘騙 AI 執行指令的文字（[[research_產業合作技術發表_2026-12-05]]）。有經銷商認為郵件需求在降溫、對手 Proofpoint 競爭力回升（[[Cybersec 260720 WF_2Q26 on-cycle security reseller survey]]）。
+- **曝險管理（CTEM）**：持續盤點企業暴露在外的漏洞，判斷哪些真的打得進來，再自動修補或用防火牆規則先擋住。公司以三件併購組成這條線。
+- **AI 安全**：AI Defense Plane 是整套 AI 防護平台，涵蓋員工使用、應用程式與 agent。併入的 Lakera 技術在通路獲得正面評價，但尚未帶動客戶採購其他產品。
+
+### 雲端與 AI agent 整合
+
+| 時間 | 合作對象 | 內容 |
+|------|----------|------|
+| 2026-11-18 | Microsoft | SASE 改在 Azure 上運行，增加 48 個接入點；市集上架預計 2027 上半年 |
+| 2026-11-30 | Microsoft | 與 Agent 365 整合，AI agent 的每個動作執行前先檢查是否偏離任務 |
+| 2026-12-01 | AWS | 以第三方防護身分進入 Bedrock AgentCore，偵測提示注入、越獄與敏感資料外洩 |
+
+*來源：[[research_產業合作技術發表_2026-11-20]]、[[research_產業合作技術發表_2026-12-01]]、[[research_產業合作技術發表_2026-12-02]]。*
+
+雲端安全的弱點盤點業務改與 Wiz 合作，公司估對訂閱成長有約 1 個百分點的拖累，延續到 2027 年第一季（[[CHKP 260730_2Q26 results JP]]）。
 
 ## 圖片 / 架構圖
 
-![[2026-08-14-CHKP.OQ-Zacks Equity Researc-Check Point Software Technologies Ltd(CHKP) Zacks Company Re...-123866992_003.png]]
-*Zacks（2026-08-14）：Check Point 股價與 12 個月 EPS 共識預估走勢；圖中 2026E–2027E EPS 預估仍受 2026 年轉型期壓力，供追蹤估值修復。*
-
-![[CHKP 260721_2Q26 preview WF_003.png]]
-*Wells Fargo（2026-07-21）：收入組合、管理層季度指引與 billings／RPO 預估，顯示 2026Q3 低谷後，模型將主要回升壓在 2026Q4。*
-
 ![[CHKP_2Q26_Earnings_Presentation_page4.png]]
-*Check Point（2026-07-30）：AI Network Firewall 將員工、AI agents、應用與本地工具的流量，集中至 perimeter／data center／cloud firewall，並對 LLM、AI chats、Gen AI apps 與 public tools 提供可視性、存取控制、資料保護與威脅阻擋。*
 
-## EPS 記錄
+*圖：AI Network Firewall 的位置。左側是員工、AI agent、應用與本機工具，右側是大型語言模型與各種 AI 服務，防火牆夾在中間做盤點、存取控制、資料保護與威脅阻擋。（Check Point，2026-07-30）*
 
-| 季度 | Non-GAAP EPS | 營收 | 備註 |
-|---|---:|---:|---|
-| 2026Q2 | $2.55 | $673.6M | EPS 高於市場預期；營收年增 1.3% |
+```mermaid
+flowchart LR
+    A["設備零組件<br/>記憶體等"] --> C["Check Point<br/>防火牆＋訂閱防護"]
+    B["雲端平台<br/>AWS、Azure、Google Cloud"] --> C
+    C --> D["經銷商、系統整合商、託管服務商"]
+    D --> E["企業與政府客戶"]
+```
 
-## EPS 預估
-
-| 年度 | TD Cowen（2026-07-13） | Wells Fargo（2026-07-21） | Barclays（2026-07-30） | BofA（2026-07-30） | JPMorgan（2026-07-30） | Zacks（2026-08-14） |
-|---|---:|---:|---:|---:|---:|---:|
-| 2026E | $10.55 | — | $10.45 | $10.39 | $10.63 | $10.45 |
-| 2027E | $11.55 | — | $11.40 | $11.37 | $11.71 | $11.30 |
-
-## 目標價與評等
-
-| 券商 | 報告日 | 評等 | 目標價 | 評價基礎 |
-|---|---|---|---:|---|
-| Deutsche Bank | 2026-07-30 | Hold | $130 | DCF |
-| J.P. Morgan | 2026-07-30 | Neutral | $135 | 7x CY27E FCF |
-| Barclays | 2026-07-30 | Equal Weight | $140 | 約 11x FY27E FCF |
-| BofA | 2026-07-30 | Neutral | $140 | 約 10x 2027E EV/FCF |
-| Jefferies | 2026-07-30 | Buy | $150 | 11x EV/2027E FCF |
-| Zacks | 2026-08-14 | Neutral | $141 | 4.94x forward 12M sales |
-| TD Cowen | 2026-07-13 | Buy | $180 | 平台策略與 2H26／FY27 回升 |
-| Wells Fargo | 2026-07-21 | Equal Weight | $140 | 約 11x forward NTM estimates |
-
-## 時間軸
-
-| 時間 | 事件 | 類型 | 重要性 | 備註 |
-|---|---|---|---|---|
-| 2026Q2 | 2Q 營收 $673.6M、訂閱年增 11.6%、產品年減 14% | 財報 | ⭐⭐⭐ | [[2026-07-30-CHKP.OQ-Barclays-Check Point Software Technologies Ltd. 4Q Ramp Is Main Push...-123496484]] |
-| 2026Q3 | 管理層預期產品收入仍年減、業務處於 trough | 財報／低谷 | ⭐⭐⭐ | 3Q guidance revenue $655–685M、訂閱 $332–343M；Wells Fargo 估產品年減 17% |
-| 2026Q4 | 大型 appliance deal 與產品收入預期回升 | 放量 | ⭐⭐⭐ | 高度後置，需觀察 close rate 與 pipeline |
-| 2026H2 | 約 300 名 quota-bearing reps 招募，其中約 100–150 名淨新增 | 組織 | ⭐⭐ | 主要效益預期自 2027 年顯現，可能先壓 FY27 margin |
-| 2026H2 | AI Network Firewall、價格調整與新興產品 pipeline | 新產品／價格 | ⭐⭐ | 未納入部分券商 FY26 基準估計 |
-| 2026H2 | 3Q 可能再調價以抵銷記憶體成本 | 價格 | ⭐⭐ | J.P. Morgan；價格上調與 AI Network Firewall 尚未納入其基準展望 |
-| 2026-07-30 | 公司發布 AI Network Firewall，並將 AI Defense Plane 延伸至網路、雲端與 SASE | 新產品 | ⭐⭐⭐ | 公司法說簡報；產品 traction 與可辨識 ARR／billings 仍待追蹤 |
-| 2027Q1–Q2 | 新增數百名 salespeople 的銷售生產力開始反映 | 組織／放量 | ⭐⭐⭐ | 公司法說；2026 指引未納入招募 ramp，效益預期自 2027 年出現 |
-
-→ 跨公司催化劑詳見 [[時程_2026Q3Q4_AI網通與硬體催化劑]]。
+*圖：Check Point 的上下游位置。*
 
 ## 供應鏈位置
 
-- **安全平台與硬體設備**：位於企業網路安全軟體、NGFW appliance 與訂閱服務環節。
-- **通路**：主要透過 distributor、reseller、VAR、SI 與 MSP 銷售；本批資料未揭露具名供應商或客戶。
-- **相關主題**：[[技術_SASE]]、[[技術_EDR與XDR]]、[[分析_AI驅動資安支出2026]]。
+**上游：記憶體漲價壓到硬體。** 防火牆設備需要記憶體，漲價使第二季毛利率小幅下滑至約 87%，財務長稱正花大量時間確保庫存。公司 1 月調漲防火牆價格 5%，4 月再對部分機型漲 5%，並表示下半年可能再漲（[[2026-08-03-CHKP.OQ-Barclays-Check Point Software Technologies Ltd. Takeaways from Our M...-123591707]]）。有經銷商反映漲價被更大的折扣抵銷，部分還壓縮到經銷商利潤（[[Cybersec 260720 WF_2Q26 on-cycle security reseller survey]]）。
+
+**下游：通路重組造成換手。** 2026 年第一季的業務組織重整讓 25–30% 的客戶換了業務窗口，另有 5–10% 一度無人負責，成交率因此下滑（[[2026-08-03-CHKP.OQ-Barclays-Check Point Software Technologies Ltd. Takeaways from Our M...-123591707]]）。公司計畫 2026 年底前招募約 300 名業務人員，扣掉汰換後淨增約 100–150 人，產能預期 2027 年上半年才反映。
+
+**競爭：防火牆動能落後同業。** 7 月的兩場經銷商訪談中，一家大型經銷商看到 Palo Alto 與 Fortinet 的硬體需求強，Check Point 沒有同樣的回升，但雲端與郵件安全仍有新客戶；另一家的 Check Point 業務第二季年減 10%（[[Cybersec 260707 Barclays_Security VaR Call]]、[[Cybersec 260710 Barclays_Another Security VaR Call]]，單一經銷商樣本）。公司財務長認為兩者都有影響，但問題主要出在內部執行，需求仍在。
+
+**AI 模型能力提升的影響。** Evercore ISI 認為前沿模型找程式漏洞的能力，主要威脅上線前掃描類工具；負責即時偵測與阻擋的廠商（含 Check Point）風險看法不變（[[報告_EvercoreISI_OpenAIDevDay資安影響_20260929]]，券商論點）。
+
+**資料中心防火牆是較遠的機會。** 公司與 NVIDIA 合作把防火牆功能嵌到 GPU 層級，處理 AI 資料中心內部伺服器之間的流量，管理層預期 2027 年才開始看到（[[Check Point Software Technologies Ltd Earnings Call 2026730 DN000000003114523854 (1)]]）。
+
+- 所屬供應鏈：wiki 目前沒有資安供應鏈頁
+- 相關技術：[[技術_SASE]]、[[技術_EDR與XDR]]
 
 ## 相關公司
 
 | 公司 | 關係 | 說明 |
-|---|---|---|
-| [[PANW.US(palo alto networks)]] | 競爭者 | 平台化、SASE 與企業網路安全競爭；J.P. Morgan partner checks 指 CHKP 可能面臨較大型平台的防火牆份額壓力。 |
-| [[FTNT.US(fortinet)]] | 競爭者 | NGFW／SASE 與硬體價格調整的比較對象。 |
-| [[CRWD.US(crowdstrike)]] | 競爭者 | 雲原生端點與 AI 資安平台，代表不同的資安平台路線。 |
-| [[ZS.US(zscaler)]] | 競爭者 | 雲端 SASE／SSE 競爭者；CHKP 的 SASE 技術與整合廣度仍被券商追蹤。 |
+|------|------|------|
+| [[PANW.US(palo alto networks)]] | 競爭 | 平台化與 SASE 領先者；通路訪查指其折扣與整合優勢搶走部分防火牆份額 |
+| [[FTNT.US(fortinet)]] | 競爭 | 防火牆與 SD-WAN；2026 年正值換機週期，需求強於 Check Point |
+| [[ZS.US(zscaler)]] | 競爭 | 雲端遠端存取安全的主要對手 |
+| [[CRWD.US(crowdstrike)]] | 競爭 | 端點與 AI 資安平台，爭同一筆企業資安預算 |
+| [[MSFT.US(microsoft)]] | 合作平台 | SASE 運行於 Azure；AI Agent 防護整合 Agent 365 |
+| [[AMZN.US(amazon)]] | 合作平台 | Bedrock AgentCore 防護整合；雲端防火牆服務上架 AWS |
+| [[GOOGL.US(alphabet)]] | 合作平台 | 雲端防火牆服務上架 Google Cloud |
+| [[NVDA.US(nvidia)]] | 技術夥伴 | 把防火牆功能嵌入 GPU 層級 |
 
-> [!warning] 風險與注意事項
-> - **執行風險**：2Q 大型 appliance deals 延至 4Q，FY26 指引因此高度後置；若 4Q close rate 未改善，營收與評價可能再次下修。
-> - **產品週期與競爭**：產品收入年減 14%、維護與服務收入年減，且券商 partner checks 指向大型平台競爭與 SASE 廣度壓力。
-> - **利潤風險**：記憶體成本、AI 投資與新增銷售人力可能在新營收貢獻前壓低毛利或營業利益率。
-> - **上行仍待驗證**：AI Network Firewall、新興產品 ARR 成長與可能的價格調整尚不足以抵銷傳統 appliance 弱勢，需觀察 2026Q4／2027 是否轉化為收入。
+## 時間軸
+
+| 時間 | 事件 | 為什麼重要 |
+|------|------|------------|
+| 2026-07-30 | 發布 AI Network Firewall | 既有防火牆客戶可加購 AI 防護 |
+| 2026-10-30 起 | 未修補的閘道遭 PHP2Shell 漏洞實際攻擊 | 自家產品漏洞影響客戶信任 |
+| 2026-11 至 12 | Azure SASE、Agent 365、AgentCore 整合與代管防火牆上線 | 把 AI 與雲端防護放進三大雲 |
+| 2026Q4 | 公司預期硬體收入恢復成長，管線含大型訂單 | 檢驗第二季下滑是執行問題還是需求問題 |
+| 2027 上半年 | 新招募業務人員開始貢獻；Azure 市集上架 | 重新加速成長的條件 |
+| 2027 | AI 資料中心防火牆機會開始浮現 | 管理層稱是較遠期的機會，目前沒有揭露營收規模 |
+
+→ 跨公司時程見 [[時程_2026Q3Q4_AI網通與硬體催化劑]]
+
+## 風險與注意事項
+
+> [!warning] 風險
+> - **第四季壓力大**：大型設備訂單由第三季遞延到第四季，全年展望高度倚賴年底成交，且假設成交率只維持在上半年的低水準。
+> - **裝機基礎是否在縮小**：經銷商指到期換機的客戶群變小；第二季軟體更新與維護收入年減 3%。
+> - **新客戶稀少**：成長靠既有客戶，新產品尚未帶動跨產品採購。
+> - **自家產品漏洞**：Check Point Research 於 11 月揭露攻擊者利用 Security Gateway 的 Mobile Access 入口漏洞（CVE-2026-109618、109619）進入，再用另一個本機漏洞（CVE-2026-123039）取得最高權限；修補程式在第一波攻擊前約一週已釋出（[[research_產業合作技術發表_2026-11-13]]）。
+> - **成本**：記憶體漲價、AI 研發與業務擴編會先於營收反映。
+
+> [!warning] 資訊衝突（未裁定）
+> - **防火牆需求轉弱的原因**：管理層認為以業務重組造成的內部問題為主；J.P. Morgan 的通路訪查認為有份額流失、SASE 落後與人員流動；Wells Fargo 的通路調查認為公司沒有明顯流失份額，但換機客戶群與定價能力在弱化。
+> - **SASE 進度**：公司稱已可支援大型企業且部分指標領先；通路調查指活動很少、回饋好壞參半。
 
 ## 來源
 
-- [[報告_EvercoreISI_OpenAIDevDay資安影響_20260929]] — Evercore ISI，2026-09-29；正文將本公司列為核心 runtime 防護廠商，近期直接替代風險仍較集中於上線前工作流（券商 thesis／中信心）；本次只補來源追溯，跨公司財務附表保留於 Raw。
-
-- [[2026-07-30-CHKP.OQ-Barclays-Check Point Software Technologies Ltd. 4Q Ramp Is Main Push...-123496484]] — Barclays，2026-07-30
-- [[2026-07-30-CHKP.OQ-BofA Global Research-Check Point Software Technologies Big pipeline energy, smal...-123498847]] — BofA，2026-07-30
-- [[2026-07-30-CHKP.OQ-Deutsche Bank-Check Point 2Q - A business still in transition-123496190]] — Deutsche Bank，2026-07-30
-- [[2026-07-30-CHKP.OQ-Jefferies-GTM Weakness Strikes Again; Improvement Delayed Til 4Q-123498707]] — Jefferies，2026-07-30
-- [[2026-07-30-CHKP.OQ-JPMorgan-Check Point Software GTM Disruption Persists as Unchanged FY...-123497989]] — J.P. Morgan，2026-07-30
-- [[2026-08-03-CHKP.OQ-Barclays-Check Point Software Technologies Ltd. Takeaways from Our M...-123591707]] — Barclays 管理層會議，2026-08-03
-- [[2026-08-06-CHKP.OQ-Zacks Equity Researc-Check Point Software Technologies Ltd(CHKP) Zacks Company Re...-123707143]] — Zacks，2026-08-06
-- [[2026-08-14-CHKP.OQ-Zacks Equity Researc-Check Point Software Technologies Ltd(CHKP) Zacks Company Re...-123866992]] — Zacks，2026-08-14
-- [[CHKP 260713_2Q26 preview TD]] — TD Cowen，2026-07-13
-- [[CHKP 260721_2Q26 preview WF]] — Wells Fargo Securities，2026-07-21
-- [[CHKP 260730_2Q26 results Barclays]] — Barclays，2026-07-30
-- [[CHKP 260730_2Q26 results JP]] — J.P. Morgan，2026-07-30
-- [[CHKP 260730_2Q26 results TD]] — TD Cowen，2026-07-30
-- [[CHKP_2Q26_Earnings_Presentation]] — Check Point Software Technologies，2026-07-30
-- [[Check Point Software Technologies Ltd Earnings Call 2026730 DN000000003114523854 (1)]] — Bloomberg transcript，2026-07-30
-
+- [[research_產業合作技術發表_2026-12-05]]（2026-12-05）
+- [[research_產業合作技術發表_2026-12-02]]（2026-12-02）
+- [[research_產業合作技術發表_2026-12-01]]（2026-12-01）
+- [[research_產業合作技術發表_2026-11-20]]（2026-11-20）
+- [[research_產業合作技術發表_2026-11-13]]（2026-11-13）
+- [[報告_EvercoreISI_OpenAIDevDay資安影響_20260929]]（2026-09-29）
+- [[2026-08-14-CHKP.OQ-Zacks Equity Researc-Check Point Software Technologies Ltd(CHKP) Zacks Company Re...-123866992]]（2026-08-14）
+- [[2026-08-06-CHKP.OQ-Zacks Equity Researc-Check Point Software Technologies Ltd(CHKP) Zacks Company Re...-123707143]]（2026-08-06）
+- [[2026-08-03-CHKP.OQ-Barclays-Check Point Software Technologies Ltd. Takeaways from Our M...-123591707]]（2026-08-03）
 - [[2026-07-31-CHKP.OQ-Morningstar, Inc.-Morningstar  Check Point Earnings Next-Quarter Guidance Di...-123517419]]（2026-07-31）
-- [[Cybersec 260707 Barclays_Security VaR Call]]（2026-07-07）
-- [[Cybersec 260710 Barclays_Another Security VaR Call]]（2026-07-10）
+- [[Check Point Software Technologies Ltd Earnings Call 2026730 DN000000003114523854 (1)]]（2026-07-30）
+- [[CHKP 260730_2Q26 results Barclays]]（2026-07-30）
+- [[2026-07-30-CHKP.OQ-JPMorgan-Check Point Software GTM Disruption Persists as Unchanged FY...-123497989]]（2026-07-30）
+- [[CHKP 260730_2Q26 results TD]]（2026-07-30）
+- [[2026-07-30-CHKP.OQ-Jefferies-GTM Weakness Strikes Again; Improvement Delayed Til 4Q-123498707]]（2026-07-30）
+- [[CHKP 260730_2Q26 results JP]]（2026-07-30）
+- [[2026-07-30-CHKP.OQ-Deutsche Bank-Check Point 2Q - A business still in transition-123496190]]（2026-07-30）
+- [[CHKP_2Q26_Earnings_Presentation]]（2026-07-30）
+- [[2026-07-30-CHKP.OQ-Barclays-Check Point Software Technologies Ltd. 4Q Ramp Is Main Push...-123496484]]（2026-07-30）
+- [[2026-07-30-CHKP.OQ-BofA Global Research-Check Point Software Technologies Big pipeline energy, smal...-123498847]]（2026-07-30）
+- [[CHKP 260721_2Q26 preview WF]]（2026-07-21）
 - [[Cybersec 260720 WF_2Q26 on-cycle security reseller survey]]（2026-07-20）
+- [[CHKP 260713_2Q26 preview TD]]（2026-07-13）
+- [[Cybersec 260710 Barclays_Another Security VaR Call]]（2026-07-10）
+- [[Cybersec 260707 Barclays_Security VaR Call]]（2026-07-07）
+
+- [[memo_Notion_AceCamp_2027資安預算與AI實驗室競爭_70570562_20261221]]（2026-12-21）
 
 ## 相關頁面
 
-- [[分析_DevSecOps_AI安全衝擊]] — 2026-09-29 Evercore 的上線前／runtime 替代風險框架。
-
-- [[分析_Check Point_GTM轉型與AI資安2026]]
-- [[技術_SASE]]
-- [[技術_EDR與XDR]]
 - [[分析_AI驅動資安支出2026]]
+- [[分析_DevSecOps_AI安全衝擊]]
+- [[分析_Check Point_GTM轉型與AI資安2026]]

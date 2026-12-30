@@ -10,7 +10,7 @@ tags:
   - 環節/SaaS平台
   - 主題/資料安全
   - 主題/AI驅動資安
-updated: 2026-10-05
+updated: 2026-12-25
 aliases:
   - Rubrik
   - RBRK
@@ -22,175 +22,134 @@ related_companies:
   - "[[SAIL.US(sailpoint)]]"
   - "[[DDOG.US(datadog)]]"
   - "[[OKTA.US(okta)]]"
+  - "[[Anthropic（未）]]"
+  - "[[GOOGL.US(alphabet)]]"
+  - "[[MSFT.US(microsoft)]]"
 ---
 
 # RBRK.US(rubrik)
 
 ## 基本資料
 
-Rubrik 是全球領先的資料安全（Data Security）與網路韌性（Cyber Resilience）平台，總部位於美國加州帕羅奧圖，2014 年由 Bipul Sinha（CEO）等人創辦，2024 年 4 月在 NYSE 上市（代號：RBRK）。公司從企業備份（Backup）起家，演化為整合 DSPM（資料安全態勢管理）、身份安全（Identity）、AI 代理人治理（Agent Cloud）的網路韌性平台。
+Rubrik 是做「資料安全與網路韌性」的軟體公司。網路韌性指的是企業被攻破之後，仍能在可接受的時間內把業務救回來。它從企業備份起家，現在的主平台 Rubrik Security Cloud（RSC）保護資料中心、公有雲與 SaaS（訂閱制線上軟體）裡的資料，再往外延伸到身份保護，以及管理 AI agent（能自己呼叫工具、執行任務的 AI 程式）的 Agent Cloud。
 
-Rubrik 的定位核心是「assume breach」——假設企業一定會遭受攻擊，因此投資重點在於備份完整性、快速恢復（Restore）、與攻擊後的精確復原。
+它和防毒、防火牆廠商的差別在出發點：Rubrik 假設入侵一定會發生（assume breach），賣的是「事後能乾淨、快速地復原」。和傳統備份廠的差別，則是把備份資料拿來做敏感資料分類、存取關係分析與自動復原，接觸的決策者也因此從維運團隊擴大到資安長、資訊長，並間接觸及董事會（[[報告_BMO_資安可觀測性_20260612]]）。
 
-**近期財務規模（2026 年 6 月市場資料）**
+營收以訂閱為主。截至 2026-04-30 的一季，營收 3.87 億美元（年增 39%），其中訂閱營收 3.74 億美元；訂閱 ARR（年化經常性收入，即現有訂閱換算成一年的金額）15.7 億美元、年增 32%；年訂閱金額 10 萬美元以上的客戶有 2,946 家、年增 24%（[Rubrik FY2027 Q1 財報新聞稿](https://ir.rubrik.com/news-events/press-releases/news-details/2026/Rubrik-Reports-First-Quarter-Fiscal-Year-2027-Financial-Results)，公司揭露；之後的季度尚未收進 wiki 原始資料）。管理層預期舊客戶遷移到 RSC 在 FY2027（至 2027-01）底大致完成，並預期未來幾季雲端版占 ARR 比重升到約九成，之後升幅趨緩（[[報告_BMO_資安可觀測性_20260612]]）。
 
-| 指標 | 數值 | 來源 |
-|---|---|---|
-| 市值（2026-06-10） | ~$14.5B | BMO |
-| 股價（2026-06-10） | $71.45（BMO）/ $73.41（Truist） | BMO / Truist |
-| NTM EV/FCF（2026-06） | 41.5x（↓ from 59.5x on 1/1/26） | BMO |
-| FCF Margin（CY2026E） | 18.1% | BMO |
-| FCF Margin（CY2027E） | 20.4% | BMO |
-| Revenue Growth（CY2026E） | 26.3% | BMO |
-| Revenue Growth（CY2027E） | 21.7% | BMO |
-| TAM（2029E） | $125B，20% CAGR（含 AI 機會） | Rubrik 管理層 |
-| 身份 ARR（1 年） | $50M（Identity 業務） | BMO |
+## 核心技術／競爭優勢
 
----
+**1. 手上握有乾淨的復原點。** 勒索攻擊後最難的不是「有沒有備份」，而是確認還原回去的資料不含惡意程式。Rubrik AI 的預先復原引擎（Preemptive Recovery Engine）在平時就索引、分類資料並掌握誰能存取；客戶也事先定義「最小可行業務」（MVB，維持營運非救不可的系統），出事時由 agent 執行復原、人負責監督與批准（[[報告_BMO_資安可觀測性_20260612]]）。
 
-## 核心平台：RSC（Rubrik Security Cloud）
+**2. 把時間點還原能力搬到 AI agent。** 多數廠商主打在 agent 做壞事之前攔下，Rubrik 另外提供 Agent Rewind：agent 刪錯紀錄、改壞資料後，精準撤銷那些變更。第三方評論認為這比語意治理更難被複製，因為它仰賴 Rubrik 既有的日誌、變更擷取與時間點還原底層，競爭者得自建或授權；但能否長期守住仍未證明（[[research_Rubrik_Agent防護_20261005]]，beri.net 觀點）。
 
-### 1. 資料備份與恢復（核心業務）
+**3. 跨平台。** 各大雲端與模型平台都在做內建的 agent 控管，但只管自家。Rubrik 的主張是一套控管與復原同時涵蓋多家平台，適合混用多朵雲的大型企業；只押單一雲的客戶，內建工具可能就夠用（[[research_Rubrik_Agent防護_20261005]]，第三方評論）。
 
-- 覆蓋 Data Center、Cloud、SaaS 三大環境
-- 自動備份與「乾淨恢復（Clean Restore）」：確保恢復的資料不含惡意程式
-- 最小可行業務（MVB）定義：客戶預先設定業務恢復的最低必要系統，確保攻擊後快速復原
+**4. 通路回饋支持「韌性」定位。** 一家資安經銷商在 2026 年 7 月表示，Rubrik 與其他資料保護廠正面競爭時靠資安訴求勝出，微軟環境方案與身份韌性反應好，該經銷商的 Rubrik 生意達數千萬美元（[[Cybersec 260707 Barclays_Security VaR Call]]）。另一家生意規模僅數百萬美元的經銷商稱當季年增 26%（[[Cybersec 260710 Barclays_Another Security VaR Call]]）。兩者都是單一經銷商樣本。
 
-### 2. Rubrik AI（2026 年新產品）
+## 產品與應用
 
-- **Preemptive Recovery Engine**：在「和平時期」主動索引與分類敏感資料，實現攻擊後自動化、快速的精確恢復
-- 自動化架構：人類「督導、指示、審查、批准」，執行由 AI agents 完成
-- 對抗「乾淨恢復」挑戰：BMO 指出 Gartner 峰會用戶普遍關注如何確保恢復的資料乾淨（無惡意程式），是 Rubrik AI 的核心賣點
+### 資料保護與復原（核心業務）
 
-### 3. Rubrik Agent Cloud（代理人雲端安全）
+涵蓋資料中心、雲端、SaaS 三種環境的備份與乾淨復原。下一步是 Autonomous Business Recovery for Cloud Applications（2026-06 為非公開預覽）：平時先盤點一個雲端應用和它依賴的網路、運算、資料，驗證乾淨的復原點並預建復原順序，出事時整套重建，而不是一個資源一個資源還原（[[research_Rubrik_Agent防護_20261005]]）。
 
-Rubrik 將觸角延伸至 AI 代理人治理領域：
+### 資料安全與身份
 
-| 組件 | 功能 |
-|---|---|
-| Agent Monitoring（編排層） | 監控 AI 代理人行為、識別異常 |
-| Agent Guardrails | 定義代理人行為邊界與政策 |
-| Agent Remediation | 修改代理人目的或行為（含 rewind 功能） |
+- **DSPM（資料安全態勢管理）**：找出敏感資料放在哪、誰能存取、有沒有暴露。券商把 Rubrik 列在防止大型語言模型外洩敏感資料、保護訓練與推論資料這兩類的供應商之中（[[報告_Truist_MythosAndDaybreak_20260608]]）。
+- **身份韌性**：攻擊者常先拿下身份系統，因此身份設定本身也要能備份與回復。BMO 指身份方案一年內做到約 5,000 萬美元（報告未寫明口徑）（[[報告_BMO_資安可觀測性_20260612]]）。2026-06 公司宣布收購 Strata 並推出身份回復功能（新聞稿標題，細節未收錄）（[[research_Rubrik_Agent防護_20261005]]）。
 
-現狀：Agent Cloud 仍在客戶評估中，有大量廠商提供類似解決方案（ZS、Rubrik、SailPoint 等），BMO 認為此業務若成功變現將代表中期上行。
+### Rubrik Agent Cloud（agent 治理與復原）
 
-#### Agent Cloud 演進與 Agent Identity（網路搜尋補強，2026-10-05）
+2025-10 首發（當時僅開放部分客戶搶先體驗），2026-08 加入 Agent Identity 後功能分四塊（[[research_Rubrik_Agent防護_20261005]]）：
 
-Rubrik 把備份的「時間點還原」能力搬到 agent：別家主打攔截，Rubrik 主打 agent 做錯事之後可以撤銷（Agent Rewind）。2026-08 起再加上每次工具呼叫的身份控管。來源：[[research_Rubrik_Agent防護_20261005]]。
+- **可觀測**：自動找出企業裡有哪些 agent 和 MCP 伺服器（MCP 是讓 agent 呼叫外部工具的通用協定）、能碰什麼資料、違反過哪些政策。
+- **執行期安全**：SAGE（語意 AI 治理引擎）判斷 agent「打算做什麼」，再對照政策放行或阻擋，不只比對固定規則。
+- **Agent Identity**（2026-08 Black Hat 發表）：每次工具呼叫才即時發一張短效、限定範圍的通行權杖（token），agent 不再長期持有權限；與 Okta、Microsoft Entra ID 整合，沿用企業既有身份目錄。
+- **Agent Rewind**：撤銷 agent 的誤動作。
 
-| 時間 | 事件 | 內容 | 狀態 |
-|---|---|---|---|
-| 2025-08 | Agent Rewind 發表 | 與 Rubrik Security Cloud 整合，精準回復 agent 造成的變更 | 首發 |
-| 2025-10 | Agent Cloud 首發 | Agent Monitor（自動發現 Azure／AWS、M365、Agentforce、OpenAI、Copilot Studio、Bedrock 上的 agent）、Agent Govern、Agent Remediate | limited early access |
-| 2026-02-18 | Agent Cloud GA | 新增對 prompt 與回應／工具呼叫的政策控制 | 僅見搜尋摘要（Virtualization Review 標題），原文擷取失敗，低信心 |
-| 2026-04-22 | Agent Cloud for Gemini Enterprise | Agent Inventory、SAGE（Semantic AI Governance Engine，語意判斷 agent 意圖）、Agent Rewind | beri.net 稱未公布定價與 GA |
-| 2026-06-09 | Agent Cloud for Claude Code／Cowork（Rubrik FORWARD） | Codebase Resilience 為 GitHub／Azure DevOps 存外部不可變快照，可還原被 force-push 或刪分支的程式庫；備份並監控 CLAUDE.md、settings、skills、工具權限等 agent 設定，偵測漂移 | GA |
-| 2026-06-09 | Project Hourglass | Cognizant、Deloitte、LTM、HCLTech、NTT Data、Wipro 六家 GSI 轉售與內嵌 Agent Cloud for Claude Code | 通路計畫 |
-| 2026-08（Black Hat） | Agent Identity | 每次 MCP 工具呼叫用 On-Behalf-Of 聯邦委派、即時發一次性短效 token，消除常駐權限；整合 [[OKTA.US(okta)]] 與 Microsoft Entra ID | 發表，未見 GA 日期 |
+平台支援方面，2026-04 支援 Google Gemini Enterprise（未公布定價與正式上市日）；2026-06-09 支援 Claude Code 與 Claude Cowork 的版本正式上市，另外持續保存 GitHub 與 Azure DevOps 程式庫的不可變快照（存在程式庫外，即使被強制覆寫歷史或刪掉所有分支也能還原），並備份、監控 CLAUDE.md、工具權限、skills 等 agent 設定是否被竄改。Cognizant、Deloitte、LTM、HCLTech、NTT Data、Wipro 六家系統整合商負責轉售與內嵌（[[research_Rubrik_Agent防護_20261005]]）。
+
+### Annapurna（非結構化資料供 AI 使用）
+
+在檔案原地掃描、索引數十億個檔案並產生可查詢的目錄，讓資料團隊只抽取訓練或推論需要的部分，不必整批複製。2026-06 開放給合格的企業夥伴（[[research_Rubrik_Agent防護_20261005]]）。BMO 認為仍屬早期（[[報告_BMO_資安可觀測性_20260612]]）。
+
+## 圖片 / 架構圖
 
 ```mermaid
 flowchart LR
-    A[AI agent 發出 MCP 工具呼叫] --> G[Rubrik MCP Gateway]
-    G --> C1[1 SAGE 語意評估<br/>意圖、參數、影響]
-    C1 --> C2[2 基礎設施層<br/>runtime 存取政策]
-    C2 --> C3[3 驗證 agent session<br/>發單次呼叫短效 token]
+    A[AI agent 發出 MCP 工具呼叫] --> C1[SAGE 語意評估<br/>意圖、參數、影響]
+    C1 --> C2[基礎設施層<br/>存取政策]
+    C2 --> C3[驗證 agent 身份<br/>發單次短效 token]
     C3 --> T[企業工具 / API]
     C1 -. 未授權寫入 .-> X[執行前阻擋]
-    T -. 誤動作 .-> R[Agent Rewind 撤銷]
-    classDef gate fill:#a5d8ff,stroke:#1c7ed6,color:#111;
-    classDef check fill:#d0bfff,stroke:#7950f2,color:#111;
-    classDef res fill:#fff3bf,stroke:#f08c00,color:#111;
-    class G gate;
-    class C1,C2,C3 check;
-    class A,T,X,R res;
+    T -. 事後發現誤動作 .-> R[Agent Rewind 撤銷]
 ```
 
-圖說：依 Agent Identity 新聞稿整理的 MCP Gateway 三道檢查與 Rewind 補救流程（概念圖，非公司官方架構圖；來源無適用示意圖，待補來源圖）。
+*圖：依公司 Agent Identity 新聞稿整理的三道檢查與事後撤銷（概念圖，非官方架構圖）。*
 
-- 公司引用 Rubrik Zero Labs：86% IT 與資安主管預期 agent 會在一年內超出現有防護，只有 23% 能完整看見環境中的 agent；88% 擔心 agentic 威脅下達不到復原時間目標（公司自家調查，中信心）。
-- beri.net（2026-04-28）的反方觀點：SAGE 的語意治理部分是行銷包裝，多家廠商都在做護欄評估；Agent Rewind 較能防守，因為仰賴 Rubrik 既有的日誌與時間點還原基礎設施。Google、AWS、Microsoft 也在做平台內建的 agent 控制。
-- 十家比較見 [[分析_資安十強Agent端防護比較_20261005]]。
+![[報告_Truist_MythosAndDaybreak_20260608_005.png]]
 
-### 4. DSPM（資料安全態勢管理）
+*圖：agent 系統的威脅分布（資料來源為 Palo Alto Networks，由 Truist 引用）。記憶、規劃、工具呼叫到多 agent 互傳每一層都有各自的攻擊面，例如記憶污染、權限被盜、工具誤用，所以只在入口防守不夠，需要執行期控管與事後復原。（[[報告_Truist_MythosAndDaybreak_20260608]]）*
 
-- 由 Securiti AI 收購帶入的能力
-- 協助客戶識別、分類並減少冗餘備份資料，省出預算再投資 Rubrik
-- 客戶發現節省備份成本後，傾向將省下的費用購買更多 Rubrik 授權
+## 供應鏈位置
 
----
+**上游與通路。** Rubrik 是軟體平台，但地端部署要搭配備份硬體。2026 年 7 月經銷商提到，業界正在留意零組件短缺拉長備份硬體交期，該經銷商也在密切觀察，但認為到目前為止 Rubrik 對客戶仍有價值（[[Cybersec 260707 Barclays_Security VaR Call]]）。銷售靠資安經銷商與系統整合商；agent 產品另透過六家大型整合商。
 
-## 長期財務模型更新（Rubrik 2026 分析師活動）
+**下游與需求。** AI 讓發動攻擊的成本趨近於零、入侵時間縮短，人工復原跟不上，這是券商看好備份與復原需求上升的理由（[[報告_BMO_資安可觀測性_20260612]]）。通路調查指復原與韌性預算是在 AI 專案預算之外的優先項目（[[Cybersec 260707 Evercore_Cybercheck round 1]]）。公司估 2029 年總潛在市場（TAM）1,250 億美元、年複合成長 20%，其中含 AI 相關 400 億美元（[[報告_BMO_資安可觀測性_20260612]]，公司估計）。
 
-| 指標 | 舊目標（IPO 前） | 新目標 |
-|---|---|---|
-| 長期毛利率 | 75-80% | 77-82% |
-| R&D 佔收入 | 14-17% | 14-16% |
-| 長期非 GAAP 營業利益率 | ~20% | 20%+ |
-| FCF Margin 長期 | 25%+ | 25%+（維持） |
-| Non-GAAP 盈虧平衡時點 | — | FY27 |
+**競爭。**
 
----
+- **備份與韌性**：主要對手是 Veeam、Commvault、Cohesity 與 Dell、IBM 等傳統廠商。Veeam 自稱是資料複寫與保護市場市占第一（IDC 分類）、ARR 21 億美元，在客戶概念驗證（PoC）中與 Rubrik 競爭時勝率 60–65%（[[報告_BMO_資安可觀測性_20260612]]，對手自述，不是 Rubrik 的勝率）。Veeam 併入 Securiti AI 取得 DSPM，也在走同一條「備份加資料治理」路線。
+- **資料安全**：另一家經銷商把資料安全看成 Varonis 與某家未上市 DSPM 廠的兩強競爭（[[Cybersec 260710 Barclays_Another Security VaR Call]]），顯示 Rubrik 在這一塊並非公認領先者。
+- **Agent 治理**：Google、AWS、Microsoft 的內建控管，以及 Wiz、Okta、SailPoint、Zscaler 等都在搶同一層。BMO 認為這是新品類、可能需要新的買方預算，客戶仍在評估（[[報告_BMO_資安可觀測性_20260612]]）。
 
-## 投資觀察
-
-### 核心多頭論點
-
-1. **AI 時代的備份升級**：AI 降低攻擊成本至接近零，攻擊速度壓縮；備份與快速恢復作為最後防線，需求結構性上升
-2. **TAM 擴張至 $125B**：含 Data Center（$40B）+ Cloud（$30B）+ SaaS（$15B）+ DSPM（$20B）+ AI（$20B）
-3. **「Assume Breach」定位**：在其他廠商主攻預防時，Rubrik 押注「被攻擊後的韌性」，定位差異化
-4. **高 ARR 復發性**：訂閱 ARR 90% 雲端化（FY27 前完成）；高留存、模塊擴張驅動長期成長
-5. **競爭地位**：Veeam PoC 勝率 60-65%，Commvault / Cohesity 以上；vs 傳統廠商 Dell/IBM 達 90%+
-
-### 主要風險
-
-- Agent Cloud 仍屬早期（BMO：需要新預算），變現時間表不確定
-- Annapurna（AI 資料解鎖）也屬早期，中期上行機會但非短期業績驅動
-- SBC（股票補償）佔 FCF 比率偏高，需逐步降至個位數股權稀釋
-
----
-
-## 券商評等與目標價
-
-| 報告日 | 券商 | 評等 | 目標價 | 當時股價 | 上漲空間 |
-|---|---|---|---|---|---|
-| 2026-06-08 | Truist Securities | Buy | — | $73.41 | — |
-| 2026-06-10 | BMO Capital Markets | Outperform | $87 | $71.45 | +21.8% |
-
----
+wiki 目前沒有資安供應鏈頁。相關主題：[[分析_AI驅動資安支出2026]]、[[分析_資安十強Agent端防護比較_20261005]]、[[分析_RBRK_Rubrik]]、[[技術_EDR與XDR]]。
 
 ## 相關公司
 
-| 關係 | 公司 | 備註 |
-|---|---|---|
-| 主要競品（備份） | Veeam（未建頁） | ARR $2.1B，市占率領先；PoC 勝率 60-65% vs Rubrik |
-| 主要競品（備份） | Commvault（未建頁） | 傳統備份，Rubrik 高勝率 |
-| 資料保護整合 | [[SAIL.US(sailpoint)]] | 身份治理 + 資料安全的協作 |
-| 資安生態系 | [[CRWD.US(crowdstrike)]] | Rubrik 與 Falcon 在攻擊後恢復上可協作 |
-| DSPM 競品 | Varonis（未建頁） | 資料存取治理 |
-| 身份整合 | [[OKTA.US(okta)]] | Agent Identity 整合 Okta 與 Entra ID 延伸既有企業身份，不另建目錄（2026-08）；來源 [[research_Rubrik_Agent防護_20261005]] |
-| AI 模型合作 | Anthropic（未建頁） | Agent Cloud for Claude Code／Cowork 與 Anthropic 合作推出（2026-06-09） |
+| 公司 | 關係 | 說明 |
+|------|------|------|
+| [[OKTA.US(okta)]] | 身份整合夥伴／部分重疊 | Agent Identity 沿用 Okta 身份；雙方也都做 agent 權限控管 |
+| [[MSFT.US(microsoft)]] | 整合平台／競爭 | Entra ID、Azure DevOps 整合；微軟環境方案需求佳；Copilot Studio 自有治理 |
+| [[Anthropic（未）]] | 平台合作 | 合作推出 Claude Code／Cowork 版 Agent Cloud |
+| [[GOOGL.US(alphabet)]] | 平台合作／競爭 | 支援 Gemini Enterprise 與 Cloud SQL；Google 同時自建 agent 控管 |
+| [[CRWD.US(crowdstrike)]] | 合作夥伴 | 2025-09 擴大身份韌性合作 |
+| [[SAIL.US(sailpoint)]] | agent／身份治理重疊 | 同樣主張管理 agent 身份與行為 |
+| [[PANW.US(palo alto networks)]] | 資安平台同業 | 同受 AI 資安支出帶動；agent 防護層可能重疊 |
+| [[DDOG.US(datadog)]] | 同業比較 | 僅同列資安與可觀測性研究範圍，未見直接業務關係 |
 
 ## 時間軸
 
-| 時間 | 事件 | 類型 | 來源 |
-|---|---|---|---|
-| 2025-10 | Agent Cloud 首發（limited early access） | 產品 | [[research_Rubrik_Agent防護_20261005]] |
-| 2026-04-22 | Agent Cloud for Gemini Enterprise（Google Cloud Next） | 產品 | 同上 |
-| 2026-06-09 | Agent Cloud for Claude Code／Cowork GA、Project Hourglass 六家 GSI | 產品／通路 | 同上 |
-| 2026-08 | Agent Identity 發表（Black Hat） | 產品 | 同上 |
+| 時間 | 事件 | 為什麼重要 |
+|------|------|------------|
+| 2025-08 | Agent Rewind 發表 | 備份能力第一次延伸到撤銷 agent 動作 |
+| 2025-09 | 與 CrowdStrike 擴大身份韌性合作 | 身份保護的通路與整合 |
+| 2025-10 | Agent Cloud 首發（限量搶先體驗） | 進入 agent 治理新品類 |
+| 2026-04 | 支援 Gemini Enterprise | 跨平台主張的第一步 |
+| 2026-06 | Claude 版正式上市、Rubrik AI、Annapurna、六家整合商 | 從備份工具走向以 agent 操作的平台 |
+| 2026-08 | Agent Identity 發表（未見正式上市日） | 由事後撤銷往事前權限控管延伸 |
+| 2027-01（FY2027 底） | 雲端版遷移大致完成 | 之後訂閱 ARR 與營收成長率應趨於一致 |
 
----
+→ 跨公司時程見 [[時程_2026AI軟體與軍工AIoT催化劑]]。
+
+## 風險與注意事項
+
+> [!warning] 風險
+> - **Agent 產品變現不確定**：新品類、可能需要新預算，供應商眾多；2026-04 支援 Gemini 的版本發表時，公司未揭露定價或採用數（[[research_Rubrik_Agent防護_20261005]]，第三方評論）。
+> - **平台內建替代**：雲端與模型廠若內建撤銷功能，跨平台第三方的定價空間會縮小。
+> - **備份同業走同一方向**：Veeam 等對手也在加入資料治理與 agent 控管，差異化可能縮小。
+> - **硬體交期**：備份硬體缺料可能延後部署。
+> - **稀釋**：股權薪酬仍偏高，公司承諾逐步把年稀釋降到低個位數（[[報告_BMO_資安可觀測性_20260612]]）。
+> - **調查數據為自家發布**：Rubrik Zero Labs 稱 86% 資訊與資安主管預期 agent 一年內超出既有防護、僅 23% 能完整掌握環境中的 agent（[[research_Rubrik_Agent防護_20261005]]），屬廠商調查。
 
 ## 來源
 
-- [[research_Rubrik_Agent防護_20261005]] — 網路搜尋，2026-10-05 擷取：Agent Identity 新聞稿轉載（2026-08）、Agent Cloud for Claude Code 新聞稿（2026-06-09）、SiliconANGLE（2026-06-09）、beri.net（2026-04-28）、Agent Cloud 首發轉載（2025-10）。
-- [[報告_Truist_MythosAndDaybreak_20260608]] — Truist，Rise of the Models，2026-06-08
-- [[報告_BMO_資安可觀測性_20260612]] — BMO，資安可觀測性（Rubrik 分析師活動），2026-06-12
-
+- [[Cybersec 260710 Barclays_Another Security VaR Call]]（2026-07-10）
+- [[Cybersec 260707 Barclays_Security VaR Call]]（2026-07-07）
+- [[Cybersec 260707 Evercore_Cybercheck round 1]]（2026-07-07）
+- [[報告_BMO_資安可觀測性_20260612]]（2026-06-12）
 - [[Cybersec 260608 Truist_The age of Mythos & Daybreak]]（2026-06-08）
+- [[報告_Truist_MythosAndDaybreak_20260608]]（2026-06-08）
+- [[research_Rubrik_Agent防護_20261005]]（原日期未標）
 
-## 相關頁面
-
-- [[分析_RBRK_Rubrik]]
-- [[分析_AI驅動資安支出2026]]
-- [[分析_資安十強Agent端防護比較_20261005]]
+- [[memo_Notion_AceCamp_2027資安預算與AI實驗室競爭_70570562_20261221]]（2026-12-21）

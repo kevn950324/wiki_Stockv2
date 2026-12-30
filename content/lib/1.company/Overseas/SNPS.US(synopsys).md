@@ -8,13 +8,13 @@ tags:
   - 公司/Synopsys
   - 環節/IC設計
   - 產業/半導體
-updated: 2026-12-20
+updated: 2026-12-27
 aliases:
   - Synopsys
   - SNPS
 related_companies:
   - "[[NVDA.US(nvidia)]]"
-  - "[[3529_力旺（市）]]"
+  - "[[3529_力旺（櫃）]]"
 ---
 
 # SNPS.US(synopsys)
@@ -26,6 +26,7 @@ Synopsys 是 EDA 軟體與半導體 IP 供應商，2025 年併購 Ansys 後擴�
 - RTL-to-GDS 設計流程與先進節點 PDK 整合。
 - Ansys 多物理場模擬補足熱、電磁與機械設計。
 - IP 授權與長期合約形成高續約率和 backlog。
+- 安全 IP 以 SRAM PUF（晶片指紋）為主，沿用晶片內既有的標準 SRAM，不需額外製程驗證，導入快。累計部署由 2021 年 2.5 億顆增至 2026 年 15 億顆；代價是原始位元錯誤率約 5.5%，需要糾錯電路。後量子密碼方案 Agile PQC Solutions 於 2025 年 10 月取得 NIST 演算法驗證，對象不含 SRAM PUF 本身（[[報告_康和_矽智財PUF市場擴張_20261223]]）。這條產品線（QuiddiKey）來自 2024 年 3 月收購的 Intrinsic ID，具 EMVCo、Visa、CC EAL6+ 等支付與安全認證，NXP 微控制器與 Microchip FPGA 都有採用（[[research_DataIntelo_PUF市場規模與廠商_2026-12-27]]）。
 
 ## 產品與應用
 |產品|應用|下游|
@@ -55,13 +56,15 @@ A-->D[IP授權]
 |公司|關係|說明|
 |---|---|---|
 |[[NVDA.US(nvidia)]]|EDA客戶|AI加速器設計需求|
-|[[3529_力旺（市）]]|PUF／OTP 安全 IP 競爭|力旺董事 2026-12-17 稱 Synopsys（原 Intrinsic ID）SRAM PUF 在台積電先進製程 0／1 分布不夠亂、需另存金鑰，並稱 Synopsys OTP 與 PUF 都出過問題，Microchip 已改用力旺；屬競爭對手單方說法，信心低至中|
+|[[3529_力旺（櫃）]]|PUF／OTP 安全 IP 競爭|力旺董事 2026-12-17 稱 Synopsys（原 Intrinsic ID）SRAM PUF 在台積電先進製程 0／1 分布不夠亂、需另存金鑰，並稱 Synopsys OTP 與 PUF 都出過問題，Microchip 已改用力旺；屬競爭對手單方說法，信心低至中|
 
 > [!warning] 風險與注意事項
 > - Ansys 併購整合、攤銷與成本協同落地速度影響利潤。
 > - 半導體設計支出若受景氣或出口管制影響，IP 與 EDA 訂單可能延後。
 
 ## 來源
+- [[報告_康和_矽智財PUF市場擴張_20261223]]（2026-12-23）
+- [[research_DataIntelo_PUF市場規模與廠商_2026-12-27]]（2026-12-03）
 - [[活動_Synopsys_FY2026Q3法說_20260826]]（AlphaMemo.ai，2026-08-26）
 
 - [[活動_巨有科技8227_國泰CallMemo_20261203]]（2026-12-03）
@@ -73,7 +76,8 @@ A-->D[IP授權]
 ## 相關頁面
 
 - [[技術_後量子密碼PQC]]
-- [[3529_力旺（市）]]
+- [[時程_2026AI軟體與軍工AIoT催化劑]]
+- [[3529_力旺（櫃）]]
 - [[技術_嵌入式非揮發性記憶體eNVM]] — eFuse／OTP／PUF 技術路線
 - [[分析_20260826_AI軟體與晶片平台法說]]
 - [[分析_力旺PUF原理與SRAMPUF競爭_20261207]] — SRAM PUF（原 Intrinsic ID）與力旺 NeoPUF 路線比較；安全 IP 規模未揭露

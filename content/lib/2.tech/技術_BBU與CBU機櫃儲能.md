@@ -6,7 +6,7 @@ tags:
   - 環節/電源
   - 產業/AI伺服器
 maturity: developing
-updated: 2026-11-13
+updated: 2026-12-30
 aliases:
   - BBU
   - Battery Backup Unit
@@ -171,6 +171,7 @@ GS TAM＝GPU／ASIC 功率需求×架構 attach rate×美元/kW ASP。2030 GPU�
 
 ## 相關頁面
 
+- [[8103_瀚荃（市）]]
 - [[技術_燃氣輪機控制系統]]
 - [[分析_2026-10-19_OCP後AI硬體與PCB設備券商更新]]
 - [[分析_AI資料中心供電與電熱整合]]

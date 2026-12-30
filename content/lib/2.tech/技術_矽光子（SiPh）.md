@@ -6,7 +6,7 @@ tags:
   - 產業/AI伺服器
   - 環節/光電晶片
 maturity: developing
-updated: 2026-11-30
+updated: 2026-12-30
 aliases:
   - 光電同測
   - 自動光纖耦合
@@ -307,6 +307,7 @@ Tower Semiconductor（[[TSEM.US(tower semiconductor)]]）是目前全球最重�
 
 ## 相關頁面
 
+- [[300308.CN(innolight)]]
 - [[分析_CPO電光測試的接觸次數與合格吞吐量_20260416]]
 - [[時程_Notion歷史訪談的2026-2031驗證窗口_20261113]]
 - [[Ayar_Labs（未）]]

@@ -53,7 +53,7 @@ aliases:
 
 **為什麼現在重要**：AI／HPC 晶片的 SRAM 容量從過去數 MB 暴增，修補資料要用 32Kb、64Kb 以上的 OTP 存放，原本晶圓廠內建的 eFuse 面積隨容量線性放大，在先進製程變得不划算。同時，floating-gate 型記憶體在 28nm 以下無法再微縮，MCU 的嵌入式 Flash 需要 RRAM／MRAM 接手。車用 zonal 架構、智慧 PMIC 與 OTA 也拉高了容量、耐寫度與功能安全的要求。這幾股需求讓 eNVM 從「一點點校正位元」變成先進製程與 Chiplet 時代的基礎元件；以 eNVM 為底座的 PUF／信任根則是第二層成長。
 
-本頁以 [[3529_力旺（市）]] 官方 Webinar（2017–2025）為主要來源整理技術原理。eNVM 衍生的硬體安全見 [[分析_力旺PUF原理與SRAMPUF競爭_20261207]]；先進製程平台見 [[2330_台積電（市）]]、成熟／特殊製程見 [[2303_聯電（市）]]。
+本頁以 [[3529_力旺（櫃）]] 官方 Webinar（2017–2025）為主要來源整理技術原理。eNVM 衍生的硬體安全見 [[分析_力旺PUF原理與SRAMPUF競爭_20261207]]；先進製程平台見 [[2330_台積電（市）]]、成熟／特殊製程見 [[2303_聯電（市）]]。
 
 ## 圖解
 
@@ -192,7 +192,7 @@ flowchart LR
 - **低功耗 MTP 與新興記憶體（2017-12）**：力旺引 Grand View Research 稱 2022 年嵌入式 NVM 市場約 4.7 億美元、EEPROM 年複合成長逾 15%；IoT 讓低功耗 MTP 從 RFID 擴到被動式感測器、電池裝置與能量採集裝置。NeoEE 已有逾 30 家客戶、90 項產品採用，用於取代外掛 EEPROM、PMIC 高溫寫入、2.4GHz 裝置配對，在 8 家晶圓廠 0.35µm BCD 至 0.11µm 邏輯製程提供；EcoBit 是給被動 RFID（EPC Class 1 Gen 2）的超低功耗 MTP，首批在華虹 0.11µm。當時 FRAM、RRAM、MRAM 在 40nm 以下開始競爭，40nm RRAM 有兩家以上晶圓廠在開發。（[[video_力旺_低功耗與超低功耗MTP_2017-12-13]]）
 - **Fabless 導入流程（2018-11）**：力旺稱與逾 20 家晶圓廠、10 家 IDM 合作，逾 390 個平台已驗證，服務逾 1,400 家客戶、逾 100 種應用；例如 TSMC 40nm HV 16Kb NeoFuse 已有多家 OLED 驅動 IC 客戶投片，GF 0.13µm BCD Lite 8K×32 NeoMTP（2.5mm²、53ns）通過車用 Grade 1。（[[video_力旺_Fabless矽智財使用指南_2018-11-21]]）
 - **PMIC 與車用起步（2017）**：2017-08 力旺稱 PMIC 市場 2022 年約 350 億美元（2016–2022 年 CAGR 約 8.1%），iPhone 7 與 LG G5 拆解各有 3 顆 PMIC，幾乎每支 iPhone 與 Android 手機都含其 IP；NeoFuse 讓客戶省掉生產流程中的高溫烘烤，NeoMTP 與 [[GFS.US(globalfoundries)]]、[[000660.KR(sk_hynix)]] 合作開發（SK 海力士 0.13µm BCD 512Kb，讀取 40ns）。2017-10 車用場次稱每車半導體含量 2018 年約 610 美元、車用 IC 市場 2019 年 291 億美元；累計出貨逾 1,800 萬片晶圓，0.25／0.18／0.13µm 車用平台已驗證，下一步 16／12nm FinFET；NeoBit（0.18µm BCD）、NeoEE（0.11µm BCD，1.8～5.5V）、NeoFuse（28nm HKMG）均有 150°C 保存 10 年規格，並有一顆 NeoEE 在 0.11µm BCD 驗證 175°C。（[[video_力旺_PMIC用NVM_2017-08-30]]、[[video_力旺_車用強固型eNVM_2017-10-26]]）
-- **USB Type-C、無線充電推動 BCD 製程 MTP（2018–2019）**：USB PD 控制器與無線充電器內建 MCU，需存可程式輸出電壓、線圈異物偵測（FOD）參數與韌體，且 USB-IF 有韌體更新與認證規範，推升 MTP／Flash 與 PUF 需求。電源控制器製程由 0.18／0.13µm BCD 往 90nm、55nm BCD 移動，eNVM 容量由數 Kb 增至數百 Kb。NeoMTP 首顆車用 IP 在 GlobalFoundries 0.13µm BCD Lite 通過 AEC-Q100 Grade 1（以 175°C 測試，Grade 0 開發中）；NeoFlash 已在 GlobalFoundries 0.11／0.18µm、[[2330_台積電（市）]] 與 [[5347_世界先進（市）]] 0.16µm 驗證；在已驗證 NeoFuse 的 BCD 平台加上 NeoPUF 約只需 6 週設計。（[[video_力旺_BCD製程NeoMTP_2018-05-23]]、[[video_力旺_MCU電源控制器eNVM_2019-03-20]]）
+- **USB Type-C、無線充電推動 BCD 製程 MTP（2018–2019）**：USB PD 控制器與無線充電器內建 MCU，需存可程式輸出電壓、線圈異物偵測（FOD）參數與韌體，且 USB-IF 有韌體更新與認證規範，推升 MTP／Flash 與 PUF 需求。電源控制器製程由 0.18／0.13µm BCD 往 90nm、55nm BCD 移動，eNVM 容量由數 Kb 增至數百 Kb。NeoMTP 首顆車用 IP 在 GlobalFoundries 0.13µm BCD Lite 通過 AEC-Q100 Grade 1（以 175°C 測試，Grade 0 開發中）；NeoFlash 已在 GlobalFoundries 0.11／0.18µm、[[2330_台積電（市）]] 與 [[5347_世界先進（櫃）]] 0.16µm 驗證；在已驗證 NeoFuse 的 BCD 平台加上 NeoPUF 約只需 6 週設計。（[[video_力旺_BCD製程NeoMTP_2018-05-23]]、[[video_力旺_MCU電源控制器eNVM_2019-03-20]]）
 - **ASIL-D 認證（2019-09）**：NeoBit AS 系列與 NeoEE AS 系列以「脫離情境的安全元件」（SEooC）開發，2019-09 取得 TÜV Rheinland 的 ISO 26262 ASIL-D 與 IEC 61508 SIL3 認證，交付安全手冊、FMEDA、相依失效分析等文件；NeoMTP 計畫自 4Q19 開始驗證。力旺說明 AEC-Q100 合格與功能安全是兩件事：只過 AEC-Q100 的 IP 在 ISO 26262 下只算 QM 等級。（[[video_力旺_車用NVM的ASIL-D功能安全認證_2019-09-25]]）
 - **指紋感測器（2018-08）**：力旺引 CCID 數據稱指紋 IC 出貨由 2013 年 5,372 萬顆增至 2018 年約 11 億顆，並預期 3D 臉部辨識出現後將見頂，業者轉向智慧門鎖、筆電、身分證／信用卡與車用。指紋 IC 多在 8 吋 0.11～0.35µm 邏輯、混合訊號、HV、CIS 製程，用約 1Kb 低密度 OTP 存感測陣列校正值與 ID；2017 年底全球 17 家指紋 IC 客戶採用力旺 IP，中國客戶最多。趨勢是提高 NVM 密度做全陣列校正，並改用 MTP 在 IC 測試、模組組裝、手機組裝三階段分次校正。（[[video_力旺_指紋感測器Logic_NVM_2018-08-15]]）
 - **DRAM 修補（2019-06）**：DRAM 從 1x／1y nm 持續微縮、晶粒面積維持約 40mm² 而容量增加三倍以上，缺陷對良率的影響放大；力旺以不使用 DRAM 記憶胞的 NeoFuse 取代雷射熔斷的多晶矽／金屬熔絲做修補，25nm DRAM 製程 40Kb 巨集已量產。（[[video_力旺_DRAM製程NVM_IP_2019-06-05]]）
@@ -215,10 +215,10 @@ flowchart LR
 
 | 類型 | 廠商 | 角色 | 觀察點 |
 |---|---|---|---|
-| eNVM／安全 IP | [[3529_力旺（市）]] | NeoBit／NeoFuse／NeoEE／NeoMTP／NeoFlash、RRAM／MRAM 設計服務、PUFsecurity 信任根 | 先進節點 OTP 權利金、SRAM 修復與 PUF 滲透率 |
+| eNVM／安全 IP | [[3529_力旺（櫃）]] | NeoBit／NeoFuse／NeoEE／NeoMTP／NeoFlash、RRAM／MRAM 設計服務、PUFsecurity 信任根 | 先進節點 OTP 權利金、SRAM 修復與 PUF 滲透率 |
 | 晶圓代工（先進） | [[2330_台積電（市）]] | NeoFuse／PUF 驗證平台（N7～N3、N4P、N5A、N2P） | 先進製程投片量決定權利金基數 |
 | 晶圓代工（成熟／特殊） | [[2303_聯電（市）]] | RRAM 40nm／22nm ULP 驗證平台 | 新興記憶體能否從驗證走到量產 |
-| 晶圓代工（BCD／電源） | [[GFS.US(globalfoundries)]]、[[000660.KR(sk_hynix)]]、[[5347_世界先進（市）]] | NeoMTP（GF 0.13µm BCD Lite 車用 Grade 1、SK 海力士 0.13µm BCD 512Kb）、NeoFlash（GF 0.11／0.18µm、世界先進 0.16µm）驗證平台（2017–2019 年資料） | PMIC、USB PD、無線充電往 90／55nm BCD 遷移時的平台覆蓋 |
+| 晶圓代工（BCD／電源） | [[GFS.US(globalfoundries)]]、[[000660.KR(sk_hynix)]]、[[5347_世界先進（櫃）]] | NeoMTP（GF 0.13µm BCD Lite 車用 Grade 1、SK 海力士 0.13µm BCD 512Kb）、NeoFlash（GF 0.11／0.18µm、世界先進 0.16µm）驗證平台（2017–2019 年資料） | PMIC、USB PD、無線充電往 90／55nm BCD 遷移時的平台覆蓋 |
 | 同業／替代 | [[SNPS.US(synopsys)]] | 記憶體 IP、SRAM PUF（Intrinsic ID） | eFuse 與 SRAM PUF 路線的競爭 |
 | CPU 架構生態系 | [[ARM.US(arm)]]、[[6533_晶心科（市）]] | PUFcc 整合對象（Arm TrustZone／CryptoCell、RISC-V 評估板示範） | 信任根是否被寫進公版子系統 |
 
@@ -277,11 +277,11 @@ flowchart LR
 ## 相關頁面
 
 - [[技術_後量子密碼PQC]] — PUF-PQC 信任根的應用面
-- [[3529_力旺（市）]]
+- [[3529_力旺（櫃）]]
 - [[2330_台積電（市）]]
 - [[2303_聯電（市）]]
 - [[6533_晶心科（市）]]
 - [[ARM.US(arm)]]
 - [[GFS.US(globalfoundries)]]
 - [[000660.KR(sk_hynix)]]
-- [[5347_世界先進（市）]]
+- [[5347_世界先進（櫃）]]

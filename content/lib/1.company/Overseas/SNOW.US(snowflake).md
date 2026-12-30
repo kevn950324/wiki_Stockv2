@@ -9,7 +9,7 @@ tags:
   - 環節/雲端資料平台
   - 環節/AI資料治理
   - 產業/資料基礎設施
-updated: 2026-11-13
+updated: 2026-12-26
 aliases:
   - Snowflake
   - SNOW
@@ -19,118 +19,147 @@ related_companies:
   - "[[ORCL.US(oracle)]]"
   - "[[MDB.US(mongodb)]]"
   - "[[DDOG.US(datadog)]]"
+  - "[[MSFT.US(microsoft)]]"
+  - "[[OpenAI（未）]]"
 ---
 
 # SNOW.US(snowflake)
 
 ## 基本資料
 
-Snowflake（SNOW.US）是全球領先的資料雲端平台，以消費型計費（Consumption-based）模式提供資料倉儲、資料工程、資料共享與 AI 應用服務。公司定位從「資料倉儲」轉型為「企業 Agentic AI 控制層」（Enterprise Agentic AI Control Plane），核心戰略在結合資料治理、安全與跨系統整合能力，而非依賴單一模型。
+Snowflake 是跑在公有雲上的資料平台。企業把分散各處的資料搬進來，在上面做資料整理、查詢分析、跨公司資料共享與 AI 應用。它不自建雲，而是架在 AWS、Azure 與 Google Cloud 上。
 
-**FY 結束月份**：1 月（FY1Q27 = 2026 年 2-4 月）
+收費以用量為主：客戶用多少運算資源（以 credits 計點，運算叢集稱為 warehouse）就付多少。有些客戶先簽容量合約並預付，有些按月用多少付多少。因此客戶的實際使用量，比簽了多少約更能反映生意好壞。
 
----
+2026 年起公司把定位從資料倉儲改為「企業代理型 AI 的控制層」：AI 代理（能自己接任務、查資料、呼叫工具的軟體）要在企業裡做事，得經過一個管得住資料與權限的地方，Snowflake 想當這一層。
+
+規模上，F1Q27（公司財年 1 月結束，此季約為 2026 年 2–4 月）總客戶 13,912 家，過去十二個月貢獻超過 100 萬美元的客戶 779 家、超過 1,000 萬美元的 64 家；產品營收 13.34 億美元、年增 34%，比前一季加速 4 個百分點（[[報告_凱基投顧_美國軟體產業_ORCL_SNOW_MDB_20260611]]）。
+
+匿名專家估計收入約一半來自資料工程與 ETL（把各系統資料抽出、轉換、載入倉儲），分析查詢不到三分之一，平台功能 15% 以下，原生應用與資料共享為個位數，AI 與機器學習仍很小。這不是公司揭露的分部數字，僅供理解輪廓（[[memo_Notion_AceCamp_Snowflake_CoCo使用到付費轉換_70567677_20260930]]，信心低）。
 
 ## 核心技術／競爭優勢
 
-- **Cortex Code（CoCo）**：general-purpose coding agent，可直接建立 applications、pipelines、agents 與 workflows；支援 Amazon Glue、Airflow、DBT Cloud、Databricks；7,100+ 帳戶（F1Q27），為公司史上導入最快新產品
-- **Snowflake Intelligence**：AI 賦能 BI 產品，使用帳戶 QoQ 翻倍（F1Q27）
-- **統一 AI 基礎設施**：AI products、Snowflake Intelligence、CoCo 底層共用同一套 model garden + runtime + memory + agent harness infrastructure
-- **企業治理護城河**：RBAC、row-level security、replication、identity/governance infrastructure；非 AI labs 短期可複製
-- **Natoma 收購**：將 enterprise MCP（Model Context Protocol）導入 Snowflake，讓 agent actions 在 governed environment 下執行跨 SaaS 操作（email、calendar、Slack、JIRA）
+**1. 治理能力需要長時間累積。** 公司主張競爭力不在某個模型，而在「資料＋治理＋安全＋跨系統整合」：依角色控管權限（RBAC）、限制某人只能看到某些列（row-level security）、跨區複寫與身分管理。AI 代理一旦能自動動資料，這些控管就是上線前提，管理層認為模型公司短期內複製不了。
 
----
+**2. 掌握企業的資料脈絡。** 平台上累積了欄位定義、使用紀錄與業務脈絡，管理層認為可提高 AI 代理的回答正確率，也能利用查詢最佳化與平台活動訊號改善輸出。
 
-## EPS 記錄
+**3. AI 產品共用同一套底層。** CoCo、Snowflake Intelligence 與其他 AI 功能共用模型庫、執行環境、記憶與代理框架，之後推出新的代理應用不必重建。
 
-### 近期季報
+**4. AI 同時拉動核心平台用量。** 代理幫客戶更快完成系統搬遷與開發，搬進來的資料越多，可跑的工作越多。公司舉例，部分大型 Teradata（老牌資料倉儲）搬遷案從兩年縮短到一至兩季。
 
-| 期間 | 產品營收（$M）| YoY | NRR | OP Margin |
-|------|--------------|-----|-----|-----------|
-| F1Q27（2026-02~04）| 1,334 | **+34%**（加速 4ppts）| 126% | 11.9% |
-| F4Q26（2025-11~26-01）| 1,226 | +30% | 125% | — |
+以上皆為公司於財報會議的說法（[[報告_凱基投顧_美國軟體產業_ORCL_SNOW_MDB_20260611]]）。
 
-### FY27 展望（公司上修）
+## 產品與應用
 
-| 項目 | 新指引 | 舊指引 | YoY |
-|------|--------|--------|-----|
-| 產品營收 | $5,840M | $5,660M | **+31%**（原 27%）|
-| OP Margin | 13.5% | 12.5% | +3.0ppts |
+### 核心資料平台
 
-### 關鍵 KPI（F1Q27）
+資料倉儲、資料工程與資料共享，仍是收入主體。淨收入留存率（NRR，既有客戶一年後的花費除以一年前）F1Q27 為 126%，代表老客戶整體多花約四分之一；當季部署到正式環境的專案數年增 114%。公司另在 F1Q27 前後併入可觀測性（監看系統運作狀態）業者 Observe。
 
-| 指標 | 數值 | QoQ | YoY |
-|------|------|-----|-----|
-| 總客戶數 | 13,912 | — | +38% |
-| TTM >$1M 客戶 | 779 | +46 家 | +29% |
-| RPO | $9.21bn | -6% | +37% |
-| cRPO | $4.61bn | +2% | +37% |
-| AI 功能使用帳戶 | 13,600 | 上季 9,100 | — |
-| CoCo 帳戶 | 7,100+ | 上季 4,400 | — |
+匿名專家稱公司未來一年會加強即時場景，包括即時分析、混合交易與分析，以及 AI 推論的資料供應（信心中低）。
 
----
+### Cortex Code（CoCo）
 
-## 目標價與評等
+通用型寫程式代理，可用對話建立應用程式、資料管線、代理與工作流程，也支援 AWS Glue、Airflow、dbt Cloud 與 Databricks 等外部工具。
 
-| 來源 | 日期 | 評等 | 目標價 | 備註 |
-|------|------|------|--------|------|
-| 凱基投顧 | 2026-06-11 | 正向看待（未給 TP）| — | 資料治理 + AI 賦能 BI；Agentic AI 控制層定位 |
+- 使用帳戶 F1Q27 超過 7,100 家，前一季 4,400 家，管理層稱它與 Snowflake Intelligence 是公司史上導入最快的新產品，也是上修全年成長的最大因素。
+- Snowflake 內部支援團隊導入後，案件解決時間改善 25% 以上，雲端部署工程工單處理時間下降 40%（公司自述，[[報告_凱基投顧_美國軟體產業_ORCL_SNOW_MDB_20260611]]）。
 
----
+### Snowflake Intelligence 與 Cowork
 
-## 時間軸
+讓業務人員用自然語言查資料、做報表的 AI 分析產品，F1Q27 使用帳戶較前季翻倍；全部 AI 功能的使用帳戶由 9,100 增至 13,600（[[報告_凱基投顧_美國軟體產業_ORCL_SNOW_MDB_20260611]]）。
 
-| 時間 | 事件 | 重要性 | 備註 |
-|------|------|--------|------|
-| 2026-04 | F1Q27 財報：產品營收 YoY +34%（加速 4ppts），創單季淨增紀錄 | ⭐⭐⭐⭐ | FY27 指引上修至 31% |
-| 2026-04 | CoCo 帳戶 7,100+ 家，為公司史上最快導入新產品 | ⭐⭐⭐⭐ | FY27 指引上修最大驅動因子 |
-| 2026-04 | AWS 未來五年 $6bn 合作協議（規模較 FY23 倍增）| ⭐⭐⭐ | 加大 GTM 與 AI collaboration |
-| 2026-04 | 收購 Natoma（enterprise MCP）| ⭐⭐⭐ | AI governance 控制能力延伸 |
-| 進行中 | Snowflake Summit：展示 out-of-box AI 結果領先其他 agent 平台 | ⭐⭐ | — |
+匿名專家（[[memo_Notion_AceCamp_Snowflake_CoCo使用到付費轉換_70567677_20260930]]）比較 Snowflake 的 Cowork 與 Databricks 的 Genie One：依賴儀表板與商業分析、資料已在 Snowflake 的客戶傾向 Cowork；偏重資料工程、機器學習與程式開發者傾向 Databricks。該紀要的產品名稱與版本未經查證。
 
----
+### Natoma 與成本控管
 
-## 主要風險
+公司宣布收購 Natoma，引進企業版 MCP（讓 AI 模型呼叫外部工具的通用協定），讓代理在受控環境下操作電子郵件、行事曆、Slack 與 JIRA。代理型工作的費用不易預估，公司也將推出帳戶、代理與使用者層級的 token（模型計費單位）上限（[[報告_凱基投顧_美國軟體產業_ORCL_SNOW_MDB_20260611]]）。
 
-> [!warning]
-> - **Observe 收購整合**：FY27 operating margin 與 FCF margin 各帶來約 150bps 逆風
-> - **消費型計費波動**：AI workloads 費用不可預測，需推出 token cap 等 cost governance 機制
-> - **競爭**：Databricks（私有化）、Redshift（AWS）、BigQuery（GCP）持續競爭核心資料平台
+### 從「有人用」到「有收入」
 
----
+CoCo 帳戶數不能直接換算成收入。匿名專家指出（[[memo_Notion_AceCamp_Snowflake_CoCo使用到付費轉換_70567677_20260930]]，信心中低）：
 
-## 2026-09-30 CoCo活動、RPO與付費消費
+- 首次使用的帳戶可能只在測試；舊的概念驗證客戶轉為正式上線，反而不會算成新的首次使用。
+- 客戶上正式環境仍保守。
+- 自然語言提問不如手寫 SQL 精準，常需追問重跑，查詢、token 與 warehouse 用量因而增加。這能帶來收入，但若只是反覆重試，也會傷害客戶感受。
 
-[[memo_Notion_AceCamp_Snowflake_CoCo使用到付費轉換_70567677_20260930]]指出首次activity帳戶可能仍在測試，舊POC轉production未必算首次活動；RPO又受capacity簽約與on-demand模式影響。因此需結合產品收入、付費consumption、production轉換及續約擴張，不能單憑活動數或RPO增速推估需求。
-
-來源稱自然語言查詢可能因追問／重試增加query及warehouse消耗，屬expert thesis／中低信心，沒有新增收入量化。每成功任務成本與客戶留存仍重要；不將低效率重試視為永續收入。文章CoCo／Cowork／MCT名稱與7月底GA說法需核對版本，與既有F1Q27帳戶資訊分開保留；ETL／Analytics比例不是官方分部披露。詳見[[分析_Snowflake活動到消費收入的轉換驗證_20260930]]。
-
-## 供應鏈位置與相關公司
-
-| 公司 | 關係 | 來源及邊界 |
-|---|---|---|
-| [[AMZN.US(amazon)]] | 雲端部署平台，同時以Redshift競爭 | 9-30匿名紀要描述AWS部署客群；未提供實際份額 |
-| [[GOOGL.US(alphabet)]] | GCP部署平台與BigQuery競品 | 同紀要未能量化BigQuery搶占Snowflake份額；Google Cloud成長不等於BigQuery收入 |
+同一來源認為 RPO（已簽約未認列金額）增速放緩多與簽約節奏有關，因為按需付費客戶的消費未必包含在內，不能單憑這點判斷需求惡化。這是單一專家的看法，後續仍應看正式上線比例、付費用量與續約擴張。詳見 [[分析_Snowflake活動到消費收入的轉換驗證_20260930]]。
 
 ## 圖片 / 架構圖
 
 ```mermaid
 flowchart LR
-    A[首次活動或POC] --> B[生產工作流]
-    B --> C[付費credits與warehouse消費]
-    C --> D[續約與擴張]
-    E[成功率與重試成本] --> B
-    E --> D
+    C["AWS、Azure、Google Cloud"] --> S["Snowflake<br/>儲存、運算、治理"]
+    D["企業各系統資料<br/>SAP 等"] --> S
+    M["外部模型<br/>OpenAI 等"] --> S
+    S --> A["CoCo、Intelligence／Cowork"]
+    S --> P["資料工程、分析、共享"]
+    A --> T["MCP 呼叫<br/>郵件、Slack、JIRA"]
+    A --> P
 ```
 
-*圖：依9-30匿名紀要整理的商業驗證順序，非公司公布的實測轉換率。*
+*圖：Snowflake 的上下游位置。AI 代理產生的工作最後仍回到平台上消耗運算資源。*
+
+## 供應鏈位置
+
+**上游：雲端業者既是供應商也是對手。** Snowflake 與 AWS 簽下五年 60 億美元的新協議，由 Snowflake 承諾在 AWS 上投入這筆支出，規模較 FY23 合約倍增；AWS 則加碼聯合銷售與 AI 合作。Snowflake 透過 AWS Marketplace 的累計銷售超過 70 億美元（[[報告_凱基投顧_美國軟體產業_ORCL_SNOW_MDB_20260611]]）。匿名專家稱多數客戶部署在 Azure 或 AWS，在 Google Cloud 的很少。
+
+**夥伴：**
+
+- 與 [[OpenAI（未）]] 擴大合作，規模 2 億美元（[[報告_凱基投顧_美國軟體產業_ORCL_SNOW_MDB_20260611]]）。
+- 與 SAP 的聯合功能正式上線，強化企業營運資料的整合（[[報告_凱基投顧_美國軟體產業_ORCL_SNOW_MDB_20260611]]）。
+- [[ORCL.US(oracle)]] 把 Snowflake 的資料雲以原生第一方服務導入其雲端 OCI（[[活動_OracleORCL_國泰CallMemo_20261215]]）。
+
+**下游：需求看企業上雲與 AI 上線速度。** 管理層認為 AI 正促使企業把工作搬到雲端與 Snowflake，以取得可治理、可稽核、可供 AI 使用的資料底座。UBS 看到 [[DDOG.US(datadog)]] 的傳統企業客戶成長加速時，也視為對 Snowflake 與 MongoDB 有利的訊號（[[報告_UBS_DDOG_4Q25業績_20260210]]）。
+
+**競爭：**
+
+- **Databricks**（未上市）：最直接的對手，強項在資料工程與機器學習。
+- **雲端自家資料庫**：AWS Redshift、Google BigQuery。匿名專家稱 BigQuery 有壓力但尚無可量化的份額流失，也有客戶從 BigQuery 轉回 Snowflake。
+- **Oracle、MongoDB**：在企業 AI 資料層與代理控制層的定位上重疊（本頁依各公司定位歸納）。
+
+本庫目前沒有對應企業軟體的供應鏈頁。相關技術見 [[技術_大模型推理經濟學]]。
+
+## 相關公司
+
+| 公司 | 關係 | 說明 |
+|------|------|------|
+| [[AMZN.US(amazon)]] | 雲端平台／通路／競爭 | Snowflake 五年投入 60 億美元；Redshift 為競品 |
+| [[MSFT.US(microsoft)]] | 雲端平台 | Azure 為主要部署環境之一（專家說法） |
+| [[GOOGL.US(alphabet)]] | 雲端平台／競爭 | 部署在 Google Cloud 的客戶少；BigQuery 為競品 |
+| [[OpenAI（未）]] | 模型合作夥伴 | 合作規模 2 億美元 |
+| [[ORCL.US(oracle)]] | 夥伴／競爭 | 資料雲進駐 OCI，資料平台又彼此競爭 |
+| [[MDB.US(mongodb)]] | 相鄰／競爭 | 同樣爭取企業 AI 資料層 |
+| [[DDOG.US(datadog)]] | 相鄰的資料平台 | 同為按用量收費，需求常同向；非已確認的供應關係 |
+
+## 時間軸
+
+| 時間 | 事件 | 為什麼重要 |
+|------|------|------------|
+| F1Q27（2026-02～04） | CoCo 帳戶超過 7,100 家 | AI 產品開始實際貢獻收入 |
+| F1Q27 財報揭露（2026 年中） | AWS 五年協議、收購 Natoma、擴大 OpenAI 合作 | 補上通路、模型與代理控管 |
+| 2026 年 7 月底 | CoCo 正式上市（匿名專家說法） | 之後看測試能否轉正式用量 |
+| 2026 年 12 月 | Oracle 紀錄列出 Snowflake 原生進駐 OCI | 可觸及的雲端環境增加 |
+| FY27 | Observe 預估貢獻約 1 個百分點的產品營收成長 | 併購帶來的部分要與本業分開看 |
+
+## 風險與注意事項
+
+> [!warning] 風險
+> - **用量波動**：客戶可隨時最佳化或縮減用量；AI 代理費用難預估，可能使企業設上限或延後上線。
+> - **活動不等於付費**：帳戶數與查詢量增加，若停在測試或重試階段，收入不會同步。
+> - **雲端業者兼對手**：部署、通路與競品來自同一批公司。
+> - **併購整合**：Observe 使 FY27 營業利益率與自由現金流率各少約 150 個基點（1.5 個百分點）。
+> - **模型公司切入**：公司認為治理能力難複製，但這是管理層觀點。
+
+> [!warning] 資訊衝突（未裁定）
+> - **RPO 年增率**：同一份凱基報告內文寫 38%（RPO 92.1 億美元），表格寫 37%。
 
 ## 來源
 
-- [[memo_Notion_AceCamp_Snowflake_CoCo使用到付費轉換_70567677_20260930]] — 2026-09-30日期欄，匿名專家，產品與內部使用說法未外部查證。
-
-- [[報告_凱基投顧_美國軟體產業_ORCL_SNOW_MDB_20260611]]（凱基，2026-06-11；F1Q27 財報 + FY27 展望）
+- [[活動_OracleORCL_國泰CallMemo_20261215]]（2026-12-15）
+- [[memo_Notion_AceCamp_Snowflake_CoCo使用到付費轉換_70567677_20260930]]（2026-09-30）
+- [[報告_凱基投顧_美國軟體產業_ORCL_SNOW_MDB_20260611]]（2026-06-11）
+- [[報告_UBS_DDOG_4Q25業績_20260210]]（2026-02-10）
 
 ## 相關頁面
 
-- [[WDAY.US(workday)]]（AI Agent 普及同受惠，國泰 2026-11-25）
+- [[WDAY.US(workday)]]

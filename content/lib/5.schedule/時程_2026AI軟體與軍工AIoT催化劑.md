@@ -16,7 +16,7 @@ tags:
   - 公司/數聯資安
   - 公司/中華資安
   - 公司/Cisco
-updated: 2026-12-24
+updated: 2026-12-27
 ---
 
 # 時程_2026AI軟體與軍工AIoT催化劑
@@ -67,14 +67,16 @@ updated: 2026-12-24
 | 2026-12-03 | Cloudflare 全面 PQC 遷移目標由 2029 年提前至 2027 年，並延伸至供應商；德國 BSI 同步呼籲加速 | [[NET.US(cloudflare)]] | 政策／標準 | ⭐⭐⭐ | [[報告_GFHK_資安產業_20261208]]，fact／中高 |
 | 2027-02 | Microsoft 預計從 Windows 移除 ECC P256 加密之根憑證 | [[MSFT.US(microsoft)]]、[[NET.US(cloudflare)]]、[[ZS.US(zscaler)]]、[[FTNT.US(fortinet)]]、[[PANW.US(palo alto networks)]] | 政策／憑證 | ⭐⭐⭐ | [[活動_統一投顧_資安產業PQC遷移_20261216]]，券商轉述／中 |
 | 2027-03 前 | Google Chrome 與 Microsoft Edge 對使用 ECC P256 CA 金鑰之網站跳出警告 | [[GOOGL.US(alphabet)]]、[[MSFT.US(microsoft)]]、[[NET.US(cloudflare)]]、[[FTNT.US(fortinet)]]、[[PANW.US(palo alto networks)]] | 政策／憑證 | ⭐⭐⭐ | [[活動_統一投顧_資安產業PQC遷移_20261216]]，券商轉述／中 |
-| 2027 | Cloudflare 完成全面 PQC 遷移目標年；GFHK 預期帶動防火牆、ADC、HSM 汰換與 CPU／FPGA／安全 NOR 需求 | [[NET.US(cloudflare)]]、[[INTC.US(intel)]]、[[FTNT.US(fortinet)]]、[[IBM.US(ibm)]]、[[LSCC.US(lattice semiconductor)]]、[[SILC.US(silicom)]]、[[QUIK.US(quicklogic)]]、[[3529_力旺（市）]]、[[6533_晶心科（市）]]、[[2344_華邦電子（市）]] | 法規／汰換 | ⭐⭐⭐ | [[報告_GFHK_資安產業_20261208]]，thesis／中 |
+| 2027（OpenAI、Anthropic 為 1H27；AWS 為 2027-03） | Microsoft 等大廠自訂 PQC 遷移目標年；Microsoft 於 2026-12-18 由 2029 年提前，AWS 僅限公開端點金鑰交換 | [[MSFT.US(microsoft)]]、[[Anthropic（未）]]、[[3529_力旺（櫃）]] | 政策／標準 | ⭐⭐⭐ | [[報告_康和_矽智財PUF市場擴張_20261223]]，券商整理／中 |
+| 2027 | Cloudflare 完成全面 PQC 遷移目標年；GFHK 預期帶動防火牆、ADC、HSM 汰換與 CPU／FPGA／安全 NOR 需求 | [[NET.US(cloudflare)]]、[[INTC.US(intel)]]、[[FTNT.US(fortinet)]]、[[IBM.US(ibm)]]、[[LSCC.US(lattice semiconductor)]]、[[SILC.US(silicom)]]、[[QUIK.US(quicklogic)]]、[[3529_力旺（櫃）]]、[[6533_晶心科（市）]]、[[2344_華邦電子（市）]] | 法規／汰換 | ⭐⭐⭐ | [[報告_GFHK_資安產業_20261208]]，thesis／中 |
 | 2026-12 | 中華資安啟動 PQC POC | [[7765_中華資安（市）]] | 驗證 | ⭐ | 同上，公司說法／中；尚無法遵驅動力 |
 | 2026-12 | F5 BIG-IP 舊款 iSeries 達軟體支援終止（EoSS），推動遷移至 rSeries／VELOS 承載混合 PQC | — | 換機／EOL | ⭐⭐ | [[research_PQC硬體設備與CNSA2.0合規全景_2026-12-24]]，fact／高 |
 | 2027-01-01 | NSA CNSA 2.0 生效：美國國安系統（NSS）新採購設備須強制具備硬體 PQC 能力 | [[CSCO.US(cisco)]]、[[FTNT.US(fortinet)]]、[[PANW.US(palo alto networks)]]、[[IFX.DE(infineon)]]、[[MCHP.US(microchip)]] | 法規／採購 | ⭐⭐⭐ | [[research_PQC硬體設備與CNSA2.0合規全景_2026-12-24]]，fact／高 |
 | 2027Q1 | 中華資安推出 PQC WAF | [[7765_中華資安（市）]] | 新產品 | ⭐⭐ | 同上，公司說法／中；營收貢獻時點未定 |
 | 2H27（FY28，預估） | Cisco 園區網／路由器 PQC 硬體訂單較顯著爆發（經 2–3 季 POC 測試與年中財年結算後） | [[CSCO.US(cisco)]] | 放量／訂單 | ⭐⭐⭐ | [[memo_專家訪談_Cisco_PQC與園區網換機_20261224]]，estimate／中低；FY27 相關整機估約 4.3 億美元 |
-| 2027 | 美國要求政府新採購資通設備符合 PQC；商務部 PQC 試點年底前完成 | [[2344_華邦電子（市）]]、[[3529_力旺（市）]] | 法規／採購 | ⭐⭐ | 同上，fact／中 |
+| 2027 | 美國要求政府新採購資通設備符合 PQC；商務部 PQC 試點年底前完成 | [[2344_華邦電子（市）]]、[[3529_力旺（櫃）]] | 法規／採購 | ⭐⭐ | 同上，fact／中 |
 | 2027 | 日本供應鏈資安法規上路、歐盟 CRA 適用，帶動網安硬體 SBOM 與漏洞防禦需求 | [[6416_瑞祺電通（市）]] | 法規 | ⭐⭐ | [[活動_瑞祺電通6416_3Q26法說Notion紀要_20261127]]，公司說法／中 |
+| 2027-12-11 | 歐盟 Cyber Resilience Act 主要義務適用（通報義務已於 2026-09-11 開始），推升連網產品的裝置身分與金鑰保護需求 | [[3529_力旺（櫃）]]、[[SNPS.US(synopsys)]] | 法規 | ⭐⭐ | [[research_DataIntelo_PUF市場規模與廠商_2026-12-27]]，二手來源／中 |
 | 2028 | 台股 PQC 軟體（金鑰、憑證、HSM）營收較可能兌現 | [[7765_中華資安（市）]] | 營收 | ⭐⭐ | 研究筆記 thesis／中 |
 | 2030-12-31／2031-12-31 | CNSA 2.0 淘汰不支援舊設備／全面強制啟用 PQC；EO 14412 聯邦高價值系統金鑰建立／數位簽章改用 PQC | [[CSCO.US(cisco)]]、[[PANW.US(palo alto networks)]]、[[FTNT.US(fortinet)]]、[[CRWD.US(crowdstrike)]] | 法規期限 | ⭐⭐⭐ | [[research_PQC硬體設備與CNSA2.0合規全景_2026-12-24]]、[[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]，fact／高 |
 
@@ -117,6 +119,8 @@ gantt
 
 ## 來源
 
+- [[報告_康和_矽智財PUF市場擴張_20261223]] — 康和投顧，2026-12-23；科技大廠 PQC 遷移目標年。
+- [[research_DataIntelo_PUF市場規模與廠商_2026-12-27]] — DataIntelo 公開介紹頁，2026-12-03 更新；歐盟 CRA 適用日期。
 - [[memo_專家訪談_Cisco_PQC與園區網換機_20261224]] — 匿名產業專家訪談，2026-12-24；Cisco PQC 換機週期、2–3 季 POC 與 FY28 放量節奏。
 - [[research_PQC硬體設備與CNSA2.0合規全景_2026-12-24]] — Web Research，2026-12-24；NSA CNSA 2.0 硬體合規節點與 F5 iSeries EoSS。
 - [[報告_Barclays_Zscaler_CRO交接_20260924]] — Barclays，2026-09-24。

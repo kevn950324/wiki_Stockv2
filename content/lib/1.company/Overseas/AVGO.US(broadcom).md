@@ -14,7 +14,7 @@ tags:
   - 供應鏈/AI伺服器PCB
   - 環節/AI晶片設計
   - 產業/AI伺服器
-updated: 2026-12-23
+updated: 2026-12-30
 aliases:
   - Broadcom
   - 博通
@@ -36,6 +36,7 @@ related_companies:
   - "[[6239_力成（市）]]"
   - "[[8046_南電（市）]]"
   - "[[MRVL.US(marvell)]]"
+  - "[[SPCX.US(spacex)]]"
 image_status: "已有來源圖"
 ---
 
@@ -49,7 +50,7 @@ FY26（截至 2026 年 10 月底）營收 1,065 億美元，半導體占約七�
 
 它在 AI 供應鏈的位置與 NVIDIA 相反。NVIDIA 賣自己定義的通用 GPU 與整套系統；Broadcom 不推自有加速器，而是**把客戶的架構變成可量產的晶片，並供應串接它們的網路**。公司稱美國五家前沿模型業者都與它合作。
 
-客戶目前仍集中在 Google TPU。Aletheia 估 TPU 占其 ASIC 業務 80–90%，若 OpenAI 專案順利，2028 年可降到約一半（[[報告_Aletheia_2027AI加速器關鍵變化_20261001]]，estimate）。整體 AI ASIC 市占，中信估約 60–70%（[[報告_中信_ASIC產業近況_20261021]]）。
+客戶目前仍集中在 Google TPU。Aletheia 估 TPU 占其 ASIC 業務 80–90%，若 OpenAI 專案順利，2028 年可降到約一半（[[報告_Aletheia_2027AI加速器關鍵變化_20261001]]，estimate）。瑞穗的估計方向相同：Google 自用占 Broadcom AI 營收由 2026 年約 45% 降到 2028 年約 22%，OpenAI 由約 4% 升到約 22%，Anthropic 則約占三成（[[報告_Mizuho_ASIC路線圖_20261223]]，estimate；占比由其分項換算）。整體 AI ASIC 市占，中信估約 60–70%（[[報告_中信_ASIC產業近況_20261021]]）。
 
 ## 核心技術／競爭優勢
 
@@ -82,6 +83,8 @@ FY26（截至 2026 年 10 月底）營收 1,065 億美元，半導體占約七�
 
 Meta 的進度存在變數。JPMorgan 以預測偏弱、部分專案延後為由，估 2028 年 MTIA 只有約 90 萬顆（[[報告_JPM_台積電2330_CoWoS與先進封裝_20261218]]，estimate）。Anthropic 另有自己的 ASIC 專案，JPMorgan 稱由 Broadcom 主導、採用三星 SF2 製程，但第一代預期量不大。
 
+**名單外的新客戶。** 瑞穗把 Apple 列為第六個主要客戶（代號 Baltra，3 奈米），但預期初期部署有限；Oracle、xAI 與 Arm 是可能的後續客戶（[[報告_Mizuho_ASIC路線圖_20261223]]，estimate）。SpaceX 也傳出正與 Broadcom 開發 AI 晶片，計畫最早 2028 年中生產，但設計可能到 2029 年才能送廠製造（Reuters 報導，轉引自 [[報告_PEquityResearch_AI科技產業傳聞彙整_20261216]]，傳聞／信心低）。
+
 ### Google TPU：從獨家變成分工
 
 Google 刻意引進第二供應商，以降低成本。v8 世代由兩家分工，v9 由聯發科拿下，v10 是下一個決勝點。
@@ -109,6 +112,8 @@ Google 刻意引進第二供應商，以降低成本。v8 世代由兩家分工�
 - **Scale-up（機櫃之內）**：這裡過去是 NVIDIA NVLink 的地盤，且以銅線為主。Broadcom 用低延遲的 Tomahawk Ultra 切入，TU2、TU3 在 2027 年逐步部署，公司預期 2H27 中段起貢獻。
 
 下一代 200T 的 Tomahawk 7 已設計定案，公司預計 2027 年底推出。
+
+現行 Tomahawk 6 的產能，J.P. Morgan 稱已售罄到 2027 年底；新加坡的自有載板廠正在放量，有助緩解供應限制（[[memo_閱讀筆記_JPM_博通財報前瞻_20261204]]，estimate，信心中）。
 
 AMD Helios 是另一個意外收穫。AMD 的 SerDes 較弱，機櫃背板約 85% 的連線需要重整訊號，SemiAnalysis 估每櫃需要逾 550 顆 Broadcom 重定時器（retimer）。
 
@@ -150,7 +155,7 @@ flowchart LR
 Broadcom 是無晶圓廠公司，但為了避免被關鍵零件卡住，正在新加坡把部分產能抓在手上：
 
 - **ABF 載板**：與日本凸版（Toppan）合資的 AST，Morgan Stanley 指第一期目標 2026 年底前投產。公司表示自 FY27 起可緩解載板瓶頸。Morgan Stanley 認為目的在確保供給，對欣興、南電的既有份額影響有限（[[報告_MorganStanley_ABF載板_20260906]]）。
-- **先進封裝**：與力成合資，投資約 56.6 億美元，Broadcom 持股 70%、力成 30%。已開始建廠，最快 2028 年小量產出，也可能到 2029 年（[[活動_力成6239_國泰CallMemo_20261203]]）。
+- **先進封裝**：與力成合資，投資約 56.6 億美元，Broadcom 持股 70%、力成 30%。已開始建廠，最快 2028 年小量產出，也可能到 2029 年（[[活動_力成6239_國泰CallMemo_20261203]]）。瑞穗稱 Broadcom 的自有封裝能力涵蓋 CoWoS 與 310×310mm 面板級封裝，並視為其他設計商難以複製的門檻（[[報告_Mizuho_ASIC路線圖_20261223]]，券商說法）。
 - **光元件**：擴充美國與新加坡的 EML、CW 雷射、VCSEL 與磷化銦產能。
 
 JPMorgan 估 Broadcom 的 CoWoS（台積電先進封裝）用量由 2026 年 25 萬片增到 2027 年 43.2 萬片、2028 年 64 萬片，並逐步轉向可做更大尺寸的 CoWoS-L（estimate）。
@@ -176,6 +181,7 @@ JPMorgan 估 Broadcom 的 CoWoS（台積電先進封裝）用量由 2026 年 25 
 | [[Anthropic（未）]] | XPU 客戶 | 採用 TPU 機櫃；另有自有 ASIC 專案 |
 | [[OpenAI（未）]] | XPU 客戶 | 共同開發 Jalapeño 與下一代推論晶片 |
 | [[META.US(meta)]] | XPU 客戶／標準夥伴 | MTIA；共同制定 OCI 200G |
+| [[SPCX.US(spacex)]] | 傳聞中的 XPU 客戶 | Reuters 報導正合作開發 AI 晶片，公司未證實 |
 | [[AMD.US(amd)]] | 交換器客戶／標準夥伴 | Helios 採用 Tomahawk 6 與重定時器；也可能競逐 TPU 設計 |
 | [[ANET.US(arista)]] | 交換器客戶 | 品牌交換器採用 Tomahawk、Jericho |
 | [[2330_台積電（市）]] | 晶圓代工 | 逾 90% 晶圓與主要 CoWoS 來源 |
@@ -214,13 +220,24 @@ JPMorgan 估 Broadcom 的 CoWoS（台積電先進封裝）用量由 2026 年 25 
 > - **毛利率下滑**：XPU 含有大量轉手的 HBM，占比越高毛利率越低，FY1Q27 預估由前一季約 73% 降到 71%；公司靠費用控管維持營業利益率。
 
 > [!warning] 資訊衝突（未裁定）
+> - **TPU v8i Max 與 v10 時點**：廣發列 v8i Max 為 1Q28、v10 為 1Q29；J.P. Morgan 則看 v8i Max 2027 年中放量、v10 於 2028 年中量產（[[memo_閱讀筆記_JPM_博通財報前瞻_20261204]]），差約三個季度。
+> - **Meta MTIA 動能**：J.P. Morgan 稱未來 18–24 個月放量三代；Barclays 12 月訪查亞洲供應鏈，認為 Meta 自研晶片目前動能很少（[[memo_閱讀筆記_Barclays_亞洲供應鏈訪查_20261221]]）。
 > - **OpenAI 2027 年數量**：公司口徑為約 1.3GW；廣發估約 150 萬顆；富邦調查稱需求已由 100 萬顆上修到 300 萬顆（[[報告_富邦_北京上海路演ASIC_20261019]]）。
+> - **TPU v9 是否仍有 Broadcom**：廣發列聯發科獨家；瑞穗稱 v9 會有兩個版本，Broadcom 版採台積電 CoWoS-L、聯發科版採 Intel EMIB-T（[[報告_Mizuho_ASIC路線圖_20261223]]）。
 > - **Merope 規格**：廣發稱 16 顆 N2P 運算核心、採 CoWoS-L；Aletheia 同為 16 顆，但稱採 Intel EMIB-T；JPMorgan 稱 8 顆 N2 運算晶粒，搭配堆疊 SRAM 與 CoWoS-L。
 > - **Anthropic 自有 ASIC**：富邦稱 2027 年中設計定案、2H28 量產；JPMorgan 則預期第一代沒有顯著量。兩者都未經公司證實。
 > - **代號混用**：中信報告把 Sunfish 標為 v8t、Zebrafish 標為 v8i，與廣發的路線圖相反；本頁採廣發版本。
 
 ## 來源
 
+- [[memo_閱讀筆記_JPM_Anthropic首次覆蓋_20261214]]（2026-12-14）
+- [[memo_閱讀筆記_PEquityResearch_OpenAI採用TPU與ASIC轉移專家訪談_20261224]]（2026-12-24）
+- [[memo_閱讀筆記_Citi_Anthropic首次覆蓋_20261222]]（2026-12-22）
+- [[memo_閱讀筆記_PEquityResearch_EML與NPO需求專家訪談_20261218]]（2026-12-18）
+- [[memo_閱讀筆記_JPM_博通財報前瞻_20261204]]（2026-12-04）
+- [[報告_Mizuho_ASIC路線圖_20261223]]（2026-12-23）
+- [[報告_PEquityResearch_AI科技產業傳聞彙整_20261216]]（2026-12-16）
+- [[報告_UBS_美國半導體SemiBytes_20261227]]（2026-12-27）
 - [[報告_亞東_2027Q1展望_ASIC與IP產業_20261222]]（2026-12-22）
 - [[報告_JPM_台積電2330_CoWoS與先進封裝_20261218]]（2026-12-18）
 - [[活動_光環3234_法說彙整_20261217]]（2026-12-17）
@@ -308,6 +325,14 @@ JPMorgan 估 Broadcom 的 CoWoS（台積電先進封裝）用量由 2026 年 25 
 - [[memo_CPO無源器件_ELS_FAU_Shuffle專家觀點_日期不詳]]（原日期未標）
 - [[memo_Notion_AceCamp_TPU卸載架構與COT分工_70562075_日期待確認]]（原日期未標）
 
+- [[報告_中信_AI資本循環評析_20261223]]（2026-12-23）
+
+- [[memo_Notion_AceCamp_北美算力調研_微軟採購與TPU出貨及ScaleUp互連_70570456_20261221]]（2026-12-21）
+
+- [[memo_Notion_AceCamp_CoWoS與SiC散熱及CPU封裝增量_70570884_20261226]]（2026-12-26）
+
+- [[memo_Notion_AceCamp_OpenAI近30日20位專家分歧彙總_70570880_20261226]]（2026-12-26）
+
 ## 相關頁面
 
 - [[分析_AgenticAI需求到供電與材料獲利的驗證_20260929]]
@@ -334,7 +359,7 @@ JPMorgan 估 Broadcom 的 CoWoS（台積電先進封裝）用量由 2026 年 25 
 - [[QCOM.US(qualcomm)]]
 - [[時程_2026記憶體與AI催化劑]]
 - [[分析_聯發科AI_ASIC]]
-- [[4768_英特磊（市）]]
+- [[4768_晶呈科技（櫃）]]
 - [[ALAB.US(astera labs)]]
 - [[MTSI.US(macom)]]
 - [[2345_智邦（市）]]

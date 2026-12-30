@@ -11,7 +11,7 @@ tags:
   - 供應鏈/AI伺服器散熱
   - 環節/電力設備
   - 產業/資料中心電力
-updated: 2026-10-27
+updated: 2026-12-26
 aliases:
   - Schneider Electric
   - Schneider
@@ -23,93 +23,150 @@ related_companies:
   - "[[NVDA.US(nvidia)]]"
   - "[[VRT.US(vertiv)]]"
   - "[[2308_台達電（市）]]"
+  - "[[6409_旭隼（市）]]"
 ---
 
 # SU.FR(schneider_electric)
 
 ## 基本資料
 
-Schneider Electric（施耐德電機，Euronext Paris：SU）是全球電力管理與自動化大廠，資料中心產品涵蓋中低壓配電、UPS、prefab 模組化資料中心（RapidScale／EcoStruxure Modular Data Center）、液冷（Motivair）與監控軟體。AI 資料中心使其由 grey-space 電氣設備延伸到 white space 的機櫃供電與液冷整合。
+Schneider Electric（施耐德電機）是法國的電力管理與自動化大廠。它在資料中心賣的是一整條電力鏈：市電進廠的中壓配電、開關櫃、不斷電系統（UPS，停電或電壓不穩時由電池接手供電的設備）、把電送到機櫃的匯流排與配電單元（PDU），再加上冷卻、機櫃基礎設施與管理軟體。
 
-2026-10-21 Schneider 在 NVIDIA GTC Berlin 期間發表 RapidScale Modular Data Center Reference Design 115，針對 [[NVDA.US(nvidia)]] Vera Rubin 平台：4 個 scalable unit 組成一個 deployment unit，搭配戶外供電與冷卻模組，可重複擴充；RapidScale IT Pod 部署速度較傳統現場施工快 80%，與 Compass Datacenters 合作的工時研究顯示預製白空間模組減少 80% 現場安裝時間（fact；新聞稿全文未直接擷取，細節取自官方部落格與摘要）。同日 Schneider 也列入 NVIDIA DSX POD 合作夥伴。
+和同業相比，它的特點是產品線最寬、資料中心營收規模最大。Goldman Sachs（GS）統計其「資料中心與網路」業務約占集團營收 30%；近十二個月資料中心營收約 141.5 億美元（讀自 GS 圖表），在電機同業中居首，Vertiv 與 Eaton 次之（[[報告_GoldmanSachs_800VDC電氣設備入門_20261021]]）。差別在於 Vertiv 幾乎專做資料中心，Schneider 的資料中心只是整個能源管理版圖的一部分。
 
-主要資料來源：[[research_產業合作技術發表_2026-10-22]]（Schneider 新聞稿與官方部落格、NVIDIA 新聞稿，2026-10-20～21）。
+資料中心產品組合的拆分如下（同上，公司資料經 GS 整理）：
 
-### 2026-10-21 Goldman Sachs 800VDC 入門（Not Rated）
-
-- Data Centers & Networks 約占營收 30%：secure power 32%、electrical distribution 24%、transactional & edge 16%、cooling 7%、BMS 5%；每 MW 內容價值 US$1.3–3.3mn，高密度 AI 資料中心趨向上緣。
-- 與 NVIDIA 合作推出 Power Rack sidecar（單櫃最高 1.2MW、每排 4.8MW），為混合架構過渡方案；SST 兩方案：800VDC Power Center（2027，LV 轉換器＋TRU＋SST，約 4.8MW／feed）、800VDC Power Block（2028–29，34.5kV AC 直轉 800VDC，5–10MW／feed）；首批 SST 商用 2H27、2028–30 年加速。液冷經併購 Motivair 取得。
-- 來源：[[報告_GoldmanSachs_800VDC電氣設備入門_20261021]]（Goldman Sachs，2026-10-21），信心中高。
+- 關鍵電源系統（secure power，含賣給模組化資料中心業者的預製方案）32%
+- 配電（含 PDU 與匯流排）24%
+- 交易型與邊緣產品（主要是推論相關元件）16%
+- 軟體與服務 16%
+- 冷卻 7%、大樓管理系統 5%
 
 ## 核心技術／競爭優勢
 
-- **電網到機櫃的完整電力組合**：中壓、低壓配電、UPS、母線與機櫃供電，800 VDC 架構延後時反而延長傳統低壓設備需求（既有 wiki 券商口徑）。
-- **預製模組化**：RapidScale 參考設計把白空間、供電與冷卻做成可重複的預製單元，定位 10–20 MW、液冷、Tier III。
-- **液冷**：透過 Motivair 提供 CDU 與液冷方案，與 [[VRT.US(vertiv)]] 同為美歐系 CDU 主要廠商。
-- **NVIDIA 參考設計夥伴**：Vera Rubin 供電與冷卻參考架構已與 AVEVA、ETAP 共同驗證，並列 DSX POD 夥伴。
+**1. 從電網到機櫃都有產品，可以整包交付。** AI 資料中心的瓶頸是電力與建置速度，客戶希望供電、散熱與監控先整合好再進場。GS 認為 Schneider 是其歐洲資本財研究範圍內資料中心產品組合最完整的公司，傳統產品與 800VDC 產品都齊備（[[報告_GoldmanSachs_800VDC電氣設備入門_20261021]]）。
+
+**2. 預製模組把現場工程搬進工廠。** RapidScale 參考設計把運算機房、供電與冷卻做成可重複擴充的預製單元。公司稱 IT Pod（預先組好的機櫃群模組）部署速度比傳統現場施工快 80%；整套 AI 工廠預製方案則定位在 10–20 MW、液冷、Tier III 等級（可不停機維護的可用度分級）（[[research_產業合作技術發表_2026-10-22]]，公司宣稱；新聞稿全文未直接取得，細節來自官方部落格與摘要）。
+
+**3. 併購補上液冷。** 公司收購 Motivair 取得 CDU（冷卻液分配裝置，負責讓冷卻液在伺服器與室外散熱設備之間循環的主機），GS 認為整合已完成，並能提供結合冰水主機、CDU 與中壓開關櫃的高密度液冷預製叢集（[[報告_GoldmanSachs_800VDC電氣設備入門_20261021]]）。公司引用的說法是液冷移熱效率最高可達氣冷的 3,000 倍。
+
+**4. 在營運商心中領先。** Morgan Stanley 的全球資料中心營運商調查中，電力系統目前的領先供應商以 Schneider 居首（51%），其次是 Siemens 37%、ABB 32%。受訪者預期 24 個月後 Schneider 仍第一，但降到 39%，北京四方（20%）與華為數位能源（17%）會崛起。各家比率相加超過 100%，應是受訪者看法的比率而非市占率，原 memo 未說明統計定義（[[memo_Jorge_MorganStanley全球資料中心_20261103]]，原報告 2026-10-26）。這代表現有地位高，但領先幅度預期縮小。
 
 ## 產品與應用
 
-| 產品 / 服務 | 應用 | 相關客戶 / 下游 |
-|-------------|------|-----------------|
-| RapidScale Reference Design 115 | Vera Rubin 模組化 AI 工廠 | AI 資料中心營運商 |
-| 中低壓配電、UPS、母線 | 資料中心 grey space | CSP、託管業者 |
-| Motivair 液冷／CDU | 液冷 AI 機櫃 | AI 資料中心 |
-| EcoStruxure 監控軟體、數位孿生 | 營運與設計驗證 | 資料中心營運商 |
+### 配電與 UPS
+
+這是現有收入的主體。一位匿名產業專家在談北美市場時，指中壓開關櫃主要由 ABB、Siemens 與 Schneider 三家供應（[[memo_AceCamp_Vertiv北美液冷與800V專家訪談_20260828]]，交流說法）。在 UPS 方面，台灣的旭隼是 ODM 代工廠，Schneider 是其主要客戶之一（[[報告_UBS_旭隼_20260915]]）。
+
+### 800VDC：側櫃與固態變壓器
+
+800VDC 是指資料中心改用 800 伏特直流電配電。單一機櫃功率從數十千瓦走向 1 MW 以上時，原有的低壓交流架構會遇到銅排太粗、轉換損耗太大的問題。GS 列出的 800VDC 合作夥伴為 NVIDIA、Foxconn 與 AVEVA。產品分三階段推進（[[報告_GoldmanSachs_800VDC電氣設備入門_20261021]]）：
+
+| 產品 | 做什麼 | 功率 | 時程 |
+|------|--------|------|------|
+| Power Rack（側櫃） | 放在機櫃旁把交流電轉成 800VDC，現有交流機房可沿用 | 單櫃最高 1.2 MW、每排最高 4.8 MW | 已開始供應 |
+| 800VDC Power Center | 結合低壓轉換器、變壓整流單元與固態變壓器，集中供直流電 | 每路約 4.8 MW | 目標 2027 年 |
+| 800VDC Power Block | 以固態變壓器把 34.5kV 交流直接轉成 800VDC | 每路 5–10 MW | 2028–29 年 |
+
+固態變壓器（SST）是用功率半導體取代銅線圈與鐵芯的變壓設備，省空間、反應快，但尚未量產。公司預期首批商用部署在 2027 年下半年，2028–30 年加速。GS 認為側櫃可能只是混合架構的過渡產品。
+
+同業進度可對照如下（同一份 GS 報告）：
+
+| 公司 | 側櫃 | 固態變壓器 | 每 MW 內容價值（美元） |
+|------|------|------------|------------------------|
+| Schneider | 已開始供應 | 2H27 起 | 130–330 萬，高密度 AI 機房偏上緣 |
+| Vertiv | 客戶驗證中，2027 年初推出 | 另做中壓 UPS 與集中整流器 | 325–375 萬，預期增加 |
+| Eaton | 已可供改裝案，尚無銷售 | 2H26 接單、2H27 出貨 | 120–150 萬升至 120–290 萬 |
+| 台達電 | 2026 年初推出 | 2026 年底至 2H27 測試出貨、2028 年量產 | 未揭露 |
+| Legrand | 2027 年商品化 | 開發中，是否商品化未定 | 250 萬升至逾 300 萬，含固態變壓器約 380 萬 |
+| ABB | 不做 | 2H27 商用、2028 年起貢獻 | 約 200 萬，預期增加 |
+
+### 液冷
+
+Motivair 的 CDU 與液冷方案。產業報告列出的 CDU 主要供應商為 Vertiv、Motivair／Schneider 與 CoolIT 等（[[報告_群益_AI主導科技股資料中心建置障礙_20261117]]）。冷卻目前只占資料中心產品組合 7%，是相對小的一塊。
+
+### 模組化 AI 工廠
+
+RapidScale Modular Data Center Reference Design 115 於 2026-10-21 發表，針對 NVIDIA Vera Rubin 平台：4 個可擴充單元（scalable unit）組成 1 個部署單元，搭配戶外供電與冷卻模組。公司與 Compass Datacenters 的工時研究顯示，預製機房模組可減少 80% 現場安裝時間。公司同時名列 NVIDIA DSX POD（以貨櫃模組交付的 Vera Rubin AI 工廠參考設計）合作夥伴（[[research_產業合作技術發表_2026-10-22]]）。
 
 ## 圖片 / 架構圖
 
+![[報告_GoldmanSachs_800VDC電氣設備入門_20261021_001.png]]
+
+*圖：資料中心配電的四個階段（NVIDIA 架構圖，GS 2026-10-21 引用）。由上而下是現行 415V 交流、只改機房內側、混合供電、中壓直接轉 800VDC。越往下，低壓 UPS 與 PDU 這類 Schneider 的既有產品越少，固態變壓器或中壓整流器取而代之。*
+
 ```mermaid
 flowchart LR
-    SU1[Scalable Unit ×4<br/>RapidScale IT Pod] --> DU[Deployment Unit]
-    PW[戶外供電模組] --> DU
-    CL[戶外冷卻模組] --> DU
-    DU --> AIF[可重複擴充的<br/>Vera Rubin AI 工廠]
-    classDef su fill:#a5d8ff,stroke:#1971c2,color:#111;
-    classDef out fill:#fff3bf,stroke:#f08c00,color:#111;
-    class SU1,PW,CL,DU su;
-    class AIF out;
+    G["市電 / 現地發電"] --> MV["中壓配電"]
+    MV --> LV["低壓開關櫃<br/>UPS"]
+    LV --> PR["匯流排 / PDU<br/>或 800VDC 側櫃"]
+    PR --> R["AI 機櫃"]
+    CL["冰水主機 / CDU<br/>Motivair"] --> R
+    SW["監控軟體與數位孿生"] -.-> R
+    classDef se fill:#a5d8ff,stroke:#1971c2,color:#111;
+    class MV,LV,PR,CL,SW se;
 ```
-圖說：依 Schneider 2026-10-20 官方部落格描述的 RapidScale 模組化 AI 工廠架構。
 
-## 時間軸
-
-| 時間 | 事件 | 類型 | 重要性 | 備註 |
-|------|------|------|--------|------|
-| 2026-10-20 | 官方部落格說明模組化 AI 工廠架構（4 scalable unit＝1 deployment unit） | 產品 | ⭐⭐ | [[research_產業合作技術發表_2026-10-22]] |
-| 2026-10-21 | 發表 RapidScale Reference Design 115（Vera Rubin）；列 NVIDIA DSX POD 夥伴 | 產品／合作 | ⭐⭐⭐ | 同上 |
-| 2027 初 | DSX POD 夥伴開始全球交付 | 放量 | ⭐⭐ | NVIDIA 新聞稿 |
-
-→ 跨公司時程見 [[時程_2026能源與AI電力設備]]
+*圖：藍色方塊是 Schneider 有產品的環節。*
 
 ## 供應鏈位置
 
-- **上游**：電力電子與功率元件、冷卻零組件。
-- **下游**：CSP、AI 資料中心營運商、託管業者。
-- **同業／競爭**：[[VRT.US(vertiv)]]、[[2308_台達電（市）]]、Eaton、ABB、Legrand。
-- **所屬供應鏈**：[[供應鏈_AI伺服器散熱]]；供電見 [[技術_800VDC供電架構]]。
+**上游：功率元件與代工。** 固態變壓器與整流器需要碳化矽、氮化鎵功率半導體；UPS 有部分由旭隼等 ODM 代工。
+
+**下游：雲端業者、託管機房與 AI 資料中心營運商。** 需求取決於資料中心實際開工與取得電力的速度。公司定位的預製方案就是針對建置時程壓力。
+
+**競爭：分成電力、液冷、預製三條線。** 電力端面對 Eaton、ABB、Siemens、Legrand、台達電；液冷面對 Vertiv、Eaton（收購 Boyd）、nVent 與台廠；模組化 IT 基礎設施方面，Morgan Stanley 把它與 Vertiv、Flex、Tate Global 同列為新創 Accelevation 的直接對手，四家做的是同一塊市場（[[報告_MorganStanley_美國期中選舉後AI投資機會_20261108]]）。NVIDIA 的參考設計同時納入多家供應商，入選不代表獨家。
+
+**800VDC 時程對它是兩面刃。** 延後有利：低壓變壓器、開關櫃與匯流排可以繼續賣久一點（[[報告_Semianalysis_CPOand800VDC_20260609]]）。快速普及則不利：GS 指出 Schneider 在傳統交流 PDU 與交流 UPS 的曝險仍高，全直流架構下這兩類大多不再需要。
+
+- 所屬供應鏈：[[供應鏈_AI伺服器散熱]]
+- 相關技術：[[技術_800VDC供電架構]]
 
 ## 相關公司
 
 | 公司 | 關係 | 說明 |
 |------|------|------|
-| [[NVDA.US(nvidia)]] | 參考設計夥伴 | Vera Rubin 供電／冷卻參考架構、DSX POD 夥伴 |
-| [[VRT.US(vertiv)]] | 競爭 | CDU、電力與預製模組化方案直接競爭，同列 DSX POD |
-| [[2308_台達電（市）]] | 競爭 | 同列 DSX POD；電源、CDU 與預製整合方案重疊 |
+| [[NVDA.US(nvidia)]] | 參考設計夥伴 | Vera Rubin 預製參考設計、800VDC、DSX POD |
+| [[VRT.US(vertiv)]] | 競爭 | CDU、配電、側櫃與預製模組全面重疊 |
+| [[2308_台達電（市）]] | 競爭 | 側櫃、固態變壓器與液冷，同列 DSX POD |
+| [[6409_旭隼（市）]] | 上游代工 | UPS ODM，Schneider 為其主要客戶之一 |
 
-> [!warning] 風險與注意事項
-> - **新聞稿細節不足**：Reference Design 115 新聞稿全文未直接擷取，功率等級與上市時程以官方部落格與產品頁描述為準。
-> - **800V 架構轉換**：若 800 VDC 快速普及，部分傳統 AC 配電與 UPS 需求可能被 power rack／SST 取代；反之延後則有利既有產品。
-> - **競爭激烈**：Vertiv、台達、Eaton 都在推預製與液冷整合，NVIDIA 參考設計多供應商並存。
+## 時間軸
+
+| 時間 | 事件 | 為什麼重要 |
+|------|------|------------|
+| 2026-10 | 發表 RapidScale Reference Design 115；列 DSX POD 夥伴 | 切入 Vera Rubin 世代的預製機房 |
+| 2027 年初 | DSX POD 夥伴開始全球交付（NVIDIA 說法） | 模組化方案開始放量 |
+| 2027 | 800VDC Power Center 推出 | 由機櫃旁側櫃走向機房級直流供電 |
+| 2H27 | 固態變壓器首批商用部署 | 能否在新架構守住每 MW 內容價值 |
+| 2028–29 | 800VDC Power Block | 中壓直接轉直流的完整型態 |
+
+→ 跨公司時程見 [[時程_2026能源與AI電力設備]]
+
+## 風險與注意事項
+
+> [!warning] 風險
+> - **產品被架構取代**：800VDC 普及後，傳統交流 PDU 與 UPS 需求可能被側櫃、固態變壓器與中壓設備取代。
+> - **新品類未定局**：固態變壓器尚未量產，除大廠外還有太陽能逆變器業者與多家新創切入。
+> - **市占預期下滑**：營運商調查預期 24 個月後其電力系統領先度降低。
+> - **液冷後進**：液冷靠併購取得，冷卻占資料中心產品組合仍低，Vertiv 稱自身的散熱規模遠大於它（[[報告_大和_Vertiv電話會議摘要_20260810]]）。
+
+> [!warning] 資訊衝突（未裁定）
+> - **800VDC 何時放量**：GS（2026-10-21）預期側櫃 2027 年初商品化、原生 800VDC 與固態變壓器 2027 年底至 2028 年初跟進。SemiAnalysis（2026-06-09）認為量產出貨已延到 2028 年；摩根大通（2026-06-24）轉述 Schneider 與 Legrand 認為 2028 年前不會有顯著拉貨（[[20260626_0803_JPM_First_Principles___A_2026-06-24_5235046]]）。
 
 ## 來源
 
-- [[research_產業合作技術發表_2026-10-22]] — Schneider 新聞稿與官方部落格、NVIDIA DSX POD 新聞稿，2026-10-20～21。
-- 既有 grey-space 與 CDU 定位：見 [[技術_800VDC供電架構]]、[[供應鏈_AI伺服器散熱]] 各自來源。
-- [[報告_GoldmanSachs_800VDC電氣設備入門_20261021]] — Goldman Sachs 800VDC primer，2026-10-21
+- [[報告_群益_AI主導科技股資料中心建置障礙_20261117]]（2026-11-17）
+- [[報告_MorganStanley_美國期中選舉後AI投資機會_20261108]]（2026-11-08）
+- [[memo_Jorge_MorganStanley全球資料中心_20261103]]（2026-11-03）
+- [[報告_GoldmanSachs_800VDC電氣設備入門_20261021]]（2026-10-21）
+- [[報告_UBS_旭隼_20260915]]（2026-09-15）
+- [[memo_AceCamp_Vertiv北美液冷與800V專家訪談_20260828]]（2026-08-28）
+- [[報告_大和_Vertiv電話會議摘要_20260810]]（2026-08-10）
+- [[20260626_0803_JPM_First_Principles___A_2026-06-24_5235046]]（2026-06-24）
+- [[報告_Semianalysis_CPOand800VDC_20260609]]（2026-06-09）
+- [[research_產業合作技術發表_2026-10-22]]（原日期未標）
 
 ## 相關頁面
 
 - [[時程_2026-2028十月券商催化劑]]
-- [[供應鏈_AI伺服器散熱]]
-- [[技術_800VDC供電架構]]

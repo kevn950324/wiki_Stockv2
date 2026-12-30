@@ -5,7 +5,7 @@ tags:
   - 產業/AI伺服器
   - 環節/光通訊
 maturity: developing
-updated: 2026-12-23
+updated: 2026-12-30
 aliases:
   - ELSFP
   - 雙極隔離器
@@ -217,6 +217,13 @@ flowchart TB
 | 外置 ELS | 光引擎外，經 PMF 導光 | 350／400mW CW；3.2T ELS 可對應兩個光引擎 | 光源故障可直接更換，但 PMF、連接器與較低耦合效率提高成本與功率 |
 | 內置 NPO CW | ASIC 鄰近光引擎內 | 3.2T 光引擎可用 4×200mW CW；單顆約對應 800G | 省 PMF、成本較低；需降額與功率冗餘降低高溫失效率 |
 
+**誰用內置、誰用外置**：專家稱 NVIDIA 的 NPO 選內置光源，因為它有能力處理晶片旁的高溫；好處是省掉 ELS 模組、體積變小，CW 雷射功率由外置的 200–300mW 降到 120–150mW。其他雲端業者第一代多用外置，散熱容易、壞了可直接更換。長期看，運算側空間擠，會走向內置（AMD 與原文代稱「H 公司」、判讀為華為的廠商也在開發）；交換器側空間大、光引擎多，仍以外置為主。以 2027 年約 500 萬個估算，外置約 300 萬、內置約 200 萬（[[報告_PEquityResearch_光互連NPO與OCS專家訪談_20261211]]，estimate，信心低至中）。
+
+> [!warning] 資訊衝突（未裁定）：NVIDIA 用哪一種光源
+> - 上述專家：NVIDIA 的 NPO 採內置，其他雲端業者多採外置。
+> - [[memo_EML_InP_CW_ELS_NPO_CPO專家觀點_日期不詳]]：AWS、Meta 偏內置，NVIDIA 偏外置。
+> - 可能原因是後者把 NVIDIA 的 CPO（確定用外置 ELS）一起算進來，兩者未必指同一產品。
+
 **光纖耦合（FAU）**：FAU 測試仍高度依賴人工，每個 FAU 測試約 10–15 分鐘（Corning 估算 Spectrum X 系統）。每個 1.6T OE 有 20 根光纖（8 Tx + 8 Rx + 4 ELS），全機架 X800-Q3450 共 1,440 根光纖。FAU 廠商分工：TFC Optical（300394.SH，中國）主供 Nvidia X800-Q3450 FAU；Senko（9069.JP，日本）主供 Nvidia Spectrum X CPO + Broadcom Tomahawk6；[[3363_上詮（櫃）]]（FOCI）聚焦 Nvidia Scale-Up CPO FAU。
 
 **光纖耦合（FAU）**：邊緣耦合（edge coupling）vs 光柵耦合（grating coupling，GC）。GC 利於 2D 密度與晶圓級測試，TSMC COUPE 偏好 GC + MRM。
@@ -327,14 +334,14 @@ flowchart TB
 | FAU / 光纖被動件 | [[3363_上詮（櫃）]] | 光纖被動元件、FAU 相關 |
 | CPO Insertion 3/4 ATE + 光學對準 | [[2360_致茂（市）]] | Insertion 1 驗證中、Insertion 3 ATE+光學對準切入確認、Insertion 4 FT/SLT 核心強項 |
 | CPO Insertion 1-3 探針台 | [[6223_旺矽（櫃）]] | Insertion 1 驗證中、Insertion 2 雙面探針台認證中、Insertion 3 確認 |
-| CPO Insertion 3 光通量檢測 | [[6710_汎銓（市）]] | IR-OM 光損偵測裝置，漏光偵測與精準定位 |
-| CPO Insertion 2-3 光耦合設備 | [[6187_萬潤（市）]] | FAU 貼合 + 光耦合機台；UPH 聲稱優於主競 ficonTEC；3Q26 首現 CPO 業績（SRS 期中，信心：中）|
+| CPO Insertion 3 光通量檢測 | [[6830_汎銓（市）]] | IR-OM 光損偵測裝置，漏光偵測與精準定位 |
+| CPO Insertion 2-3 光耦合設備 | [[6187_萬潤（櫃）]] | FAU 貼合 + 光耦合機台；UPH 聲稱優於主競 ficonTEC；3Q26 首現 CPO 業績（SRS 期中，信心：中）|
 | CPO 自動光纖耦合設備（主供）| ficonTEC（飛控泰克，德國未上市）| 博通傳統首供；$300K+/台（SemiAnalysis）；5 nm 精度；CPO 耦合良率 80–90%；實質壟斷 |
-| FAU 光纖耦合設備（台灣第二入口）| [[6187_萬潤（市）]]（All Ring Tech）| 2026 開始貢獻耦合設備營收，約 10% 人力投入此領域（SemiAnalysis CPO Book Part 5）|
+| FAU 光纖耦合設備（台灣第二入口）| [[6187_萬潤（櫃）]]（All Ring Tech）| 2026 開始貢獻耦合設備營收，約 10% 人力投入此領域（SemiAnalysis CPO Book Part 5）|
 | FAU 製造（主供，Nvidia X800-Q3450）| TFC Optical（300394.SH，中國，未建頁）| 與 Nvidia 合作設計 CPO 逾 3 年，X800-Q3450 主要 FAU 供應商；亦供 ELS 模組 |
 | FAU 製造（Spectrum X / Broadcom）| Senko（9069.JP，日本，未建頁）| SEAT 可拆 FAU 平台；與 GFS 合作邊緣耦合；Spectrum X + Broadcom Tomahawk6 主要 FAU 供應商 |
 | FAU 製造（Nvidia Scale-Up）| [[3363_上詮（櫃）]]（FOCI）| 聚焦 Nvidia Scale-Up CPO FAU；FAU 被動元件；下游組裝 HIMX 提供的光學塊 |
-| NIL 微光學（CPO FAU 光學塊）| HIMX.US(himax)（HIMX US，2379.TW，未建頁）| NIL 奈米壓印製程生產 FAU 光學塊：22-lens 微透鏡陣列 + 45° 稜鏡 + V-groove 底板；FOCI 下游組裝；TSMC COUPE 供應鏈候選；2026 小量出貨，2027-28 放量（Citrini，2026-03）|
+| NIL 微光學（CPO FAU 光學塊）| [[HIMX.US(himax)]]| NIL 奈米壓印製程生產 FAU 光學塊：22-lens 微透鏡陣列 + 45° 稜鏡 + V-groove 底板；FOCI 下游組裝；TSMC COUPE 供應鏈候選；2026 小量出貨，2027-28 放量（Citrini，2026-03）|
 | MOCVD 設備（III-V / InP 磊晶）| AIXTRON（AIXA.GR，德國，未建頁）| MOCVD 70-90% 市場份額；光子學訂單 2026E >+100% YoY（FY26 管理層指引）；Lumentum/Coherent/Nokia InP 擴產必備設備；GaN 800V 資料中心電源次催化（Citrini，2026-03）|
 | Shuffle Box 主供 | T&S Communications（300570.SH，中國，未建頁）| CPO Shuffle Box 市場第一；500 芯版 $1,600；Corning 設計後轉包 T&S 生產 |
 | OSAT（Nvidia Rubin-rack CPO）| [[3711_日月光投控（市）]] | Nvidia Rubin-rack CPO 核心 OSAT，異質整合封裝 |
@@ -357,7 +364,7 @@ CPO 測試隨製程展開，分為四個插入測試階段（Insertion 1-4），
 |------|---------|---------|----------|---------|
 | **Insertion 1** | PIC 鍵合前，晶圓級 | 基礎光學探測，篩檢裸粒性能 | Teradyne ATE、ficonTEC 探針台、Keysight | 致茂（ATE，驗證中）、旺矽（探針台，驗證中）|
 | **Insertion 2** | EIC+PIC 鍵合後、切割前 | 光電轉換效率 + 雙面光電同測 | Teradyne/Advantest ATE、ficonTEC 探針台 | 旺矽（雙面探針台，認證中）|
-| **Insertion 3** | 晶圓切割後、系統封裝前，Die Level | OE + FAU 整合功能驗證 | ATE + 光學對準 + 探針台 + 光通量檢測 | 致茂（ATE + 光學對準）、旺矽（探針台）、汎銓（光通量檢測）、[[6187_萬潤（市）]]（光耦合設備）|
+| **Insertion 3** | 晶圓切割後、系統封裝前，Die Level | OE + FAU 整合功能驗證 | ATE + 光學對準 + 探針台 + 光通量檢測 | 致茂（ATE + 光學對準）、旺矽（探針台）、汎銓（光通量檢測）、[[6187_萬潤（櫃）]]（光耦合設備）|
 | **Insertion 4** | ASIC + OE 系統封裝後 FT/SLT | 整機光電相容性 + 熱穩定性驗證 | ATE + Handler（3,000W 功耗）| 致茂（FT/SLT，核心強項）|
 
 ### Hybrid Bonding 良率與成本壓力
@@ -489,12 +496,32 @@ NPO（Near-Package Optics）是 2026–2027 年市場的主流過渡方案：
 
 NPO 成長更確定性高於 CPO：出貨量年複合增速接近 100%，且良率/維護性壓力遠低於 CPO。
 
+**需求指引不等於出貨：2027 年約 2,000 萬對 500 萬。** 專家把客戶喊出的需求與真正能交的量分開估，差距來自三件事：NPO 還在 Beta 測試、設計未定案；NPO 封裝產能不足；矽光晶圓不足（[[報告_PEquityResearch_光互連NPO與OCS專家訪談_20261211]]，訪談日 2026-11-26，estimate，信心低至中）。
+
+| 客戶 | 2027 年需求指引（萬個） | 2027 年實際部署（萬個） |
+|---|---|---|
+| NVIDIA | 500（首批訂單） | 約 150 |
+| Google | 約 400 | 120–150 |
+| AWS | 約 400（規格為 6.4T，出貨量折成 3.2T 計） | 未個別估計 |
+| Meta | 約 200 | 未個別估計 |
+| Oracle | 約 150 | 未個別估計 |
+| Microsoft | 100–150 | 未個別估計 |
+| 字節、阿里、騰訊合計 | 150–200 | 未個別估計 |
+| **全產業** | **約 2,000** | **約 500–600** |
+
+- **NVIDIA 訂單**：500 萬個是首批，最早的指引是 1,000 萬個，總需求可能到 2,500 萬個，分多年交付，並非額外加在原本 500–700 萬個的預期上。NVIDIA 原本以 CPO 優先，因 CPO 擴產較難、供應商較少，未來兩年的重心轉向 NPO。
+- **為何每張卡只配約 1.5 個**：Rubin Ultra 每卡頻寬 14.4T，除以 3.2T 理論上要 4.5 個；但一個光引擎超過 1,000 美元，配滿要約 4,500 美元，多數客戶不接受。2027 下半年 Rubin Ultra 最多出 100 萬顆，所以只需約 150 萬個。
+- **供應商（2027 年實際出貨）**：[[300308.CN(innolight)]] 約 300 萬個、新易盛不到 100 萬個、[[COHR.US(coherent)]] 50–70 萬個；天孚可能只供 FAU 與 ELS，長期在 NVIDIA 的份額最多 15%。
+- **2028 年**：專家估 1,500–2,000 萬個，追加訂單下可能到 2,500 萬個。中際旭創 12 月法說也稱至少兩家客戶調高 2027 下半年 NPO 需求（[[報告_PEquityResearch_中際旭創法說紀要_20261223]]，公司說法）。
+
 **廣發月會更新（2026-08-14）**：另一組 channel check 將 2027／2028 全產業 NPO 需求估為 1,000 萬支以上／約 3,700 萬支，對應 OE 約 1,100 萬／4,000 萬顆；並預期 2027H2 Rubin Ultra、2028H2 Feynman 的 scale-up 先以 NPO 為主。客戶規格口徑為 NVIDIA 3.2T、AWS 6.4T，兩者自 2027 年底開始部署。
 
 > [!warning] 資訊衝突：NPO 數量與客戶規格
 > - [[報告_先進封裝技術發展方向_20260722]]（2026-07-22）：2028E NPO 2,000 萬支。
 > - [[memo_廣發海外電子通信月度電話會議_20260814]]（2026-08-14）：2028E NPO 約 3,700 萬支、OE 約 4,000 萬顆；AWS 採 6.4T、NVIDIA 採 3.2T。
-> - 既有產業訪談另稱 Google／AWS 有 3.2T 採購規畫。不同來源可能混用 NPO 模組、OE 顆數與專案世代，暫不合併成單一基準；追蹤時應分清「模組數、OE 數、lane 速率與客戶平台」。
+> - 既有產業訪談另稱 Google／AWS 有 3.2T 採購規畫。不同來源可能混用 NPO 模組、OE 顆數與專案世代，暫不合併成單一基準；
+> - [[報告_PEquityResearch_光互連NPO與OCS專家訪談_20261211]]：2027 年實際出貨約 500–600 萬個，其中 NVIDIA 只有約 150 萬；[[報告_GF_CPO加速與個股影響_20260929]] 估 2027 年 650 萬顆 OE，其中 NVIDIA 600 萬。總量接近，但 NVIDIA 占比差很多；GF 以每顆 NVSwitch 配 4 個計算，專家以每張 GPU 配 1.5 個計算。AWS 2027 年需求，專家稱約 400 萬個，GF 則估用量為 0。
+> - 追蹤時應分清「模組數、OE 數、lane 速率與客戶平台」。
 
 > [!warning] CSP 對 CPO 態度不激進
 > 主要 CSP（Google、AWS、Microsoft）對 CPO 採較保守態度，要求故障率極低後才大規模部署。2026-2027 年 CPO 主要需求來自 **NVIDIA NeoCloud 客戶**（非 Hyperscaler 自建），而非大型 CSP 主動推動。這解釋了 CPO 出貨量集中在小規模 NeoCloud 部署而非 Hyperscaler 大規模採購的現象。
@@ -519,6 +546,8 @@ NPO 成長更確定性高於 CPO：出貨量年複合增速接近 100%，且良�
 | 2027 | 4–5 萬台 | — |
 | 2028 | 8–10 萬台 | — |
 | 合計 | **20 萬台**（3 年）| 2025-11 TPU v7 後德州 $400 億投資推動 |
+
+專家 11 月把 Google 2027 年 OCS 需求由約 4 萬台上修到 5 萬台以上：TPU 出貨由 2026 年約 400 萬顆增到 850–1,000 萬顆，以每 200 顆配一台計算，再加上小規模試用 6D Torus 拓撲的數千台。需求主要來自 scale-up，scale-out 約為其三分之一到四分之一。NVIDIA 2027 年只買約 2,000 台原型；2028 年 Feynman 用 72 埠機型、每 36 張卡一台，總訂單 20 萬台，首年實際部署估 6–7 萬台（[[報告_PEquityResearch_光互連NPO與OCS專家訪談_20261211]]，estimate，信心低至中）。供應商分工見 [[供應鏈_AI光互聯]]。
 
  Google CPO 態度：會採用但需等故障率極低後才大規模部署；每年給 Lumentum 光晶片 forecast 激進（每年翻倍）。
 
@@ -578,7 +607,7 @@ NPO 成長更確定性高於 CPO：出貨量年複合增速接近 100%，且良�
 |------|------|
 | 中國 2026 首批 InP 基板出口 | 恢復 InP 基板受管控後的首批出口 |
 | [[COHR.US(coherent)]] 德州 InP 廠 | 6 吋 InP 廠快速擴產，NVIDIA $20 億入股鎖定產能 |
-| 台灣（聯亞光電等 InP 磊晶）| 布局 TSMC COUPE 上游，與 [[4971_IET-KY（市）]] 並列 |
+| 台灣（聯亞光電等 InP 磊晶）| 布局 TSMC COUPE 上游，與 [[4971_IET-KY（櫃）]] 並列 |
 
 ## 市場規模更新（Daiwa，2026-07-03）
 
@@ -716,13 +745,17 @@ Goldman Sachs「The next mega trend in AI infrastructure」深入分析 GB300→
 ## 2026-12-21 國票投顧：NVIDIA CPO 若放緩，先由可插拔與 NPO 接手
 
 - 國票認為 NVIDIA 執行長更換可能延緩其 CPO 進程，短期對光通股偏空；可插拔光模組會先逐代走向 NPO，2028 年後 2–3 年內能否過渡到 CPO 尚待觀察。2027–2028 年 CPO 滲透率估 10–15%（estimate／中低）。
-- **受影響程度取決於客戶分散度：** 磊晶廠 [[3081_LandMark光電（市）]] 供應多家 ASIC 客戶，封裝形式不影響出貨；FAU／MPO 廠 [[3363_上詮（櫃）]]、波若威目前已知 CPO 客戶只有 NVIDIA，影響較大；[[3008_大立光（市）]] 另有一家 EC 客戶，2028 年才出貨。
+- **受影響程度取決於客戶分散度：** 磊晶廠 [[3081_LandMark光電（櫃）]] 供應多家 ASIC 客戶，封裝形式不影響出貨；FAU／MPO 廠 [[3363_上詮（櫃）]]、波若威目前已知 CPO 客戶只有 NVIDIA，影響較大；[[3008_大立光（市）]] 另有一家 EC 客戶，2028 年才出貨。
 - 前提檢查見 [[NVDA.US(nvidia)]] 2026-12-21 小節的 warning。
 
 來源：[[報告_國票_2027年電子展望_20261221]]。
 
 ## 來源
 
+- [[memo_閱讀筆記_Stifel_2027年半導體與光通訊趨勢_20261220]]（2026-12-20）
+- [[memo_閱讀筆記_開源證券_Shuffle與NPO被動元件_20261217]]（2026-12-17）
+- [[報告_PEquityResearch_中際旭創法說紀要_20261223]] — 中際旭創法說，2026-12-23（AI 中譯英紀要；NPO／CPO 相關產品 2H27 量產出貨、NPO 需求上修）。
+- [[報告_PEquityResearch_光互連NPO與OCS專家訪談_20261211]] — 匿名專家訪談，2026-12-11 發布、訪談日 2026-11-26（NPO 需求與實際出貨、光源選擇、OCS 需求；信心低至中）。
 - [[報告_Nomura_中國AI產業展望2027_20261130]] — Nomura，2026-11-30；800G／1.6T／NPO／CPO 出貨、光晶片與 InP 供需、PCB／CCL 規格、中國 CSP 資本支出。
 - [[報告_GF_CPO加速與個股影響_20260929]] — GF Securities (HK)，2026-09-29（NVIDIA CPO 交換器 4Q26–2027 出貨、NVL576／Feynman 的 CPO 與 NPO 配置、scale-up NPO OE 下修至 6.5M／42M、LITE／貿聯／Semtech／大立光的個股影響）。
 - [[活動_高明鐵4573_技術論壇Memo_20261021]] — 高明鐵技術論壇 memo，2026-10-21（GC 主流判斷、精度世代、Insertion 1–4 地點與 RCP 瓶頸）。
@@ -790,6 +823,7 @@ Goldman Sachs「The next mega trend in AI infrastructure」深入分析 GB300→
 
 - [[分析_2026-10-19_OCP後AI硬體與PCB設備券商更新]]
 - [[分析_Credo_ZeroFlap毛利結構與1.6T節奏_20261005]]
+- [[300308.CN(innolight)]]
 - [[603005.CN(crystal_optech)]]
 - [[分析_20260820專家會議受訪公司辨識]]
 - [[分析_20260829-30專家紀要受訪公司辨識與追蹤]]
@@ -809,7 +843,7 @@ Goldman Sachs「The next mega trend in AI infrastructure」深入分析 GB300→
 - [[TER.US(teradyne)]]
 - [[分析_MS_AI供應鏈_HBM降規與Kyber延遲_20260810]]
 - [[分析_VeraRubin規格下修_NVLink與HBM4頻寬的產業影響_20261031]]
-- [[7907_源傑科技（興）]]
+- [[7917_源傑科技（興）]]
 - [[分析_日月光深度報告]]
 - [[分子尼奧（私）]]
 - [[供應鏈_AI伺服器散熱]]
@@ -846,7 +880,7 @@ Goldman Sachs「The next mega trend in AI infrastructure」深入分析 GB300→
 
 ## 2026-08 萬潤更新
 
-- [[6187_萬潤（市）]] 2Q26 初步結果顯示 CoWoS 相關高毛利業務改善產品組合；高盛並將 CPO 視為 2027–2028 長期成長驅動，但營收數字仍屬券商估計。來源：[[260811_gs_allring]]（高盛，2026-08-11）。
+- [[6187_萬潤（櫃）]] 2Q26 初步結果顯示 CoWoS 相關高毛利業務改善產品組合；高盛並將 CPO 視為 2027–2028 長期成長驅動，但營收數字仍屬券商估計。來源：[[260811_gs_allring]]（高盛，2026-08-11）。
 - 高盛模型估計萬潤 CPO 營收 2027E／2028E 約 NT$1,861m／9,726m；此數字不能直接視為已確認客戶訂單或量產承諾。
 
 ## 2026-08-23 路線與系統整合補充
@@ -865,7 +899,7 @@ Goldman Sachs「The next mega trend in AI infrastructure」深入分析 GB300→
 [[報告_申万宏源_光通信光電集成深度_20260630]] 指出，光通訊價值量正由分立元件往光電整合移動：EML 向矽光子 PIC 遷移、單通道速率提升，以及 CPO/NPO 並存，是 2026–2027 年的三條主線。報告估計 2027 年全球 AI 數通新投產晶片對 400G 以上光模組／光引擎需求約 1.55 億支、TAM 超過 700 億美元；此為券商估計，信心中。
 
 - **鏈主與價值量**：[[AVGO.US(broadcom)]]、[[MRVL.US(marvell)]] 的交換晶片、DSP／SerDes IP 可能把價值鏈往電芯片與互連平台集中；CPO 取消或降配獨立 DSP，不代表 SerDes 價值消失。
-- **光源與封裝**：[[LITE.US(lumentum)]]、[[COHR.US(coherent)]]、[[7907_源傑科技（興）]]、[[3450_聯鈞（市）]] 等，分別對應 CW 光源、光晶片與 CoS／光電封裝環節；實際平台份額仍須以客戶驗證和出貨公告確認。
+- **光源與封裝**：[[LITE.US(lumentum)]]、[[COHR.US(coherent)]]、[[7917_源傑科技（興）]]、[[3450_聯鈞（市）]] 等，分別對應 CW 光源、光晶片與 CoS／光電封裝環節；實際平台份額仍須以客戶驗證和出貨公告確認。
 - **路線判斷**：可插拔模組、NPO 與 CPO 將因維護性、互聯距離、供應商彈性與熱管理差異而長期並存，不能把 CPO 直接寫成可插拔模組的單一路線替代。
 
 > [!warning] 來源邊界
@@ -944,7 +978,7 @@ Goldman Sachs「The next mega trend in AI infrastructure」深入分析 GB300→
 ## 2026-09-08 SEMICON：早期 KGD 與主動對準設備
 
 - [[7728_光焱（櫃）]]稱 NightJar 高光譜影像系統可在 PIC 晶圓層級以絕對光功率映射定位 AWG 光損失路徑；單 die 掃描與分析約 1 秒，可將 KGD 前移至 insertion 0／1。此為公司說法，尚非特定客戶量產採用。
-- [[4573_高明鐵（櫃）]]（GMT）展示 1.6T 相容的 Dual-FA 自動主動對準系統；同步 TX／RX 耦合的理論工時可較循序流程減半。公司規劃 2026–2027 年多通道 FAU 組裝、2028 年 3.2T／6.4T CPO 平台，均為 management roadmap。
+- [[4573_高明鐵（興）]]（GMT）展示 1.6T 相容的 Dual-FA 自動主動對準系統；同步 TX／RX 耦合的理論工時可較循序流程減半。公司規劃 2026–2027 年多通道 FAU 組裝、2028 年 3.2T／6.4T CPO 平台，均為 management roadmap。
 - 兩案例支持瓶頸正往晶圓早期缺陷篩選、光損失可視化、奈米級對準與自動化吞吐量集中；不應推論為已取得特定 CPO 平台訂單。
 - 同份報告的其他重點：高盛認為測試設備商是 CPO 最早受惠者，因最終模組昂貴、愈早發現失效成本愈低，受訪業者普遍視 Insertion 2（雙面晶圓級測試）為必要；羅博特科／FiconTEC 目標明年晶圓級測試時間縮短 50%–60%、die 級測試加速 4 倍，未來一年出貨機台數將超過過去 25 年累計的一半。FAU 由 40 通道（3.2T）往 80 通道（6.4T）與 100 通道升級（[[3363_上詮（櫃）]]）；CW 雷射 InP 磊晶由 70／100mW（scale-out）升至 100mW 以上（NPO）與 300／400mW（CPO）（[[2455_全新（市）]]）。均屬公司說法與券商觀點（中）。
 
@@ -1000,7 +1034,7 @@ Goldman Sachs「The next mega trend in AI infrastructure」深入分析 GB300→
 | Marvell（2QFY27） | scale-up optics 最快 2027 導入，NPO 與 CPO 需求均強於前估 | 同左 | MZM／EAM／MRM 調變架構並存 |
 
 - **外部光源規格：** 聯鈞稱單一 CPO 模組需 18 顆外部光源、每顆至少 300mW（23dBm）；聯亞稱 NPO／LPO 對 CW 規格影響小、高規 CPO 才需 300mW 以上；ELSFP 量產多數業者指向 2027 年小量、2028 年後放大。
-- **測試與對位為瓶頸：** ficonTEC 稱 25 年累計約 2,000 套系統，計劃 1–1.5 年內再出 1,000 套；EIC 對準以微米計、PIC 須次微米；光纖連接器標準未統一。台廠對位／測試相關：[[7769_鴻勁精密（市）]]（Insertion 4 OE 光電同測 10M26 出貨，月 20–30 台）、[[3587_閎康（櫃）]]（獨立實驗室 Insertion 1–3 測試、單片 16 小時以上）、[[4573_高明鐵（櫃）]]（±50nm 光學對準設備）、[[6187_萬潤（市）]]（CPO 設備過認證、明年貢獻）。
+- **測試與對位為瓶頸：** ficonTEC 稱 25 年累計約 2,000 套系統，計劃 1–1.5 年內再出 1,000 套；EIC 對準以微米計、PIC 須次微米；光纖連接器標準未統一。台廠對位／測試相關：[[7769_鴻勁精密（市）]]（Insertion 4 OE 光電同測 10M26 出貨，月 20–30 台）、[[3587_閎康（櫃）]]（獨立實驗室 Insertion 1–3 測試、單片 16 小時以上）、[[4573_高明鐵（興）]]（±50nm 光學對準設備）、[[6187_萬潤（櫃）]]（CPO 設備過認證、明年貢獻）。
 - **耦合路線：** 台積電現以光柵耦合（GC）量產、邊緣耦合（EC）2–3 年後；亞光以蝕刻式矽 Metalens（被動對位）切入 FAU／稜鏡；大立光傳首度參展 SEMICON 展出 6.4T CPO 元件（市場傳言）。
 - **I/O Wall：** 台積電稱 AI 算力每兩年約 3 倍、I/O 僅約 1.4 倍；CPO 對比銅互連功耗效率改善 4–10 倍、延遲降 10–20 倍；Cisco 認為可插拔仍持續演進、非一次性切換。
 - 來源：[[活動_華星光4979_國泰CallMemo_20260828]]、[[活動_SEMICON_Taiwan_2026_矽光子論壇與展會Memo_20260831]]、[[活動_元大投資論壇_設備CPO與CoPoS產業Memo_20260909]]、[[活動_Lumentum_法說與投資論壇彙整_202608]]、[[活動_Marvell_2QFY27法說_20260828]]、[[活動_聯鈞3450_法說Memo彙整_20260818]]、[[活動_聯亞3081_法說Memo彙整_20260812]]、[[活動_亞光3019_CallMemo_20260818]]、[[memo_LINE投資人超商_產業消息與群友討論彙整_20260725-20261004]]（I032、I054）。綜合判讀見 [[分析_2026Q3法說季_AI供應鏈瓶頸與擴產節奏_LINE彙整]]。
@@ -1171,7 +1205,7 @@ Goldman Sachs「The next mega trend in AI infrastructure」深入分析 GB300→
 
 ## 2026-10-21 高明鐵技術論壇：GC 主流、RCP 瓶頸與 Insertion 地點
 
-設備商 [[4573_高明鐵（櫃）]] 口述，thesis／中（[[活動_高明鐵4573_技術論壇Memo_20261021]]）：
+設備商 [[4573_高明鐵（興）]] 口述，thesis／中（[[活動_高明鐵4573_技術論壇Memo_20261021]]）：
 
 - **耦合路線**：台積架構下 GC 與 EC 並存，公司判斷 GC 仍是主流；長期以 3.2T、6.4T CPO 為主，第二階段難點從單點對位轉向多通道耦合與清潔、plasma 等前後段製程整合。
 - **精度世代**：對位精度由早期約 300 nm、1.6T 約 100 nm，到 3.2T 可能 50 nm；1.6T 為設備世代分界，400G 機台最多改到 800G。
@@ -1186,7 +1220,7 @@ Goldman Sachs「The next mega trend in AI infrastructure」深入分析 GB300→
 - **XPO**：MSA 2026-03-20 成立、07-31 公布 1.0 規格、成員約 150 家；單顆 12.8T（64×200G），204.8T 交換器由 OSFP 128 顆／4U 壓到 XPO 16 顆／1U，2027Q1 量產出貨、年底放量；400G/lane 下一步與鴻海 FIT 模擬 448G 卡緣連接器（Arista、Nokia、Acacia 說法）。
 - **光纖瓶頸**：1,024 顆 XPU 單層 all-to-all 需 131,072 條光纖（Broadcom Tomahawk 7 204.8T 2026Q2 tape-out）；NVIDIA 慢而寬概念設計一顆 GPU 需 2,304 條光纖、機房約 6 萬條，NVIDIA 因光纖成本暫停該專案，並提案 26/80μm、1060nm 新光纖。Lumentum 1060nm VCSEL 在 115°C 烤箱跑 5,000 小時零失效，850nm 1,600 小時災難性失效；1060nm 8 Tb/s 陣列沿用 6 吋 GaAs 3D 感測產線、避開 InP 瓶頸。
 - **時程疊圖（講者整理）**：2026 TH6／Spectrum-6 CPO、XPO 1.0；2027 XPO 量產；2028 首批 400G SerDes 交換晶片與 Broadcom 第 4 代 CPO；2029–30 慢而寬量產窗口；2031 CPO／NPO 埠出貨超越可插拔。
-- **NVIDIA CPO 測試與產能（講者參訪二林後轉述，信心中低）**：TSMC 每月約 500 片晶圓、每片約 600 顆 3.2T 光引擎，月產約 30 萬顆（約 9,000 台交換機），準備擴到每月 1,200 萬顆，主要新需求為超大型機櫃光互連。Insertion 1 由 TSMC 以 Advantest＋FormFactor 測試（年底裝機 58 台）；Insertion 2 EIC＋PIC 雙面測試由 ficonTEC＋Teradyne 負責但速度太慢、目前多數未測；Insertion 3 ficonTEC 4 台、每台每天 500 顆（月約 6 萬顆）為瓶頸，[[2360_致茂（市）]] 為第二供應商；Insertion 4 由 [[7769_鴻勁精密（市）]]＋致茂、與交換晶片封在一起上電測試；FAU 原由 ADS Tech 供應，正認證 [[6187_萬潤（市）]] 與 MRSI（Mycronic）。
+- **NVIDIA CPO 測試與產能（講者參訪二林後轉述，信心中低）**：TSMC 每月約 500 片晶圓、每片約 600 顆 3.2T 光引擎，月產約 30 萬顆（約 9,000 台交換機），準備擴到每月 1,200 萬顆，主要新需求為超大型機櫃光互連。Insertion 1 由 TSMC 以 Advantest＋FormFactor 測試（年底裝機 58 台）；Insertion 2 EIC＋PIC 雙面測試由 ficonTEC＋Teradyne 負責但速度太慢、目前多數未測；Insertion 3 ficonTEC 4 台、每台每天 500 顆（月約 6 萬顆）為瓶頸，[[2360_致茂（市）]] 為第二供應商；Insertion 4 由 [[7769_鴻勁精密（市）]]＋致茂、與交換晶片封在一起上電測試；FAU 原由 ADS Tech 供應，正認證 [[6187_萬潤（櫃）]] 與 MRSI（Mycronic）。
 
 ![[報告_陽明交大陳智弘_OCP2026分享_20261130_p125.png]]
 
@@ -1198,7 +1232,7 @@ Goldman Sachs「The next mega trend in AI infrastructure」深入分析 GB300→
 ## 相關頁面
 
 - [[分析_CPO無源器件ELS_FAU與Shuffle專家訪談_20261030]]
-- [[1597_直得（櫃）]] — CPO Insertion 1～4 測試與主動光學對位的精密運動平台供應商（[[活動_直得1597_國泰CallMemo_20261105]]）
+- [[1597_直得（市）]] — CPO Insertion 1～4 測試與主動光學對位的精密運動平台供應商（[[活動_直得1597_國泰CallMemo_20261105]]）
 - [[2360_致茂（市）]] — Citi：CPO 客戶 1Q27 量產，Insertion 3 測試機需求 YoY 4～5 倍（[[報告_Citi_致茂2360_20261105]]）
 
 - [[分析_2026-10-15_台積電3Q26法說與AI硬體券商更新]]

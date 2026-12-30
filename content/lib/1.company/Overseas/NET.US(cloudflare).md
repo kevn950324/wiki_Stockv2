@@ -10,7 +10,7 @@ tags:
   - 環節/基礎建設
   - 主題/SASE
   - 主題/AI基礎建設
-updated: 2026-12-18
+updated: 2026-12-29
 aliases:
   - Cloudflare
   - NET
@@ -19,178 +19,178 @@ related_companies:
   - "[[CRWD.US(crowdstrike)]]"
   - "[[PANW.US(palo alto networks)]]"
   - "[[7765_中華資安（市）]]"
+  - "[[FTNT.US(fortinet)]]"
+  - "[[NVDA.US(nvidia)]]"
 ---
 
 # NET.US(cloudflare)
 
 ## 基本資料
 
-Cloudflare 是全球最大的邊緣網路（Edge Network）與零信任安全平台，總部位於美國舊金山，2009 年由 Matthew Prince（CEO）與 Michelle Zatlyn 創辦，2019 年在 NYSE 上市。公司最初以 CDN（內容遞送）與 DDoS 防護起家，演化為整合 SASE（Cloudflare One）、開發者邊緣平台（Workers/R2）、AI 推論（AI Gateway）的複合型基礎建設廠商。
+Cloudflare 經營一張遍布全球的邊緣網路（在各地機房就近處理流量的節點），網站與企業的流量先經過它再到源頭伺服器，它在這個位置上賣加速、防護與運算。起家業務是 CDN（內容遞送，把網頁內容快取在離使用者近的地方）和抗 DDoS（癱瘓式流量攻擊），之後擴展到三塊：企業零信任與 SASE（產品名 Cloudflare One）、開發者運算平台（Workers、R2），以及 AI 流量管理與邊緣推論。和純資安公司的差別是它自己擁有網路，和雲端大廠的差別是算力分散在大量節點上，而不是集中在大型資料中心。
 
-在 Anthropic Project Glasswing 成員中，Cloudflare 與 Zscaler 均公開披露參與。
+客戶結構是長尾加大客戶。匿名產業專家估約 80% 是中小客戶與免費用戶，約兩成企業客戶貢獻八成收入；月費低於約 200–300 美元的用戶幾乎不帶來獲利。同一訪談稱它覆蓋超過 20% 的網際網路，在反向代理（替網站擋在前面轉接流量）的流量中占 80% 以上。[[memo_notion_20260908_LLM_Agent_邊緣AI_CDN]]（expert estimate，原訪談日期未核）
 
-**近期財務規模（2026 年 6 月市場資料）**
+## 核心技術／競爭優勢
 
-| 指標 | 數值 | 來源 |
-|---|---|---|
-| 股價（2026-06-08） | $250.11 | Truist |
-| 評等 | Buy | Truist |
+**1. 同一套網路上跑所有服務。** CDN、WAF（網站應用防火牆）、抗 DDoS、零信任、邊緣運算都在同一平台，客戶不用串接多家產品，權限政策也能一處設定。匿名專家認為若客戶同時要零信任與 AI 安全，Cloudflare 可能是唯一能整合提供的廠商。[[memo_notion_20260908_LLM_Agent_邊緣AI_CDN]]、[[memo_Notion_AceCamp_零信任WAF與Agent安全_70568810_20261104]]（expert thesis）
 
----
+**2. 流量規模讓它更早看到攻擊、更快下規則。** 重大漏洞的防護規則多半部署在全網，免費與付費用戶都受保護。11 月的例子：追蹤到超過 50 個 AI 驅動的自動化滲透框架，每日請求量自 10-01 起成長約 30 倍；Java 解碼器漏洞 Java4Shell 揭露後一天內推出 WAF 規則（付費方案先上，免費方案當時仍在開發）。[[research_產業合作技術發表_2026-11-14]]、[[research_產業合作技術發表_2026-11-19]]（公司公告）
 
-## 核心業務
+**3. 加值服務幾乎吃閒置資源。** CDN 伺服器的 CPU、記憶體通常跑不滿，Workers 這類服務用虛擬化複用空閒資源，利潤率高；安全產品除研發人力外幾乎沒有額外硬體成本。[[memo_notion_20260908_LLM_Agent_邊緣AI_CDN]]（expert estimate）
 
-### 1. Cloudflare One（SASE / Zero Trust）
+**限制：** 單就 CDN，主要廠商技術差異不大，大客戶搬得走；CDN 客戶也不會自動買它的零信任產品，兩者可以分開採購。[[memo_notion_20260908_LLM_Agent_邊緣AI_CDN]]
 
-- 覆蓋 ZTNA、SWG、CASB、DLP、Email Security、Magic WAN
-- 連接「零信任」與邊緣網路的自然整合平台——所有流量先過 Cloudflare 全球 300+ 網路節點
-- Jefferies VAR 調查：NET 在 1Q26 是相對最佳表現的 SASE/資安廠商之一（-0.4% 季節性 delta，遠好於平均 -1.6%）
-- CyberArk（PANW）收購後，NET 在 VAR 中的 Agentic Identity 關注度相對 SAIL/OKTA 稍低
+## 產品與應用
 
-### 2. Workers / R2 / AI Inference（開發者邊緣平台）
+### 網路應用防護（WAF、API、機器人管理）
 
-- Workers：無伺服器邊緣運算，用於 AI Agent 部署的輕量執行環境
-- R2：對象儲存，兼容 AWS S3 API，無出口費用
-- AI Inference（AI Gateway）：在 Cloudflare 邊緣執行 AI 模型推論，管理 AI 請求流量、設定速率限制、注入安全政策
+這是 CDN 客戶幾乎都會一起買的部分。中信整理的 2025 年應用程式防護與反詐欺市占，Akamai 20% 居首、Cloudflare 8% 第二。[[報告_中信_AI密碼學PQC資安升級_20261215]]
 
-### 3. AI Gateway & Agentic AI 安全
+漏洞事件提高預算急迫性，但不等於立即營收。匿名專家指出，PHP2Shell 漏洞的防護規則連免費用戶都套用，效果是擴大用戶池，轉成付費企業客戶可能要一至兩季；較可能增加的是 WAF、機器人管理與 API 防護的加購。[[memo_Notion_AceCamp_零信任WAF與Agent安全_70568810_20261104]]（expert estimate／低信心）
 
-Truist（2026-06-08）的 Agentic Security Stack 中，NET 是「AI Gateway & Edge」類別的**唯一代表廠商**：
+### Cloudflare One（SASE／零信任）
 
-| 功能 | NET 的角色 |
-|---|---|
-| LLM 流量的全球邊緣過濾 | 在 300+ PoP 節點層攔截惡意 AI 請求 |
-| AI Gateway | 管控 LLM API 流量、記錄 / 監控 / 速率限制 |
-| MCP 安全 | Agentic 通訊的 MCP 協議安全（與 ZS 不同層次的防護） |
-| Agentic Guardrails | 在全球邊緣為 AI 代理人通訊設定政策護欄 |
+SASE 把企業網路連線與安全檢查合成一個雲端服務；零信任指每次存取都重新驗證身分，用來取代傳統 VPN。匿名專家稱它是進階安全產品中最主要的收入來源，客單價高，主要對手是 [[ZS.US(zscaler)]]。[[memo_notion_20260908_LLM_Agent_邊緣AI_CDN]]（expert estimate）
 
----
+通路調查顯示動能轉強，但規模仍落在 Palo Alto 之後：
 
-## 投資觀察
+- Wells Fargo 2Q26 代理商調查：業績高於計畫的代理商扣掉低於計畫者為 62%，是該調查追蹤以來最高，大型代理商更達 85%。SASE 市占變化方面，54% 受訪者認為 Cloudflare 在搶份額，Palo Alto 66%、Zscaler 34%。動能集中在較低階市場。[[Cybersec 260720 WF_2Q26 on-cycle security reseller survey]]
+- 同一調查中，有代理商成交一筆獨立 SKU 的 Cloudflare AI 安全加購（限制員工可送進大型語言模型的內容），約 6.5 萬美元。
+- Jefferies 1Q26 代理商調查：43% 高於計畫、43% 持平、14% 低於，淨值由前一季 48% 降到 29%，仍優於多數同業；SASE 領先者仍是 Palo Alto。[[報告_Jefferies_資安_20260416]]
 
-### Truist Buy 論點
+Cloudflare 另推出 Cloudflare One Stack，用 AI 代理協助客戶把 Zscaler、Netskope 等既有設定轉換過來，降低遷移門檻。[[memo_notion_20260908_Kimi_智譜_AI_Infra]]（expert）
 
-1. **架構護城河**：全球 300+ PoP 節點構成的「connect-and-protect」架構，是 SASE 競爭中最低延遲的方案
-2. **AI Edge 基礎建設**：Agentic AI 需要邊緣推論與邊緣安全，NET 是唯一兼具兩者的基礎建設廠商
-3. **開發者生態系**：Workers/R2 建立的開發者生態系是中長期成長飛輪，AI 代理人的輕量部署自然選擇
-4. **AI Gateway 訂閱化**：AI 請求流量管控是 SaaS 化訂閱服務，有高毛利潛力
+### Workers、Workers AI 與 AI Gateway
 
-### 主要風險
+- **Workers**：不用自己管伺服器的邊緣運算。超過九成企業大客戶有用，但在公司營收占比很小。
+- **R2**：物件儲存，相容 AWS S3 介面、不收資料流出費。
+- **Workers AI**：在邊緣節點跑模型。匿名專家估超過 80% 節點已裝 GPU（中國等地受合規限制），用中低階卡切成小單位共享，擅長小模型；直接 AI 收入很少，目前多半不獲利。內部使用的開源模型經硬體最佳化後可省 30–40% 資源。
+- **AI Gateway**：企業呼叫外部大型語言模型的中繼站，可記錄、限速、防資料外洩、設定不保留資料。
 
-- SASE 市場與 PANW / ZS 直接競爭，NET 的企業 SASE 規模仍不及兩者
-- 開發者平台業務高度依賴 AI 推論需求爆發的速度
+來源：[[memo_notion_20260908_LLM_Agent_邊緣AI_CDN]]、[[memo_notion_20260908_Kimi_智譜_AI_Infra]]、[[報告_Truist_MythosAndDaybreak_20260608]]。
 
----
+邊緣推論的商業需求還沒成形。可行場景是語意快取（問法不同、意思相同的問題共用答案）、簡單請求分流到小模型，以免每次都呼叫大模型。Akamai 走集中大型 GPU 叢集的重資產路線，Cloudflare 則隨需求線性擴充。面向 AI 代理的開發框架仍在預覽階段，團隊級正式使用估要半年到一年（9 月時點）。[[memo_notion_20260908_LLM_Agent_邊緣AI_CDN]]、[[memo_notion_20260908_Kimi_智譜_AI_Infra]]
 
-## 相關公司
+**大型算力合約讓公司變重。** 兆豐整理，公司簽下 86 億美元的大型合約，須先投入 23 億美元資本支出，硬體驗收後才開始計算 84 個月付款承諾，並採照付不議（不用也要付）。風險由「產能閒置」轉為「單一客戶履約」：該客戶 2028 年估占營收約兩成。每 1 美元資本支出對應 3.4 美元合約收入，高於 Akamai 同類合約的 2.1 美元（[[報告_兆豐_2027資安產業展望_20261224]]，estimate）。
 
-| 關係 | 公司 | 備註 |
-|---|---|---|
-| SASE 競品 | [[ZS.US(zscaler)]] | 同為 Glasswing 成員；SASE 市場競爭 |
-| SASE 競品 | [[PANW.US(palo alto networks)]] | PANW Prisma SASE 市占更大 |
-| AI 安全協作 | [[CRWD.US(crowdstrike)]] | QuiltWorks 生態系 |
-| 在地合作夥伴 | [[7765_中華資安（市）]] | 鎖定跨國企業與海外客戶（2026-12-03 Call Memo） |
+### AI 代理帶來的新入口
 
----
+- 11 月推出 Search for Agents，網站開啟後自動建立索引，供 AI 代理直接查詢。[[research_產業合作技術發表_2026-11-26]]
+- 收購 Human Native 團隊做新型機器人管理：網站主可選擇擋掉、放行或向爬取內容的 AI 收費。[[memo_notion_20260908_Kimi_智譜_AI_Infra]]（expert）
+- 12-02 收購開源密鑰管理工具 Varlock。[[research_產業合作技術發表_2026-12-03]]
+- NVIDIA 的代理安全平台，報導指由 NVIDIA 管主機上代理的行為、Cloudflare 管對外網路連線。[[memo_大叔美股筆記_NVIDIA_OpenShell代理安全_20261022]]（媒體轉述，中）
+- Truist 把它列為代理安全架構中「AI Gateway 與邊緣」類的代表廠商，並指 Cloudflare 與 Zscaler 已公開揭露參與 Anthropic 的 Project Glasswing（限定對象用 AI 模型做防禦性找漏洞的計畫）。[[報告_Truist_MythosAndDaybreak_20260608]]
 
-## 2026-11-04 零信任／WAF：需求至收入的轉換
+### 後量子密碼（PQC）
 
-[[memo_Notion_AceCamp_零信任WAF與Agent安全_70568810_20261104]]認為零信任與WAF可能較早取得事件驅動的安全預算，轉採購或需一至兩季；屬匿名專家estimate／低信心，不是Cloudflare訂單或公司財測。觀察新增大客戶、POC轉付費、WAF／Zero Trust加購與續約擴張，避免由漏洞新聞直接估當季收入。
+PQC 是能抵擋未來量子電腦破解的新加密法。Cloudflare 2022 年起對網站與 API 預設啟用，12 月時經它的人類瀏覽器流量 73% 已採用，9 月底它到客戶源頭伺服器那一段約 15%。12-03 把全面完成目標由 2029 年提前到 2027 年，2027 年初推出後量子版憑證機制，並要求關鍵供應商跟進。[[research_產業合作技術發表_2026-12-04]]、[[活動_統一投顧_資安產業PQC遷移_20261216]]、[[報告_GFHK_資安產業_20261208]]
 
-既有競爭關係仍以[[ZS.US(zscaler)]]、[[PANW.US(palo alto networks)]]等平台為比較；內部AI程式碼審查與token優化不視為已新增付費產品。來源漏洞與模型名稱未有一致識別，不據此提供修補或產品規格。驗證與反證見[[分析_零信任與WAF需求到付費轉換_20261104]]、[[技術_SASE]]。
+這個功能不另收費。好處是客戶舊系統改不動時，可先讓流量走 Cloudflare 完成對外加密，帶進新客戶或讓舊客戶擴大覆蓋範圍；實際金額上，要汰換硬體的防火牆廠受惠較大。[[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]、[[活動_統一投顧_資安產業PQC遷移_20261216]]（thesis）
 
-## 2026-11-30 SemiAnalysis：RSA 傳聞與憑證遷移
-
-- SemiAnalysis 引用 Cloudflare 統計：新簽發 TLS 憑證約 **40%** 仍使用 RSA（fact，經 SemiAnalysis 轉述）。
-- 市場傳聞 RSA-2048 與 NIST PQC 標準 ML-KEM／ML-DSA 可能被 AI 輔助的數學結果削弱（rumor，待驗證）。若成真，TLS 憑證、DNSSEC、DKIM 需在短期內更換，路徑為 RSA → ECC → PQC。
-- 投資含義（本頁判讀，低～中信心）：Cloudflare 作為大規模 TLS 終端與 DNS 業者，可承接憑證與加密遷移的流量和服務，WAF 也受 PHP2Shell 類漏洞的緊急修補需求帶動；但倉促遷移造成當機或錯誤設定，也是邊緣平台的營運風險。
-- 來源：[[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]]；框架見 [[分析_AI驅動資安支出2026]]。
-
-## 2026-12-04 PQC 傳聞釐清與 Cloudflare 定位（研究筆記）
-
-- **傳聞釐清**：11-30 Anthropic 發表 4 篇格密碼理論論文，核心結果是一個針對 ML-KEM／ML-DSA 背後數學的量子演算法，但要金鑰長度遠大於現行部署才比舊方法快；21 位密碼學家組成的 CIRG 判定不威脅現行標準，就算 2 的 1,000 次方次量子運算也不夠攻擊最小參數組，並建議不要因此延後遷移。週末流傳的「RSA-2048 已被破解」為誤傳。（fact／高）
-- **政策**：12-02 NSA 要求國安系統「立即加速」遷移，Cloudflare 與 Amazon、[[Anthropic（未）]]、Apple、Google、Microsoft、OpenAI、Oracle 聯名支持 NIST PQC 標準；Cloudflare、Google、Microsoft 承諾 2029 年完成全面遷移。CEO Matthew Prince 稱 PQC 或許更適合叫「後 AI」標準。
-- **定位**：Cloudflare 12-01 稱 73% 真人流量已使用 PQC。研究筆記認為對 CDN 與雲（Cloudflare、Akamai、AWS、Google、Microsoft），PQC 是「流量搬上來就等於完成遷移」的賣點與護城河，而非新的營收線。（thesis／中）
-- 在地合作：[[7765_中華資安（市）]] 與 Cloudflare 合作鎖定跨國企業與海外客戶。
-
-> [!warning] 本頁 2026-11-30 段落的傳聞狀態更新
-> 上段 SemiAnalysis（11-30）所列「RSA-2048 與 ML-KEM／ML-DSA 可能被削弱」屬傳聞；依 [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]] 引述 CIRG 評估，現行標準未被破解、ML-KEM／ML-DSA 照用，RSA-2048 被破解為誤傳。兩來源並列保留，以 CIRG 評估為較新判斷。
-
-- 來源：[[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]。
-
-## 2026-12-03 全面 PQC 遷移目標提前至 2027 年
-
-- GFHK 指出 Cloudflare 於 12-03 把全面 PQC 遷移目標由 2029 年提前兩年至 2027 年，並把 PQC 要求延伸到供應商（fact，中高）。上段研究筆記所記「2029 年完成」為 12-02 聯名時的承諾，本次為更新。
-- GFHK 以此作為 PQC 遷移加速、拉動防火牆、ADC、HSM 等硬體汰換的訊號之一。
-- 來源：[[報告_GFHK_資安產業_20261208]]
-
-## 2026-12-16 統一投顧資安產業會議：PQC 過渡期受惠與評價觀點
-
-- **PQC 採用數據與收費（fact＋thesis／中）**：Cloudflare 12 月前端人類流量採用 PQC 比例達 73%，9 月底源頭端採用比例約 15%；PQC 屬於免費／內建功能，不額外收費亦不獨立以量計價，營收貢獻來自過渡期新客戶導入與既有客戶擴大網路覆蓋範圍。
-- **定位與評價（券商觀點／中）**：邊緣雲代理因部署快屬概念受惠（依網安營收占比排序次於 [[ZS.US(zscaler)]]），但潛在實際金額小於實體防火牆廠商；先前推薦已到價，高評價下不建議追高，主張等待拉回布局。
-- 來源：[[活動_統一投顧_資安產業PQC遷移_20261216]]（統一投顧，2026-12-16）。
-
-## 來源
-
-- [[活動_統一投顧_資安產業PQC遷移_20261216]] — 統一投顧資安產業會議，2026-12-16；9 月底源頭端 PQC 採用 15%、PQC 免費不額外收費、已到價不追高。
-- [[報告_GFHK_資安產業_20261208]] — 廣發證券（香港），2026-12-07；Cloudflare PQC 遷移目標提前至 2027 年。
-
-- [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]] — Notion 主題頁，2026-12-04；CIRG 評估、NSA／8 巨頭聲明、73% 真人流量已用 PQC。
-
-- [[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]] — SemiAnalysis 電子報，2026-11-30；新 TLS 憑證約 40% 為 RSA、RSA／PQC 傳聞與遷移風險。
-
-- [[memo_Notion_AceCamp_匿名_Agent資安零信任與用量收費_70569192_20261114]] — 2026-11-14（Notion 日期），資安產業專家比較。多雲邊緣防護與實際合約消耗仍待驗證。判讀見 [[分析_AI商業化從交付到變現的五項檢查_20261118]]。
-
-- [[memo_Notion_AceCamp_零信任WAF與Agent安全_70568810_20261104]] — 2026-11-04日期欄，匿名專家，原訪談日未核。
-
-- [[memo_AceCamp_Akamai_CPU算力與MaaS_20260930]] — AceCamp Tech匿名專家訪談，2026-09-30；主體為Akamai，Cloudflare僅為競品比較，能力與份額說法未經確認。
-
-- [[報告_Truist_MythosAndDaybreak_20260608]] — Truist，Rise of the Models（Cloudflare Buy），2026-06-08
-- [[報告_Jefferies_資安_20260416]] — Jefferies VAR Survey（NET 相對強勁），2026-04-16
-
-- [[Cybersec 260608 Truist_The age of Mythos & Daybreak]]（2026-06-08）
-- [[Cybersec 260710 WF_Preventive security sees temporary boost]]（2026-07-10）
-- [[Cybersec 260720 WF_2Q26 on-cycle security reseller survey]]（2026-07-20）
-
-- [[memo_大叔美股筆記_NVIDIA_OpenShell代理安全_20261022]]（2026-10-22）
-
-- [[活動_中華資安7765_國泰CallMemo_20261203]]（2026-12-03）
-
-- [[報告_中信_AI密碼學PQC資安升級_20261215]]（2026-12-15）
-
-## 相關頁面
-
-- [[技術_後量子密碼PQC]]
-- [[時程_2026AI軟體與軍工AIoT催化劑]] — 2026-12-02 NSA／8 巨頭 PQC 聲明節點
-- [[8932_智通（櫃）]]
-- [[分析_AI驅動資安支出2026]]
-- [[技術_SASE]]
-
-- [[技術_邊緣AI]]
-- [[分析_20260930專家紀要公司辨識與商業化驗證]]
-
-## 2026-09-30 Akamai訪談中的競品比較
-
-[[memo_AceCamp_Akamai_CPU算力與MaaS_20260930]] 的主體高度指向Akamai（AKAM，未建頁），不是Cloudflare或Zscaler訪談。受訪者將Akamai的GPU VM／核心計算定位與Cloudflare的邊緣推論比較，偏好前者的底層算力需求；這是expert thesis，不是Cloudflare經營事實。
-
-> [!warning] 競品資料的適用邊界
-> 「未聽說Cloudflare銷售新GPU」不等同沒有GPU服務或未投資；「WAF份額平分」未定義地區、客群與市場分母，不能填入市占率。訪談列安全收入70%–80%／20%–30%及低個位數增速屬受訪主體口徑，不寫成Cloudflare財務。
+背景：11 月底市場傳言 AI 研究已動搖 RSA 與新標準 ML-KEM／ML-DSA（當時新簽發的網站憑證仍有約 40% 用 RSA）。其後密碼學界評估現行標準未被破解，RSA 遭破解是誤傳；Cloudflare 說明該攻擊需要遠超現況的量子硬體。[[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]]、[[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]、[[research_產業合作技術發表_2026-12-01]]
 
 ## 圖片 / 架構圖
 
+![[Cybersec 260720 WF_2Q26 on-cycle security reseller survey_042.png]]
+
+*圖：Wells Fargo 代理商調查，各廠 SASE／SSE 份額變化（深紫為搶得份額、深紅為流失）。Cloudflare（NET）54% 認為在增加、11% 認為在流失，僅次於 Palo Alto。（2026-07）*
+
 ```mermaid
 flowchart LR
-    A[應用與AI請求] --> W[Workers／邊緣推論]
-    A --> G[AI Gateway／流量管理]
-    A --> Z[零信任與安全政策]
-    classDef customer fill:#fff3bf,stroke:#f08c00,color:#111;
-    classDef core fill:#a5d8ff,stroke:#1c7ed6,color:#111;
-    class A customer;
-    class W,G,Z core;
+    U["使用者、員工、AI 代理"] --> E["Cloudflare 邊緣節點"]
+    E --> S["WAF、抗 DDoS、零信任"]
+    E --> D["Workers、Workers AI、AI Gateway"]
+    S --> O["客戶網站與內部系統"]
+    D --> M["外部大型語言模型"]
+    D --> O
 ```
 
-圖說：Cloudflare的開發者執行、AI流量管理與安全政策是不同服務層；不能把這些能力直接等同出租整台GPU VM。本次來源無圖，使用功能示意。
+*圖：Cloudflare 在流量路徑上的位置。功能示意。*
 
-### 2026-10-22 NVIDIA 代理安全平台
+## 供應鏈位置
 
-- Cloudflare 未列在 NVIDIA 投影片，但報導指雙方分工：NVIDIA 管主機層行為、Cloudflare 管網路對外連線。來源：[[memo_大叔美股筆記_NVIDIA_OpenShell代理安全_20261022]]（大叔美股筆記，2026-10-22；整理媒體報導與作者觀點，信心中）
+**上游：頻寬與硬體。** 頻寬成本來自電信業者（ISP）。匿名專家指 AI 使流量大增、ISP 成本上升；基礎雲廠把資源轉向利潤更高的 AI 而調高 CDN 價格，軟體服務型業者則在 ISP 成本傳導後才跟進。Akamai 訪談稱 CDN 在 2026 上半年漲價約 3%，Cloudflare 也有不同形式的調整。[[memo_notion_20260908_LLM_Agent_邊緣AI_CDN]]、[[memo_AceCamp_Akamai_CPU算力與MaaS_20260930]]（expert）
+
+**下游：網站、企業與開發者。** 大企業常透過代理商或系統整合商採購；[[7765_中華資安（市）]] 與 Cloudflare 合作鎖定跨國企業與海外客戶。[[活動_中華資安7765_國泰CallMemo_20261203]]
+
+**競爭分三條線：**
+
+- CDN 與 WAF：Akamai 為主要對手，Akamai 受訪者稱雙方在雲端 WAF 大致平分（未定義市場範圍，不能當市占）。
+- SASE：Zscaler、Palo Alto、Netskope、Fortinet。身分安全等專業領域仍由傳統資安廠主導。[[memo_Notion_AceCamp_匿名_Agent資安零信任與用量收費_70569192_20261114]]
+- 代理執行環境：雲端大廠與模型公司。Anthropic 推出代管代理服務後，匿名專家認為若代理都跑在模型公司機房，Cloudflare 會退化成只提供頻寬；但企業多模型部署與資料在地合規又支撐中介層的價值。[[memo_notion_20260908_Claude_Managed_Agents_GPT]]（expert thesis）
+
+- 相關主題：[[技術_SASE]]、[[技術_後量子密碼PQC]]、[[技術_邊緣AI]]、[[分析_AI驅動資安支出2026]]、[[分析_零信任與WAF需求到付費轉換_20261104]]
+- 供應鏈頁：本庫尚無資安或邊緣網路的供應鏈頁。
+
+## 相關公司
+
+| 公司 | 關係 | 說明 |
+|---|---|---|
+| [[ZS.US(zscaler)]] | SASE 主要競爭者 | 雲原生零信任專業廠，節點投入較少 |
+| [[PANW.US(palo alto networks)]] | SASE 競爭者 | 大型企業市場領先 |
+| [[FTNT.US(fortinet)]] | SASE 競爭者 | WF 調查指 Cloudflare 在 SASE 份額動能上升、超越 Fortinet |
+| [[CRWD.US(crowdstrike)]] | 資安平台同業 | 身分與端點安全由這類專業廠主導 |
+| [[NVDA.US(nvidia)]] | 代理安全分工 | NVIDIA 管主機、Cloudflare 管對外連線 |
+| [[7765_中華資安（市）]] | 在地合作夥伴 | 跨國企業與海外客戶 |
+| Akamai | CDN／WAF 競爭者 | 無公司頁 |
+
+## 時間軸
+
+| 時間 | 事件 | 為什麼重要 |
+|---|---|---|
+| 2022 | 網站與 API 預設啟用後量子加密 | PQC 流量基礎的起點 |
+| 2026-11 | Search for Agents | 切入 AI 代理讀取網站的入口 |
+| 2026-12-02 | 併 Varlock | 補開發者平台的密鑰管理 |
+| 2027 年初 | 推出後量子版憑證機制 | 憑證體系遷移的第一步 |
+| 2027 | 全產品完成 PQC | 比原承諾早兩年 |
+
+→ 跨公司時程見 [[時程_2026AI軟體與軍工AIoT催化劑]]
+
+## 風險與注意事項
+
+> [!warning] 風險
+> - **中介層被繞過**：代理若整套代管在模型公司或雲端大廠，邊緣平台的價值縮小。
+> - **AI 投入回收慢**：邊緣 GPU 需新增投資，付費意願低。
+> - **大型企業 SASE 競爭**：Palo Alto 與 Zscaler 仍主導大案。
+> - **服務中斷**：2025 年 Cloudflare 與其他大廠都發生過中斷，大客戶會保留備援供應商。[[memo_Notion_AceCamp_匿名_Agent資安零信任與用量收費_70569192_20261114]]（expert）
+> - **加密遷移失誤**：倉促更換憑證造成設定錯誤，對 TLS 終端業者是營運風險。
+> - **資料性質**：本頁客戶結構、GPU 部署、收入組成來自匿名專家訪談，非公司揭露。
+
+## 來源
+
+- [[報告_兆豐_2027資安產業展望_20261224]]（2026-12-24）
+- [[報告_康和_矽智財PUF市場擴張_20261223]]（2026-12-23）
+- [[活動_統一投顧_資安產業PQC遷移_20261216]]（2026-12-16）
+- [[報告_中信_AI密碼學PQC資安升級_20261215]]（2026-12-15）
+- [[報告_GFHK_資安產業_20261208]]（2026-12-07）
+- [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]（2026-12-04）
+- [[活動_中華資安7765_國泰CallMemo_20261203]]（2026-12-03）
+- [[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]]（2026-11-30）
+- [[memo_Notion_AceCamp_匿名_Agent資安零信任與用量收費_70569192_20261114]]（2026-11-14）
+- [[memo_Notion_AceCamp_零信任WAF與Agent安全_70568810_20261104]]（2026-11-04）
+- [[memo_大叔美股筆記_NVIDIA_OpenShell代理安全_20261022]]（2026-10-22）
+- [[memo_AceCamp_Akamai_CPU算力與MaaS_20260930]]（2026-09-30）
+- [[memo_notion_20260908_LLM_Agent_邊緣AI_CDN]]（2026-09-08）
+- [[memo_notion_20260908_Kimi_智譜_AI_Infra]]（2026-09-08）
+- [[memo_notion_20260908_Claude_Managed_Agents_GPT]]（2026-09-08）
+- [[Cybersec 260720 WF_2Q26 on-cycle security reseller survey]]（2026-07-20）
+- [[Cybersec 260710 WF_Preventive security sees temporary boost]]（2026-07-10）
+- [[Cybersec 260608 Truist_The age of Mythos & Daybreak]]（2026-06-08）
+- [[報告_Truist_MythosAndDaybreak_20260608]]（2026-06-08）
+- [[報告_Jefferies_資安_20260416]]（2026-04-16）
+- [[research_產業合作技術發表_2026-12-04]]（2026-12-04）
+- [[research_產業合作技術發表_2026-12-03]]（2026-12-03）
+- [[research_產業合作技術發表_2026-11-14]]（2026-11-14）
+- [[research_產業合作技術發表_2026-12-01]]（2026-12-01）
+- [[research_產業合作技術發表_2026-11-26]]（2026-11-26）
+- [[research_產業合作技術發表_2026-11-19]]（2026-11-19）
+
+- [[memo_Notion_AceCamp_PaloAlto平台化與PQC換機專家訪談_70570512_20261218]]（2026-12-18）
+
+## 相關頁面
+
+- [[Anthropic（未）]]
+- [[分析_AI商業化從交付到變現的五項檢查_20261118]]
+- [[8932_智通（櫃）]]
+- [[分析_20260930專家紀要公司辨識與商業化驗證]]

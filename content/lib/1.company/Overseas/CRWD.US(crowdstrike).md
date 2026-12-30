@@ -9,11 +9,10 @@ tags:
   - 產業/資安
   - 環節/SaaS平台
   - 主題/AI驅動資安
-updated: 2026-12-07
+updated: 2026-12-30
 aliases:
   - CrowdStrike
   - CRWD
-  - 群眾罷工
   - Fiddler
   - Fiddler AI
   - Falcon Observe
@@ -27,266 +26,232 @@ related_companies:
   - "[[MA.US(mastercard)]]"
   - "[[OKTA.US(okta)]]"
   - "[[7765_中華資安（市）]]"
+  - "[[NVDA.US(nvidia)]]"
+  - "[[AMZN.US(amazon)]]"
+  - "[[MSFT.US(microsoft)]]"
+  - "[[OpenAI（未）]]"
 ---
 
 # CRWD.US(crowdstrike)
 
 ## 基本資料
 
-CrowdStrike Holdings 是全球最大的雲原生終端安全與 AI 驅動資安平台，總部位於美國德州奧斯汀，2011 年由 George Kurtz（CEO）等人創辦，2019 年在 NASDAQ 上市。公司以 Falcon 平台起家，覆蓋終端偵測與回應（EDR）、身份安全（Identity）、雲端安全（Cloud Security）與 SIEM，2026 年以「AI-native 資安平台」定位主導資安整合浪潮，並在 Anthropic 的 Project Glasswing 中擔任 12 家創始合作夥伴之一（資安廠商僅 CRWD 與 PANW 兩家入選）。
+CrowdStrike 是以端點安全起家的資安軟體公司，總部在美國德州奧斯汀，執行長 George Kurtz 是創辦人。端點指員工電腦與伺服器；公司在每台裝置裝一個輕量感測程式，把行為資料送上雲端分析，發現攻擊就阻擋。這類產品稱為 EDR（端點偵測與回應），比只比對病毒碼的傳統防毒多了行為判斷與事後追查。
 
-**近期財務規模（截至 2026 年 6–7 月市場資料）**
+它的生意模式是**一個感測程式、多個付費模組**。客戶裝好 Falcon 平台後，加買雲端、身分、日誌分析或 AI 防護，只需開通授權，不必再部署一次。截至 2026 年 7 月的會計季度，採用六個、七個、八個以上模組的訂閱客戶分別占 51%、35%、26%；營收約 65% 來自美國、35% 來自海外（[[活動_CrowdStrike_FY2027Q2法說_20260826]]，AI 逐字稿）。
 
-| 指標 | 數值 | 來源 |
-|---|---|---|
-| 市值（2026-06-10） | ~$167-176B | BMO / Truist |
-| 股價（2026-06-10） | $691.53 | BMO |
-| NTM EV/FCF（2026-06） | 83.5x | BMO |
-| FCF Margin（CY2026E） | 30.0% | BMO |
-| FCF Margin（CY2027E） | 32.3% | BMO |
-| Revenue Growth（CY2026E） | 23.3% | BMO |
-| Revenue Growth（CY2027E） | 21.7% | BMO |
-| EV/CY27E Revenue | 22.9x | BMO |
+和同業最大的差別在切入點。[[PANW.US(palo alto networks)]] 從防火牆往外擴，[[ZS.US(zscaler)]] 從雲端網路檢查點往外擴，CrowdStrike 則從端點往外擴，網路安全是它最明顯的缺口。2026 年 11 月 23 日，公司宣布以約 439 億美元全股票收購 Zscaler，就是要補這一塊（[[research_產業合作技術發表_2026-11-24]]，摘自官方公告）。
 
----
+公司會計年度約在 1 月底結束，FY27 涵蓋 2026 年 2 月至 2027 年 1 月。下文的 ARR 指年度經常性收入，也就是手上訂閱合約換算成一年的金額。
 
-## 核心產品 / 競爭優勢
+## 核心技術／競爭優勢
 
-### Falcon 平台：資安整合的整合核心
+**1. 端點位置本身就是資料來源。** Falcon 部署在數億台裝置上，持續產生行為與攻擊資料。管理層說公司累積約 15 年的威脅資料，並用來訓練自己的模型。AI 模型人人買得到，標註過的真實攻擊資料買不到，這是它認為前沿模型公司難以直接取代它的原因（公司說法）。
 
-Falcon 是 CRWD 的單一雲原生平台，覆蓋終端（EDR）、身份、網路、雲端、資料與 SIEM 六大領域，是目前資安市場中整合廣度最高的平台之一。
+**2. 換掉端點產品的代價高，客戶很少離開。** 感測程式要在每台裝置上重新部署，企業不會輕易更換。Evercore 的一家通路夥伴表示，約 100 家企業客戶的樣本中沒有流失（[[Cybersec 260707 Evercore_Cybercheck round 1]]，單一通路說法）；Barclays 訪談的通路也說，即使對手打折，它的端點續約仍然穩固（[[Cybersec 260707 Barclays_Security VaR Call]]）。
 
-| 產品模組 | 說明 |
-|---|---|
-| Falcon EDR（Insight） | 業界領先終端偵測與回應；Kernel 層部署，替換成本極高 |
-| Charlotte AI | AI 驅動的安全分析，自然語言查詢與自動化調查 |
-| AIDR（AI Detection & Response） | AI 自動化偵測與回應，可完全接管 Tier-1/Tier-2 SOC |
-| AgentWorks | 構建 Agentic Security Workforce 的工具集 |
-| Falcon Identity | 身份威脅偵測（ITDR），含 CyberArk 整合 |
-| Falcon Cloud Security | CSPM / CWPP / AI-SPM |
-| Falcon SIEM / Next-Gen SIEM | 集中記錄分析與威脅相關性 |
-| Charlotte AI Agentic SOC | 自主運行完整 SOC 工作流，無需人工干預 |
+**3. 自產資料讓日誌平台便宜又好上手。** SIEM 是把各系統日誌集中分析的平台，傳統上按資料量收費，愈用愈貴。CrowdStrike 的端點資料本來就在平台內，每個客戶都已預先啟用新一代 SIEM，只要付費開通。對自家產生的資料採不同計價，使它能用價格挑戰舊產品。
 
-### 護城河分析
+**4. Falcon Flex 降低加買門檻。** Flex 是一筆可在各模組間挪用的預付額度。客戶由一般訂閱改成 Flex，期末 ARR 平均增加 40% 以上；第一次加購平均發生在八個月後。它也有副作用：每份 Flex 合約綁定單一通路夥伴，其他夥伴想加賣模組時會受限（Evercore）。
 
-1. **資料飛輪**：Falcon 平台每天處理超過 5 兆個安全事件，形成競爭對手難以複製的遙測資料飛輪，驅動 AI 模型持續進化
-2. **Kernel 層部署**：EDR 在作業系統最底層運行，客戶替換需要全面重建，是結構性黏性的來源（2024 年 CrowdStrike 藍屏事件反而驗證了依賴度之深）
-3. **Project Glasswing 首選**：Anthropic 的封閉式 Mythos 防禦聯盟，資安廠商僅 CRWD 與 PANW 兩家入選 12 個創始夥伴，是資安界的最高信任背書
-4. **AI-SOC 先發**：Falcon 已部署 Charlotte AI 在生產環境中完整接管 SOC Tier 1/2 工作，可觀測案例已達 100K+ 次自主調查（UBS Gartner 峰會，2026-06）
+**5. 與前沿模型公司站在合作端。** Anthropic 在 2026 年 4 月成立 Project Glasswing，讓少數審核過的組織用 Mythos 模型做防禦。CrowdStrike 與 Palo Alto Networks 都名列 12 家創始成員（[[報告_Truist_MythosAndDaybreak_20260608]]）。計畫後來由約 50 家擴大到約 200 家，因此這是早期優勢，不是獨占資格。
 
----
+## 產品與應用
 
-## Project QuiltWorks（2026 年重大里程碑）
+### 各產品線規模
 
-QuiltWorks 是 CRWD 於 2026 年 4 月 23 日發布的業界聯盟，整合 Anthropic 與 OpenAI 的前沿模型，以 AI 驅動的方式掃描、優先排序並大規模修補企業應用程式中的漏洞。
+| 產品線 | 解決什麼問題 | 規模與動能（FY27 第二季末） |
+|--------|--------------|------------------------------|
+| 端點安全 | 偵測並阻擋裝置上的攻擊 | 核心業務，成長連續四季加速；管理層稱約一半市場仍用傳統防毒 |
+| 雲端安全 | 保護雲端主機與容器的執行過程 | ARR 逾 9.05 億美元，年增逾 29%；11 月底公司宣布突破 10 億美元 |
+| 新一代 SIEM | 取代舊日誌平台，作為資安營運中心的底座 | ARR 逾 6.95 億美元，年增約 60% |
+| 身分安全 | 控管人、程式與 agent 的權限 | ARR 逾 5.85 億美元，年增 34% |
+| 曝險管理 | 找出漏洞並排定修補順序 | 曾揭露 ARR 逾 3 億美元（2025 年中，Wells Fargo 視為舊數字） |
+| AIDR | 監看與阻擋 AI 工具及 agent 的風險 | 金額未揭露；ARR 一季內接近三倍 |
 
-| 要素 | 內容 |
-|---|---|
-| 啟動日期 | 2026-04-23，5 月擴大規模 |
-| AI 模型夥伴 | Anthropic（Mythos）+ OpenAI（GPT-5.5-Cyber） |
-| 系統整合商 | Accenture、EY、IBM、Kroll 等全球頂級 SI |
-| 核心能力 | 「可利用性」（exploitability）優先排序，取代 CVSS 靜態評分 |
-| 服務流程 | Assessment → AI 掃描 → 風險排序 → 指引修補 → 驗證 |
-| 需求訊號 | Kroll 報告 90%+ 客戶已遭遇 AI 相關資安事件 |
-| CEO 引言 | "48 million vulnerabilities were found" via QuiltWorks 合作夥伴回饋（George Kurtz，2026） |
-| 商業意涵 | 板級風險報告推高 ASP，強化平台整合敘事，CrowdStrike 成為 CISO-to-Board 的核心對話廠商 |
+*來源：[[活動_CrowdStrike_FY2027Q2法說_20260826]]；曝險管理為 [[Cybersec 260710 WF_Preventive security sees temporary boost]]。各線有交叉銷售，不宜與公司總 ARR 直接相加。雲端安全突破 10 億美元見 [[research_產業合作技術發表_2026-12-01]]。*
 
-![[報告_JPMorgan_資安_20260427_004.png]]
-*JPMorgan（2026-04-27）：Project Glasswing 聯盟架構——52 個審核組織包含 12 家創始夥伴（CRWD、PANW、AWS、Apple、Broadcom、Cisco、Google、JPMorganChase、Linux Foundation、Microsoft、NVIDIA），CRWD 是唯二資安廠商之一。*
+公司總 ARR 在 FY27 第三季末為 62.61 億美元，年增 27%，成長連續五季加速；採用 Flex 的帳戶 ARR 為 27.9 億美元，約為一年前的兩倍（[[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]]）；同季使用六個、八個以上模組的客戶占比升到 52%、26%（[[報告_兆豐_2027資安產業展望_20261224]]）。加速的背景是企業想導入 AI，卻卡在資安、合規與資料外洩的疑慮。
 
----
+### AI agent 防護：Falcon Guardian
 
-## 券商評等與目標價
+CrowdStrike 的主張是 agent 在端點上推理、規劃與執行，所以防護也該放在端點。Falcon Guardian 於 2026 年 9 月 1 日發表，沿用既有感測程式，延伸自 2025 年收購的 Pangea。Pangea 只檢查人輸入的提示詞，Guardian 則處理會自己行動的 agent（[[research_CrowdStrike_Agent防護_20261005]]）。
 
-| 報告日 | 券商 | 評等 | 目標價 | 當時股價 | 備註 |
-|---|---|---|---|---|---|
-| 2026-04-27 | J.P. Morgan | Overweight | — | $448.13 | Weapons of Mass Disruption 報告 |
-| 2026-06-08 | Truist Securities | Buy | — | $671.02 | Rise of the Models |
-| 2026-06-10 | BMO Capital Markets | Outperform | $745 | $691.53 | 上漲空間 7.7% |
-| 2026-06-09 | UBS | 正面 | — | — | Gartner 峰會正面 |
+它做四件事：
 
----
+- **盤點**：在 Windows 與 macOS 找出已核准與私自安裝的 agent，並記錄由誰部署。
+- **看見過程**：把提示詞、身分、工具呼叫一路串到系統動作。
+- **控制准入**：規定哪些 agent 可以在受管裝置上執行。
+- **偵測與回應**：發現攻擊時重建執行鏈，並判斷影響範圍。
 
-## 估值比較（2026-06，BMO）
+集中控管 AI 流量的 AI Gateway，以及 24 小時託管服務，新聞稿用的是「將提供」，發表時尚未上市。
 
-![[報告_BMO_資安可觀測性_20260612_001.png]]
-*BMO（2026-06-12）：AI 感知度 vs 估值象限——CRWD 與 PANW 被歸類「感知安全領導者」，平均 NTM EV/FCF 62.6x，遠高於 AI 落後者板塊的 13x。*
+AIDR 是獨立計價的模組，不取代 EDR。客戶取得固定 token 額度，超出再加購，並可從 Flex 扣抵。管理層認為這項業務有機會超過 EDR，理由是未來每人可能對應約 90 個 agent，這是公司願景而非預測數字。
 
-| 指標 | CRWD | PANW | ZS | RBRK | DDOG |
-|---|---|---|---|---|---|
-| EV/CY26 Rev | 27.9x | 16.6x | 5.1x | 8.6x | 18.3x |
-| EV/CY27 Rev | 22.9x | 14.2x | 4.4x | 7.1x | 15.2x |
-| EV/CY26 FCF | 93.1x | 44.3x | 21.5x | 47.5x | 69.5x |
-| EV/CY27 FCF | 71.0x | 36.4x | 17.3x | 34.6x | 56.4x |
-| Rev Growth CY26 | 23.3% | 22.4% | 20.9% | 26.3% | 26.8% |
-| FCF Margin CY27 | 32.3% | 38.9% | 25.6% | 20.4% | 26.9% |
+2026 年 11 月 3 日又補上兩塊：
 
-（來源：BMO 2026-06-12，FactSet）
+- **原生進入 Claude Cowork**：Guardian 可部署在 [[Anthropic（未）]] Claude Cowork 的執行環境內，支援 Windows 與 Mac，未給正式上市日。
+- **收購 Fiddler**：Fiddler 追蹤 agent 的決策、行為漂移、幻覺與 token 用量，併入後名為 Falcon Observe。Guardian 管 agent 是否安全，Observe 管 agent 是否可信。金額未揭露，預計 FY27 第四季完成（[[research_產業合作技術發表_2026-11-10_2]]）。
 
----
+### 用 AI 做防守：QuiltWorks、Charlotte AI 與 SafeMind
 
-## 2026Q2 資安通路與 AI 安全更新
+這組產品與 Guardian 相反，是用 AI 協助防守，不是防護 AI 本身。
 
-- Truist（2026-06-08）將 CRWD 列為 AI-native 平台首選，重點在 Falcon、Charlotte AI、AgentWorks 與 QuiltWorks 的資料／工作流飛輪；Project Glasswing 創始夥伴地位屬券商 thesis，非公司財務承諾。
-- UBS（2026-06-09）與 Wells Fargo（2026-07-10／07-20）均觀察到企業優先採用既有平台；AI-SOC、自動化調查與端點／雲端控制點的採購優先於全面自動修補。Wells Fargo 調查的整體通路 2Q26 加權「高於計畫」淨比率為 +39%，但非 CRWD 單一公司財測。
-- Evercore（2026-07-07）與 Barclays（2026-07-07／07-10）指出 PANW、CRWD 的平台化與 XSIAM／AI-SOC 需求仍具韌性；競爭重點轉向 SIEM、暴露管理與 AI 控制點整合。
+- **Project QuiltWorks** 是 2026 年 4 月 23 日成立的產業聯盟，處理前沿模型大量找出的漏洞。它用「能否被實際利用」排序，不只看通用嚴重度分數，再由系統整合商協助修補。成員由 Accenture、EY、IBM、Kroll、OpenAI 等擴大到 25 家以上，6 月加入 AWS 與 Atos。8 月時合作中的案源接近 4 億美元；這是潛在合約總值，不是已簽訂單。
+- **Falcon IQ** 於 8 月 31 日發表，以 50 個以上 agent 自動化 QuiltWorks 的評估、排序與修補流程，採用 [[NVDA.US(nvidia)]] 的 Nemotron 開放模型。
+- **Charlotte AI** 自動調查告警，AgentWorks 讓客戶自建資安 agent。Wells Fargo 訪談的一家整合商提到，一筆合約中的 AI 部分占平台投資 10–15%（[[Cybersec 260720 WF_2Q26 on-cycle security reseller survey]]，單一案例）。
+- **SafeMind** 與 NVIDIA 合作，讓攻擊模型與防守模型在模擬環境反覆對抗。公司內部測試稱，其中一個模型比領先的前沿模型更準確，成本低 99%，尚無第三方驗證。
 
-## Agent 端防護：Falcon Guardian（2026-09-01 發表，網路搜尋補強）
+### 曝險管理：攻進傳統漏洞掃描
 
-CRWD 的主張是「端點是 AI agent 推理、規劃與執行的地方」，因此把 agent 防護放在既有 Falcon 感測器上，而不是另架網路檢查點。Falcon Guardian 定位為 AIDR（AI Detection and Response），延伸 2025 年收購的 Pangea：Pangea 原本只防護人輸入的 prompt，Guardian 擴大到會自行行動的 agent（CPO AJ Shipley：「agents don't type, they act」）。來源：[[research_CrowdStrike_Agent防護_20261005]]（公司新聞稿、Channel Insider，2026-09）。
+感測程式除了保護裝置，也能順便盤點漏洞，並掃描附近未受管的路由器與交換器，不必另外布建硬體。Wells Fargo 因此把 CrowdStrike 列為 Tenable 最直接的威脅，並從通路得知它搭售漏洞管理時，實質折扣約五成。它的弱點是需登入系統的深度掃描、工控與實體隔離環境，高階客戶短期不易整批轉移。
 
-| 功能 | 內容 | 狀態 |
-|---|---|---|
-| AI Agent Discovery and Inventory | Falcon 感測器在 Windows／macOS 找出已核准與影子 agent（含執行中與休眠），記錄部署者與安全狀態 | 隨發表推出 |
-| Agent Runtime Visibility | 把 prompt、身份、工具呼叫、skill 使用串到下游系統動作，形成完整執行圖 | 隨發表推出 |
-| Agent Access Controls | 定義哪些 agent 可在受管裝置上執行，封鎖未授權 agent | 隨發表推出 |
-| Runtime Detection and Response | 偵測針對 agent 的攻擊與惡意 agent 行為，即時重建執行鏈並判斷影響範圍 | 隨發表推出 |
-| AI Gateway（含 MCP） | 集中控管企業 AI 流量，套用 Falcon 安全脈絡 | 新聞稿用「Will provide」，未上市 |
-| Falcon Complete／OverWatch for Guardian | 24/7 託管偵測回應與威脅獵捕延伸到 agent 活動 | 新聞稿用「Will deliver」 |
-| Next-Gen SIEM 整合 | agent 資料以第一方資料進 SIEM；公司稱 agent 遙測量比傳統應用高數個數量級 | 隨發表推出 |
+另一項延伸是後量子密碼。遷移的第一步是找出哪裡還在用舊加密，CrowdStrike 於 2026 年 12 月 3 日在 Falcon for IT 推出憑證盤點與後量子整備工具，沿用既有感測程式列出端點上的加密元件，並標出 RSA、ECC 等易被量子電腦破解的演算法（[[research_產業合作技術發表_2026-12-04]]）。
 
-- **AI for security 同場發表**：Falcon IQ（2026-08-31）以 NVIDIA Nemotron 與 Charlotte AI AgentWorks 驅動 50+ 個 agent，把 QuiltWorks 評估、排序、修補流程產品化給合作夥伴；SafeMind 為與 NVIDIA 共同打造的攻防共演化 agentic 系統。這兩者是「用 AI 防守」，與 Guardian「保護 agent」是不同預算。
-- **生態位置**：Okta 的 Shadow AI Agent Discovery for Endpoints 透過 Falcon Discover 偵測本機 agent 與 MCP server（EA 中，GA 目標 2026Q4）；CRWD 也是 Okta 發起的 Blueprint Alliance 創始成員（2026-09-22）。來源：[[research_Okta_Zscaler_Agent防護更新_20261005]]。
-- **未揭露**：Guardian 定價、ARR 與客戶數；AI Gateway 與託管服務上市日。
-- 十家公司比較見 [[分析_資安十強Agent端防護比較_20261005]]。
+## 圖片 / 架構圖
 
-## 2026-11-03 Fal.Con Europe：Claude Cowork 整合與收購 Fiddler（官方）
+![[報告_JPMorgan_資安_20260427_006.png]]
 
-- **Claude Cowork 原生防護**：Falcon Guardian AIDR 直接部署在 [[Anthropic（未）]] Claude Cowork 的執行環境內，涵蓋 agent 從建立到執行任務的全程，偵測惡意活動與資料外洩，並把 Cowork 納入 Falcon 安全控制平面（與 Cowork 既有的 VM、權限、管理控制並存）。Anthropic 開放部署，CrowdStrike 負責安裝、即時防護與更新的工程與測試；支援 Windows 與 Mac，未給 GA 日期，新聞稿註明含開發中功能。
-- **收購 Fiddler AI**：已簽定收購協議，金額未揭露，以現金為主、部分為附歸屬條件的股票；預計 FY27 第四季完成。Fiddler 做 agent 上線前評估、決策與工具呼叫追蹤、行為漂移與幻覺偵測、token 用量與花費監控，以 OpenTelemetry 接入，支援 LangGraph、Amazon Bedrock、AWS Strands、Google ADK。併入後名為 **Falcon Observe**（預計 FY27Q4 GA），與 Falcon Guardian 搭配：Guardian 管 agent 執行期安全，Observe 管 agent 行為是否可信。
-- 同場另發表 Agentic Adversary Emulation、Agentic SOC 延伸偵測「agent insider threat」、AI Kill Switch 與沙烏地主權雲（本次未逐篇讀取，只記標題）。
-- 意義（事實層）：CRWD 的 agent 產品從「防護」延伸到「可觀測性」，與 [[DDOG.US(datadog)]] 等可觀測性廠商的邊界開始重疊。
-- 來源：[[research_產業合作技術發表_2026-11-10_2]]（CrowdStrike 新聞稿，fact）。
+*圖：J.P. Morgan 整理的資安八大領域與廠商。CrowdStrike 出現在端點、雲端與容器、應用程式、身分、資料、日誌與態勢管理、服務七個領域，唯獨不在右上的網路安全；Zscaler 正好在該領域。（J.P. Morgan，2026-04-27）*
 
-## 2026-11-30 SemiAnalysis：CVE 暴增與 AI Labs 直接切入資安預算
+```mermaid
+flowchart LR
+    A["模型<br/>Anthropic、OpenAI、NVIDIA Nemotron"] --> F["Falcon 平台<br/>單一感測程式＋雲端資料"]
+    P["收購技術<br/>Pangea、Fiddler、XM Cyber"] --> F
+    F --> M["端點、雲端、身分、SIEM、曝險、AIDR"]
+    M --> C1["雲端市集<br/>AWS、Google、Microsoft"]
+    M --> C2["系統整合商與託管服務商"]
+    M --> C3["加值經銷商、中華資安等在地夥伴"]
+    C1 --> U["企業、政府、AI 實驗室"]
+    C2 --> U
+    C3 --> U
+    Z["Zscaler<br/>網路與零信任（收購進行中）"] -.-> F
+```
 
-- **需求面**：NVD 每月 CVE 自 2026-01 至 10 月成長 4 倍、CVSS ≥ 9.0 成長 2.6 倍，2026 年累計破 10 萬件；PHP2Shell 等新漏洞迫使政府與大型機構緊急修補（fact，SemiAnalysis 整理）。CrowdStrike 對 PHP2Shell 的評估被引用為「尚未見完整武器化 exploit」。
-- **競合面**：SemiAnalysis 估 AI Labs 2027 年資安防禦變現 US$50B+，並稱為純增量（estimate／低～中）。若部分預算實際由傳統資安廠商移轉，對 CRWD 屬競爭壓力；CRWD 以 Glasswing 創始成員、QuiltWorks 與 Claude Cowork 整合站在 Labs 合作端，較可能分到修補與 runtime 執行的工作。
-- **新瓶頸**：SemiAnalysis 認為找漏洞已非瓶頸，變更管理與快速 rollback 才是；這與 CRWD 2024 年更新事故的歷史風險直接相關，客戶對大規模推送修補的容錯度是觀察點（本頁判讀）。
-- 來源：[[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]]；框架見 [[分析_AI驅動資安支出2026]]。
+*圖：CrowdStrike 的技術來源與銷售路徑。虛線代表收購尚未完成。*
 
-## 2026-11-24 F3Q27 財報與宣布收購 Zscaler（Notion 主題追蹤）
+## 供應鏈位置
 
-- **F3Q27（官方數字，研究頁整理自新聞摘要卡）**：營收 15.83 億美元（年增 28%）；淨新增 ARR（NNARR）4.19 億美元（年增 58%）；ARR 62.61 億美元（年增 27%）；FY27 NNARR 成長財測由 34% 上修至 45%。ARR 與營收成長分別連續五季、六季加速；FY28 NNARR 至少年增 20%（不含 ZS）；Falcon Flex ARR 27.9 億美元（年增 100%）。（fact／中，未回讀原始財報）
-- **收購 Zscaler**：約 439 億美元全股票，每股 ZS 換 1.135 股 CRWD，預計 2H FY28 完成；合併 ARR 預計超過 100 億美元，產品延伸至網路安全與零信任。公布當天 CRWD 跌 9%，市場擔心全股票稀釋、業務重疊與整合難度（AC 專家 11-24）。（fact／中）
-- **AWS 合作**：12-02 與 Amazon 擴大數十億美元 AI 資安合作，AWS Marketplace 累計銷售突破 50 億美元；Amazon 為 Falcon Guardian 設計夥伴。
-- **反面證據**：ETR 指 CRWD 在整合方案（bundles）中失分；Cantor 認為估值已反映。研究頁的失效條件「NNARR 轉減速」未觸發。
-- **PQC**：PQC 遷移第一步是盤點舊加密，研究筆記列 CrowdStrike 以 Falcon for IT 檢視端點加密狀態，屬「最先收錢：盤點與憑證管理」環節；未另行查證產品細節。
-- 來源：[[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]]、[[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]。
+**上游：模型公司既是夥伴，也可能分走預算。** Falcon 使用 Anthropic、OpenAI 與 NVIDIA 的模型。SemiAnalysis 估 AI 實驗室 2027 年的資安防禦收入可達 500 億美元以上（[[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]]，estimate）。這筆錢若只是新增需求，雙方互補；若部分來自既有資安預算，就會變成競爭。Evercore 的看法是，近期直接受壓的多半是軟體上線前的檢查工作，CrowdStrike 的執行期防護較不受影響（[[報告_EvercoreISI_OpenAIDevDay資安影響_20260929]]，券商觀點）。
+
+**下游：通路由資安經銷商擴到雲端市集與大型整合商。** FY27 第二季經雲端市集成交逾 6 億美元，年增三成以上。大型整合商業務年增近五成，主要是 SIEM 汰換與漏洞管理。12 月 1 日與 [[AMZN.US(amazon)]] 擴大合作，雙方承諾合計達數十億美元，確切金額與年期未揭露；AWS 市集累計銷售突破 50 億美元，AWS 也是 Guardian 的設計夥伴（[[research_產業合作技術發表_2026-12-02]]）。中小企業則靠託管服務商，例如 Kroll 正把 45 萬個端點由競品遷到 Falcon，多數客戶已完成。
+
+**需求：漏洞變多，修補卻跟不上。** 2026 年 1 月至 10 月，每月公開漏洞數增為四倍，全年累計突破 10 萬件（SemiAnalysis）。企業修不完，只能先擋住最可能被利用的部分，這推動曝險管理與執行期防護。
+
+**競爭：Microsoft 靠搭售，Palo Alto 拚平台。**
+
+- **Microsoft**：Evercore 的通路認為它是最難對付的對手，因為端點與身分功能已包在企業授權內。不少客戶採並用，以 CrowdStrike 補強 Microsoft。
+- **Palo Alto Networks**：兩家爭奪資安營運中心的底座。Evercore 通路認為 CrowdStrike 的 SIEM 勝率較高，Palo Alto 則擅長大型轉型案，而且會在對手續約前一兩年就搶進。
+- **SentinelOne**：端點的直接對手。Barclays 一家大型通路的 2026 年第二季資料中，CrowdStrike 業務年增逾 50%，SentinelOne 減少約 30%，並出現客戶轉換（[[Cybersec 260710 Barclays_Another Security VaR Call]]，單一通路）。
+- **可觀測性廠商**：Falcon Observe 追蹤 agent 行為，開始與 [[DDOG.US(datadog)]] 等公司的範圍重疊（本頁判讀）。
+- **NVIDIA OpenShell**：CrowdStrike 名列夥伴，但部分監控可能移到 DPU（網路處理晶片）上，長期關係仍有變數（[[memo_大叔美股筆記_NVIDIA_OpenShell代理安全_20261022]]，作者觀點）。
+
+**收購 Zscaler 後，產品線會補齊，但重疊也多。** 交易條件是每股 ZS 換 1.135 股 CRWD，預計 FY28 下半年完成，仍須 Zscaler 股東會與主管機關核准；公司估合併 ARR 逾 100 億美元（[[research_產業合作技術發表_2026-11-24]]）。專家質疑兩家業務重疊、整合難度高；ETR 調查也指出，CrowdStrike 在整合方案的競爭中失分。
+
+- 相關技術：[[技術_EDR與XDR]]、[[技術_SASE]]、[[技術_可觀測性]]、[[技術_後量子密碼PQC]]
+- 產業比較：[[分析_資安十強Agent端防護比較_20261005]]、[[分析_AI驅動資安支出2026]]
+- 本庫目前沒有資安主題的供應鏈頁，上下游關係以上述技術頁與分析頁為準。
 
 ## 相關公司
 
-| 關係 | 公司 | 備註 |
-|---|---|---|
-| 主要競品 | [[PANW.US(palo alto networks)]] | 雙雄格局，同為 Glasswing 創始夥伴，PANW 更偏平台整合 |
-| 主要競品（終端） | S.US(sentinelone) | EDR 直接競品，SentinelOne Purple AI |
-| 相關技術 | [[技術_可觀測性]] | CRWD Falcon 與 DDOG Observability 整合 |
-| AI 模型合作夥伴 | [[Anthropic（未）]] | Glasswing + QuiltWorks；2026-11-03 Falcon Guardian 原生整合進 Claude Cowork |
-| AI 模型合作夥伴 | OpenAI（未建頁） | QuiltWorks，TAC |
-| 合作 SI | Accenture、EY、IBM（未建頁） | QuiltWorks 系統整合夥伴 |
-| 合作／整合 | [[OKTA.US(okta)]] | Okta 以 Falcon Discover 做端點影子 agent 偵測；同為 Blueprint Alliance 創始成員（2026-09-22）；來源 [[research_Okta_Zscaler_Agent防護更新_20261005]] |
-| 收購標的 | [[ZS.US(zscaler)]] | 2026-11-24 宣布約 439 億美元全股票收購，預計 2H FY28 完成；來源 [[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]] |
-| 在地合作夥伴 | [[7765_中華資安（市）]] | 2026 年 EDR 授權綁中華電信寬頻銷售；來源 [[活動_中華資安7765_國泰CallMemo_20261203]] |
-| 整合對象 | [[MA.US(mastercard)]] | Mastercard Cyber Front 的 Attack Surface Validation 從整合工具（例如 CrowdStrike）取得漏洞資料；來源 [[報告_RBC_VisaMastercard加值服務_20260909]]（2026-09-09） |
-
----
+| 公司 | 關係 | 說明 |
+|------|------|------|
+| [[ZS.US(zscaler)]] | 收購標的 | 補網路安全與零信任；尚待完成 |
+| [[PANW.US(palo alto networks)]] | 主要競爭 | 平台化與資安營運中心的直接對手 |
+| [[MSFT.US(microsoft)]] | 競爭／通路 | 以企業授權搭售端點與身分；同時提供市集通路 |
+| S.US(sentinelone) | 競爭 | 端點安全直接對手，本庫未建頁 |
+| [[Anthropic（未）]] | 模型夥伴 | Glasswing、QuiltWorks；Guardian 進入 Claude Cowork |
+| [[OpenAI（未）]] | 模型夥伴 | QuiltWorks 成員 |
+| [[NVDA.US(nvidia)]] | 技術夥伴 | Nemotron 模型、SafeMind、OpenShell |
+| [[AMZN.US(amazon)]] | 通路／設計夥伴 | AWS 市集、Guardian 設計夥伴、QuiltWorks 成員 |
+| [[OKTA.US(okta)]] | 整合夥伴 | Okta 透過 Falcon Discover 找出端點上的私自安裝 agent；同為 Blueprint Alliance 創始成員 |
+| [[DDOG.US(datadog)]] | 邊界重疊 | agent 可觀測性可能形成競爭 |
+| [[MA.US(mastercard)]] | 資料整合 | Mastercard 的攻擊面驗證服務會匯入外部工具的漏洞資料，RBC 舉 CrowdStrike 為例（[[報告_RBC_VisaMastercard加值服務_20260909]]） |
+| [[7765_中華資安（市）]] | 台灣夥伴 | 2026 年起把 EDR 授權與中華電信企業寬頻綁售（[[活動_中華資安7765_國泰CallMemo_20261203]]） |
 
 ## 時間軸
 
-```mermaid
-gantt
-    title CRWD 關鍵時間軸（2025–2026）
-    dateFormat YYYY-MM-DD
-    section 產品/聯盟里程碑
-    2024 藍屏事件（驗證 EDR 依賴深度）  :milestone, 2024-07-19, 0d
-    Project Glasswing 創始夥伴（Anthropic 宣布） :milestone, 2026-04-07, 0d
-    Project QuiltWorks 發布 :milestone, 2026-04-23, 0d
-    QuiltWorks 擴大規模（含 Anthropic+OpenAI）  :milestone, 2026-05-01, 0d
-    Charlotte AI / AIDR 部署於生產環境  :milestone, 2026-06-01, 0d
-    Falcon IQ 發表（Fal.Con 2026） :milestone, 2026-08-31, 0d
-    Falcon Guardian（Agent AIDR）發表 :milestone, 2026-09-01, 0d
-    加入 Okta Blueprint Alliance :milestone, 2026-09-22, 0d
-    Claude Cowork 整合與收購 Fiddler :milestone, 2026-11-03, 0d
-    F3Q27 財報＋宣布收購 Zscaler :milestone, 2026-11-24, 0d
-    Okta 端點影子 agent 偵測（Falcon Discover）GA 目標 :milestone, 2026-12-31, 0d
-    section 重要報告
-    JPM Weapons of Mass Disruption :milestone, 2026-04-27, 0d
-    Truist Rise of the Models :milestone, 2026-06-08, 0d
-    BMO 上調 TP $745 :milestone, 2026-06-10, 0d
-```
+| 時間 | 事件 | 為什麼重要 |
+|------|------|------------|
+| 2025 | 收購 Pangea | 取得提示詞防護，是 Guardian 的前身 |
+| 2026-04 | 成為 Glasswing 創始成員；QuiltWorks 成立 | 確立與模型公司的合作關係 |
+| 2026-08-31 至 09-01 | Falcon IQ、SafeMind、Falcon Guardian 發表 | 產品延伸到 agent 執行期 |
+| 2026-11-03 | Guardian 進入 Claude Cowork；宣布收購 Fiddler | 由防護延伸到行為觀測 |
+| 2026-11-23 | 宣布收購 Zscaler | 補上網路安全缺口 |
+| 2026 年第四季 | Okta 端點 agent 偵測目標正式上市 | 驗證 Falcon Discover 作為第三方資料來源 |
+| FY27 第四季（2026-11 至 2027-01） | Fiddler 收購與 Falcon Observe 上市目標 | agent 可觀測性開始商業化 |
+| FY27 下半年 | XM Cyber 技術資產收購預計完成 | 強化攻擊路徑分析，公司稱不帶入收入 |
+| FY28 下半年（2027-08 至 2028-01） | Zscaler 收購預計完成 | 需股東會與審查 |
 
----
+→ 跨公司時程見 [[時程_2026AI軟體與軍工AIoT催化劑]]、[[時程_2026Q3Q4_AI網通與硬體催化劑]]、[[時程_2027-2029十二月法說與券商催化劑]]
 
-## 本次 ingest 更新（2026-08-31）
+## 風險與注意事項
 
-- FY2027Q2 法說逐字稿（2026-08-26）稱 ARR $5.84bn（年增 25%）、淨新增 ARR $333m（年增 51%）、Falcon Flex ARR $2.29bn（年增 101%），FY27 淨新增 ARR 指引約 $1.35bn。
-- AIDR、Agentic SOC 與 Quiltworks 為平台整合的主要觀察指標；XM Cyber 併購尚未提供可量化 ARR 貢獻。
-- 來源：[[活動_CrowdStrike_FY2027Q2法說_20260826]]。
+> [!warning] 風險
+> - **Zscaler 整合**：規模大、採全股票且產品重疊。等待期間客戶可能延後決策，Palo Alto 也會趁機搶單。
+> - **Microsoft 搭售**：預算緊的客戶可能接受「夠用就好」的內建功能。
+> - **AI 防護仍在早期**：專家稱許多 AI 資安需求還停在敘事階段，客戶要遇到事件才願意買單。AIDR 的 ARR 金額與客戶數也未揭露。
+> - **自動修補的責任**：UBS 在 Gartner 會議訪談的客戶較願意先自動化告警調查，對自動修補仍擔心驗證與中斷問題（[[報告_UBS_Gartner資安峰會_20260609]]）。單一感測程式部署面愈廣，更新出錯的影響也愈大（後句為本頁判讀）。
+> - **模型公司跨界**：若前沿實驗室由程式碼檢查走到修補與執行期防護，合作可能轉為競爭。
+
+> [!warning] 資訊衝突（未裁定）
+> - **AI 預算是否為真**：Barclays 11 月通路訪談稱 2027 年資安預算最高成長 20%，大型企業已用跨部門預算支付 AI 資安；AceCamp 專家則認為多在敘事階段。
+> - **平台整合方向**：Evercore 通路普遍看好 CrowdStrike 擴張；ETR 認為它在整合方案中失分。兩者樣本與口徑不同。
+> - **來源品質**：FY27 第三季數字來自新聞摘要的彙整頁，尚未回讀公司財報；FY27 第二季數字來自 AI 逐字稿。
 
 ## 來源
 
-- [[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]] — Notion 主題追蹤頁，2026-12-04；F3Q27、收購 Zscaler、AWS 合作與反面證據（多數為新聞摘要卡）。
-- [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]] — Notion 主題頁，2026-12-04；PQC 盤點環節（Falcon for IT）。
-- [[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]] — SemiAnalysis 電子報，2026-11-30；CVE 4 倍、AI Labs 資安變現 US$50B+（2027E）、CrowdStrike 對 PHP2Shell 武器化程度的評估。
-- [[memo_Notion_AceCamp_匿名_Agent資安零信任與用量收費_70569192_20261114]] — 2026-11-14（Notion 日期），資安產業專家比較。端點業務與 Agent 身分及邊緣安全分開追蹤。判讀見 [[分析_AI商業化從交付到變現的五項檢查_20261118]]。
-
-- [[research_產業合作技術發表_2026-11-10_2]] — CrowdStrike 新聞稿官方彙整，2026-11-03；Claude Cowork 整合 Falcon Guardian、收購 Fiddler（Falcon Observe）。
-- [[research_CrowdStrike_Agent防護_20261005]] — 網路搜尋，2026-10-05 擷取：Falcon Guardian 新聞稿（2026-09-01）、Channel Insider、Falcon IQ 新聞稿（2026-08-31）、NVIDIA Blog。
-- [[research_Okta_Zscaler_Agent防護更新_20261005]] — 網路搜尋，2026-10-05 擷取：Oktane 2026 公告（Falcon Discover 整合、Blueprint Alliance）。
-- [[報告_EvercoreISI_OpenAIDevDay資安影響_20260929]] — Evercore ISI，2026-09-29；正文將本公司列為核心 runtime 防護廠商，近期直接替代風險仍較集中於上線前工作流（券商 thesis／中信心）；本次只補來源追溯，跨公司財務附表保留於 Raw。
-
-- [[報告_JPMorgan_資安_20260427]] — J.P. Morgan，Weapons of Mass Disruption，2026-04-27
-- [[報告_Truist_MythosAndDaybreak_20260608]] — Truist，Rise of the Models，2026-06-08
-- [[報告_UBS_Gartner資安峰會_20260609]] — UBS，Gartner 安全峰會，2026-06-09
-- [[報告_BMO_資安可觀測性_20260612]] — BMO，資安可觀測性，2026-06-12
-- [[報告_Jefferies_資安_20260416]] — Jefferies VAR Survey，2026-04-16
-- [[報告_Jefferies_資安_20260427]] — Jefferies 小型資安股 Preview，2026-04-27
-
-### 本批新增來源
-
-- [[Cybersec 260608 Truist_The age of Mythos & Daybreak]] — Truist，2026-06-08
-- [[Cybersec 260609 UBS_Themes from Gartner security conference]] — UBS，2026-06-09
-- [[Cybersec 260707 Evercore_Cybercheck round 1]] — Evercore ISI，2026-07-07
-- [[Cybersec 260710 WF_Preventive security sees temporary boost]] — Wells Fargo，2026-07-10
-- [[Cybersec 260714 UBS_Positive June Q checks]] — UBS，2026-07-14
-- [[Cybersec 260720 WF_2Q26 on-cycle security reseller survey]] — Wells Fargo，2026-07-20
-
-- [[報告_凱基_美國軟體3Q26預覽_20261015]]（2026-10-15）
-
-- [[memo_大叔美股筆記_NVIDIA_OpenShell代理安全_20261022]]（2026-10-22）
-
-- [[memo_FOMOSoc_KP商周專欄記憶體資安NAND_20261027]]（2026-10-27）
-
-- [[memo_國泰證期_晨會日月光台達電譜瑞廣達AMZN_INTC_20261030]]（2026-10-30）
-
-- [[活動_OktaOKTA_國泰CallMemo_20261202]]（2026-12-02）
-
-- [[活動_SalesforceCRM_國泰CallMemo_20261202]]（2026-12-02）
-
-- [[活動_中華資安7765_國泰CallMemo_20261203]]（2026-12-03）
-
+- [[memo_閱讀筆記_JPM_資安產業雙週報_20261207]]（2026-12-07）
+- [[報告_兆豐_2027資安產業展望_20261224]]（2026-12-24）
 - [[報告_中信_AI密碼學PQC資安升級_20261215]]（2026-12-15）
+- [[memo_Notion_資安平台化與Agent治理主題追蹤_20261204]]（2026-12-04）
+- [[memo_Notion_PQC後量子密碼遷移受惠盤點_20261204]]（2026-12-04）
+- [[research_產業合作技術發表_2026-12-04]]（2026-12-04）
+- [[活動_中華資安7765_國泰CallMemo_20261203]]（2026-12-03）
+- [[活動_OktaOKTA_國泰CallMemo_20261202]]（2026-12-02）
+- [[活動_SalesforceCRM_國泰CallMemo_20261202]]（2026-12-02）
+- [[research_產業合作技術發表_2026-12-02]]（2026-12-02）
+- [[research_產業合作技術發表_2026-12-01]]（2026-12-01）
+- [[memo_SemiAnalysis_資安COVID時刻RSA與CVE暴增_20261130]]（2026-11-30）
+- [[research_產業合作技術發表_2026-11-24]]（2026-11-24）
+- [[memo_Notion_AceCamp_匿名_Agent資安零信任與用量收費_70569192_20261114]]（2026-11-14）
+- [[research_產業合作技術發表_2026-11-10_2]]（2026-11-10）
+- [[memo_國泰證期_晨會日月光台達電譜瑞廣達AMZN_INTC_20261030]]（2026-10-30）
+- [[memo_FOMOSoc_KP商周專欄記憶體資安NAND_20261027]]（2026-10-27）
+- [[memo_大叔美股筆記_NVIDIA_OpenShell代理安全_20261022]]（2026-10-22）
+- [[報告_凱基_美國軟體3Q26預覽_20261015]]（2026-10-15）
+- [[research_CrowdStrike_Agent防護_20261005]]（2026-10-05）
+- [[research_Okta_Zscaler_Agent防護更新_20261005]]（2026-10-05）
+- [[報告_EvercoreISI_OpenAIDevDay資安影響_20260929]]（2026-09-29）
+- [[報告_RBC_VisaMastercard加值服務_20260909]]（2026-09-09）
+- [[活動_CrowdStrike_FY2027Q2法說_20260826]]（2026-08-26）
+- [[Cybersec 260720 WF_2Q26 on-cycle security reseller survey]]（2026-07-20）
+- [[Cybersec 260714 UBS_Positive June Q checks]]（2026-07-14）
+- [[Cybersec 260710 Barclays_Another Security VaR Call]]（2026-07-10）
+- [[Cybersec 260710 WF_Preventive security sees temporary boost]]（2026-07-10）
+- [[Cybersec 260707 Evercore_Cybercheck round 1]]（2026-07-07）
+- [[Cybersec 260707 Barclays_Security VaR Call]]（2026-07-07）
+- [[報告_BMO_資安可觀測性_20260612]]（2026-06-12）
+- [[Cybersec 260609 UBS_Themes from Gartner security conference]]（2026-06-09）
+- [[報告_UBS_Gartner資安峰會_20260609]]（2026-06-09）
+- [[Cybersec 260608 Truist_The age of Mythos & Daybreak]]（2026-06-08）
+- [[報告_Truist_MythosAndDaybreak_20260608]]（2026-06-08）
+- [[報告_Jefferies_資安_20260427]]（2026-04-27）
+- [[報告_JPMorgan_資安_20260427]]（2026-04-27）
+- [[報告_Jefferies_資安_20260416]]（2026-04-16）
+
+- [[memo_Notion_AceCamp_2027資安預算與AI實驗室競爭_70570562_20261221]]（2026-12-21）
+- [[memo_Notion_AceCamp_PaloAlto平台化與PQC換機專家訪談_70570512_20261218]]（2026-12-18）
 
 ## 相關頁面
 
+- [[分析_AI商業化從交付到變現的五項檢查_20261118]]
 - [[IBM.US(ibm)]]
-- [[技術_後量子密碼PQC]]
 - [[分析_20260826_AI軟體與晶片平台法說]]
 - [[分析_RBRK_Rubrik]]
-- [[時程_2026Q3Q4_AI網通與硬體催化劑]]
-- [[時程_2026AI軟體與軍工AIoT催化劑]]
 - [[CHKP.US(check point software)]]
 - [[FTNT.US(fortinet)]]
 - [[NET.US(cloudflare)]]
-- [[OKTA.US(okta)]]
 - [[RBRK.US(rubrik)]]
 - [[SAIL.US(sailpoint)]]
-- [[分析_AI驅動資安支出2026]]
-- [[分析_資安十強Agent端防護比較_20261005]]
 - [[分析_DevSecOps_AI安全衝擊]]
-- [[技術_EDR與XDR]]
-- [[技術_SASE]]
-
-### 2026-10-22 NVIDIA 代理安全平台
-
-- CrowdStrike 列名 NVIDIA OpenShell 平台投影片；作者將其與 Okta 列為偏受惠（端點與身分防護延伸到 agent），短期為夥伴、長期關係有變數。來源：[[memo_大叔美股筆記_NVIDIA_OpenShell代理安全_20261022]]（大叔美股筆記，2026-10-22；整理媒體報導與作者觀點，信心中）

@@ -9,8 +9,8 @@ tags:
   - 公司/Arm
   - 產業/半導體
   - 環節/IC設計
-updated: 2026-12-20
-image_status: "待補來源圖"
+updated: 2026-12-30
+image_status: "已嵌入來源圖"
 aliases:
   - Arm Holdings
   - Arm
@@ -31,148 +31,151 @@ related_companies:
   - "[[SMCI.US(supermicro)]]"
   - "[[ORCL.US(oracle)]]"
   - "[[QCOM.US(qualcomm)]]"
-  - "[[3529_力旺（市）]]"
+  - "[[3529_力旺（櫃）]]"
 ---
 
 # ARM.US(arm)
 
 ## 基本資料
 
-| 項目 | 內容 |
-|------|------|
-| 全名 | Arm Holdings plc |
-| 代號 | ARM（Nasdaq） |
-| 財年 | 財年於 3 月結束；FY2Q27 對應 2026 年 7～9 月 |
-| 定位 | CPU／NPU／GPU 架構與實體 IP 授權，收取授權金與權利金；2026 年起自行銷售資料中心 AGI CPU |
-| 主要股東 | SoftBank（FY2Q27 授權及其他營收中 SoftBank 貢獻 US$2.09 億） |
+Arm 設計處理器的「架構」與可重複使用的晶片設計模組（矽智財，IP），授權給別家公司做成晶片。收入分兩段：客戶開案時先付授權金，晶片量產後再按出貨抽權利金。產品包括 Cortex 系列 CPU、Neoverse 伺服器核心、Ethos NPU（AI 推論單元）、Mali／Immortalis GPU，以及安全與子系統 IP。財年在 3 月結束，因此 FY2Q27 指 2026 年 7–9 月。大股東為 SoftBank。
+
+它和多數半導體公司最大的差別是站在上游：手機、PC、車用到雲端晶片都可能用它的架構。2026 年起它多做了一件事，自己銷售資料中心處理器「Arm AGI CPU」，從只收授權費的供應者，變成也要搶晶圓與記憶體產能的晶片公司。
+
+FY2Q27 營收 14.4 億美元，授權及其他 7.73 億美元（年增 50%，其中 SoftBank 貢獻 2.09 億美元），權利金 6.70 億美元（年增 8%）。權利金可分三塊看（[[報告_富邦_ArmARM財報CallMemo_20261105]]）：
+
+- **資料中心（Cloud AI）**：年增一倍，是主要成長來源；前一年度占權利金接近兩成。客戶以 Amazon、Google、Microsoft 為主，NVIDIA 成長很快。
+- **Physical AI（車用、機器人、工業）**：年增 50%。
+- **Edge AI（手機、PC、物聯網）**：大致持平，受記憶體漲價與中低階手機需求疲弱拖累。
 
 ## 核心技術／競爭優勢
 
-- 架構授權：Cortex-X／A／R／M CPU、Ethos NPU、Immortalis／Mali GPU，以及實體 IP、安全與子系統 IP；授權模式轉向 ATA（Arm Total Access）與 CSS（Compute Subsystems），Architecture License 已少見。
-- 資料中心：主要 Hyperscaler 伺服器採 Arm 架構比重由 2024 年 15% 升至 2025 年逾 50%，公司預估 2026 年底逾 60%；動能為 AWS Graviton、Google Axion、Microsoft Cobalt、NVIDIA Vera 放量，以及 AI 加速器 host CPU 由 x86 轉向 Arm。
-- AGI CPU：自研資料中心 CPU（3nm），OCP 第三方測試每機櫃效能約為 AMD EPYC 9755 的 2 倍（比較對象非 AMD 最新 Venice）；與 Supermicro、Lenovo 等合作建置機櫃並部署至 OCI。
+**1. 生態系規模大，換架構的代價高。** 單季 Arm 架構晶片出貨首次突破 100 億顆，PC 出貨市占約 20%。作業系統、工具鏈與應用軟體圍繞同一套指令集累積，客戶換架構等於要重做這些投資。
+
+**2. 讓雲端業者照自己的工作負載改晶片。** 管理層認為對抗 x86 不能只比單顆 CPU 效能，要比整櫃效能與每瓦效能。用 Arm 架構設計時，雲端業者可以重新配置晶片內的資料傳輸、DPU（資料處理器）與儲存功能，這是買標準 x86 處理器做不到的。
+
+**3. 從賣單一核心改為賣整套子系統。** CSS（Compute Subsystems）把 CPU 核心、晶片內互連與安全引擎預先整合並驗證好，客戶上市更快；ATA（Arm Total Access）則是一次授權多種 IP 的訂閱方案。ATA 有效訂閱超過 60 份，FY2Q27 新增 3 份 ATA、4 份 CSS。下一代 CSS 的權利金率更高。最早的「架構授權」（客戶只拿指令集、自行設計核心）已很少簽新約。
+
+**4. 授權是權利金的領先指標。** 新授權案通常要 12–24 個月才變成量產晶片，目前授權成長強，代表後面的權利金來源增加。
 
 ## 產品與應用
 
-| 業務 | 內容 | FY2Q27 狀態 |
-|------|------|-------------|
-| 授權及其他 | ATA、CSS 授權，12～24 個月後轉為權利金 | US$7.73 億，YoY +50%；新增 3 份 ATA、4 份 CSS，ATA 有效訂閱逾 60 份 |
-| 權利金：資料中心 | Graviton／Axion／Cobalt／Vera 等 | YoY 翻倍，管理層預期未來數年維持三位數成長 |
-| 權利金：Physical AI | 車用、機器人、工業 | YoY +50%；成長潛力 20%～30% |
-| 權利金：Edge AI | 手機、PC、IoT | 大致持平，受記憶體漲價與中低階手機疲弱影響；Armv9 滲透率逾 50% |
-| AGI CPU | 自研伺服器 CPU，主要客戶 Meta | FY4Q27 開始主要商業出貨 |
+### Neoverse CSS V3：雲端自研晶片的公版子系統
+
+Neoverse CSS V3 是 Arm 第一套高效能（V 系列）子系統，針對台積電 3／2 奈米預先驗證，包含 Neoverse V3 核心、CMN S3 互連與 RSE（Runtime Security Engine，開機與執行期的安全引擎），每插槽效能比前代提升逾五成，支援以小晶片（chiplet）外掛 AI 加速器（[[research_ArmNeoverseCSSV3與力旺PUFrt生態系_2026-12-07]]）。
+
+明確的採用例子是 Microsoft 的 Cobalt 200（3 奈米、雙晶粒、132 核心，效能較前代最高提升五成）。AWS Graviton、Google Axion、NVIDIA Grace 同屬 Arm 伺服器陣營，但不是直接套用這套公版。
+
+安全方面，力旺子公司 PUFsecurity 的 PUFrt 納入 RSE。PUF 是利用製程中的隨機差異產生每顆晶片獨有的「指紋」，工廠不必預先灌入金鑰（[[報告_MorganStanley_力旺3529_20261217]]、[[技術_嵌入式非揮發性記憶體eNVM]]）。
+
+### Arm AGI CPU：首款自有品牌伺服器處理器
+
+規格為台積電 3 奈米、最高 136 核心、兩顆晶粒、熱設計功耗 300W（[[報告_Aletheia_7769鴻勁精密_20260510]]、[[報告_Aletheia_創意電子首次覆蓋_20260922]]、[[報告_亞東_2027Q1展望_ASIC與IP產業_20261222]]）。第三方在 OCP 公布的測試中，每機櫃效能約為 AMD EPYC 9755 的兩倍；管理層自己指出比較對象不是 AMD 最新的 Venice 平台。
+
+- **客戶**：主要是 Meta（永豐整理為雙方共同開發、搭配其 MTIA 加速器，[[報告_永豐投顧_2027電子產業投資展望_20261201]]），另有多家客戶下了延續到 2027 年的訂單。機櫃夥伴包括 Supermicro 與 Lenovo，並部署到 Oracle 雲端。
+- **規模**：FY27–FY28 累計營收目標由 2026 年 3 月發表時的逾 10 億美元，上修到最高 20 億美元。主要商業出貨從 FY4Q27（2027 年 1–3 月）開始。
+- **需求邏輯**：代理型 AI（agent）執行任務時，網頁解析、跑腳本、查資料庫都靠 CPU，每個代理常獨占一個核心。管理層認為單顆核心需求會由 128 核升到 256 甚至 500 核以上。
+- **成本壓力**：第一代毛利率預期只有 30–40%（起初偏低），主因是記憶體漲價與倚賴外部設計夥伴；後續世代目標 50% 以上。
+- **下一步**：正在研究加入網路、高速 I/O 等功能以提升整櫃效能，尚未宣布產品。第二代時程未公布，依伺服器 CPU 約 18–24 個月的週期推估。
+
+（上述各項除另有標註外出自 [[報告_富邦_ArmARM財報CallMemo_20261105]]，公司說法。）
+
+### 安全 IP 的延伸用途（供應方說法）
+
+力旺董事陳莉菁稱 AGI CPU 的信任根採用 PUFrt（[[research_力旺3529_董事陳莉菁Threads貼文_2026-12-07]]），並稱 Arm 用力旺的一次性燒錄記憶體做四件事：取代唯讀記憶體、修補 SRAM、類比校準與亂數／後量子密碼、以晶片指紋隔離各核心與其記憶體（[[活動_力旺3529_午茶交流會_20261217]]、[[技術_後量子密碼PQC]]）。屬供應商內部人說法，Arm 未點名證實，信心中。
 
 ## 圖片 / 架構圖
 
+![[報告_亞東_2027Q1展望_ASIC與IP產業_20261222_010.png]]
+
+*圖：每顆 CPU 對應的加速器數量。傳統訓練伺服器約 8 顆加速器配 1 顆 CPU，到代理型 AI 接近 1 比 1。這是 Arm 資料中心權利金與自有 CPU 的需求基礎。（亞東，2026-12-22，估計）*
+
 ```mermaid
 flowchart LR
-  A[Arm 架構 IP<br/>ATA / CSS 授權] -->|12～24 個月後轉權利金| B[CSP 自研 CPU<br/>Graviton / Axion / Cobalt]
-  A --> C[NVIDIA Vera<br/>AI 加速器 host CPU]
-  A --> D[手機 / PC / 車用 SoC]
-  E[Arm AGI CPU<br/>自研 3nm] -->|機櫃整合| F[Supermicro / Lenovo]
-  F --> G[Meta / OCI 等資料中心]
-  H[台積電 晶圓<br/>Micron / Samsung / SK 記憶體] --> E
+  A["Arm 架構與 IP<br/>ATA／CSS 授權"] -->|12～24 個月後收權利金| B["雲端自研 CPU<br/>Graviton／Axion／Cobalt"]
+  A --> C["NVIDIA Grace／Vera"]
+  A --> D["手機、PC、車用晶片"]
+  H["台積電晶圓、記憶體、載板"] --> E["Arm AGI CPU<br/>自有品牌晶片"]
+  E --> F["Supermicro／Lenovo 機櫃"]
+  F --> G["Meta、Oracle 雲端等"]
 ```
 
-圖說：Arm 營收由「授權 → 權利金」與「自研 AGI CPU 直接銷售」兩條路徑構成；AGI CPU 需向晶圓代工、記憶體、封裝基板與測試設備取得產能，記憶體成本是第一代產品毛利率壓力主因。本頁暫無來源圖，以 Mermaid 補位。
-
-## EPS 記錄
-
-| 季度 | non-GAAP EPS（US$） | YoY | 備註 |
-|------|--------------------|-----|------|
-| FY2Q27 | 0.52 | +33% | 營收 US$14.4 億（YoY +27%），營業利益率 44.2% |
-
-## EPS 預估
-
-| 季度 | 公司財測 | 來源 |
-|------|----------|------|
-| FY3Q27 | 營收 US$15.4 億（±US$5,000 萬，中位數 YoY +24%）；non-GAAP EPS US$0.56（±US$0.04）；營業費用 US$8.25 億 | [[報告_富邦_ArmARM財報CallMemo_20261105]] |
-
-## 目標價與評等
-
-富邦整理之近期投行評等（2026-07-29～11-04）：Morgan Stanley Equalwt、Evercore ISI outperform、Wells Fargo overweight、Susquehanna Positive、TD Cowen buy、Piper Sandler overweight、Bernstein outperform、Raymond James outperform、Daiwa outperform、Deutsche Bank hold、JP Morgan overweight、Jefferies buy、Citi buy、HSBC hold、Goldman Sachs sell、Barclays overweight；目標價原文未列。來源：[[報告_富邦_ArmARM財報CallMemo_20261105]]。
-
-## 時間軸
-
-| 時間 | 事件 | 類型 | 重要性 | 備註 |
-|------|------|------|--------|------|
-| 2026-03 | Arm Everywhere 發表 AGI CPU，當時預估 FY27～FY28 累計營收逾 US$10 億 | 產品 | ⭐⭐ | 富邦 call memo 轉述 |
-| 2026-11-04 | FY2Q27 財報：AGI CPU FY27～FY28 累計營收目標上修至最高 US$20 億 | 財報 | ⭐⭐⭐ | 公司指引／信心中高 |
-| FY3Q27（2026-10～12） | AGI CPU 可能少量出貨，貢獻有限 | 出貨 | ⭐ | 公司說法 |
-| FY4Q27（2027-01～03） | AGI CPU 主要商業出貨開始 | 放量 | ⭐⭐⭐ | 公司指引；第一代毛利率 30%～40% |
-| 2028 前後 | 第二代 AGI CPU（依 18～24 個月產品週期推估） | 產品 | ⭐⭐ | 公司未公布 tape-out 時程 |
-
-→ 跨公司節點見 [[時程_2026Q3Q4_AI網通與硬體催化劑]]。
+*圖：Arm 的兩條收入路徑。上半是授權與權利金，下半是自己賣晶片。*
 
 ## 供應鏈位置
 
-- 上游：晶圓代工 [[2330_台積電（市）]]；記憶體 [[MU.US(micron)]]、[[005930.KR(samsung)]]、[[000660.KR(sk_hynix)]]；另需封裝基板與測試設備（公司稱已簽供應協議）。
-- 下游：CSP 自研 CPU（[[AMZN.US(amazon)]]、[[GOOGL.US(alphabet)]]、[[MSFT.US(microsoft)]]）、[[NVDA.US(nvidia)]] Vera、手機 SoC 廠；AGI CPU 客戶 [[META.US(meta)]]，機櫃夥伴 [[SMCI.US(supermicro)]]、Lenovo，部署至 [[ORCL.US(oracle)]] OCI。
-- 所屬主題：[[供應鏈_先進封裝載板]]（AGI CPU 需 ABF 載板與先進封裝產能）。
+**上游（只有 AGI CPU 需要）：產能是限制。** 晶圓由台積電代工，記憶體來自 Micron、Samsung、SK hynix，另需封裝基板與測試設備，公司稱均已簽供應協議。管理層承認採購規模不及 AMD。凱基指出 2027 年 CPU 本身可能仍是瓶頸，晶圓代工與載板供給都吃緊（[[報告_凱基_伺服器CPU出貨展望_20261118]]）。
+
+**下游：雲端業者由 x86 轉向 Arm。** 依公司口徑，主要超大型雲端業者的伺服器採用 Arm 架構比重，2024 年 15%、2025 年逾五成，2026 年底預估逾六成。AI 加速器旁負責調度的主控 CPU 也在換：NVIDIA 用 Grace／Vera，Google TPU v8 改用自研 Axion。外部估計顯示 AI ASIC 伺服器中的 Arm CPU 比重將由 2025 年 25% 升到 2029 年 90%（[[報告_國票_2027年電子展望_20261221]]，estimate）。
+
+**競爭：一邊是 x86，一邊是自己的客戶。** x86 仍占伺服器 CPU 多數：凱基估 2027 年 AMD 約 35%、Intel 約 33%，AMD 首度超越 Intel，是這波 CPU 需求的最大受惠者（[[報告_凱基_伺服器CPU出貨展望_20261118]]，estimate）。AGI CPU 則和雲端業者自研晶片、NVIDIA Vera 出現重疊，這些公司同時是 Arm 的權利金來源。
+
+- 所屬供應鏈：[[供應鏈_先進封裝載板]]（AGI CPU 需要 ABF 載板與先進封裝產能）
+- 相關技術：[[技術_嵌入式非揮發性記憶體eNVM]]、[[技術_後量子密碼PQC]]
 
 ## 相關公司
 
 | 公司 | 關係 | 說明 |
 |------|------|------|
-| [[META.US(meta)]] | AGI CPU 主要客戶 | 已有多家客戶延續至 2027 年訂單，非僅依賴 Meta |
-| [[AMZN.US(amazon)]]、[[GOOGL.US(alphabet)]]、[[MSFT.US(microsoft)]] | 資料中心權利金主要來源 | Graviton、Axion、Cobalt |
-| [[NVDA.US(nvidia)]] | 權利金客戶 | Vera CPU 取代 AI 加速器旁 x86 host CPU |
-| [[AMD.US(amd)]] | 競爭 | x86 伺服器 CPU；AGI CPU 測試對比 EPYC 9755 |
-| [[2330_台積電（市）]] | 晶圓代工 | AGI CPU 3nm，加速布局 2nm |
-| [[MU.US(micron)]]、[[005930.KR(samsung)]]、[[000660.KR(sk_hynix)]] | 記憶體供應 | 記憶體漲價為 AGI CPU 毛利率主要壓力 |
-| [[SMCI.US(supermicro)]] | 機櫃夥伴 | 與 Lenovo 等共同建置 AGI CPU 機櫃 |
-| [[ORCL.US(oracle)]] | 部署 | AGI CPU 部署至 OCI |
-| [[QCOM.US(qualcomm)]] | 訴訟 | 公司新聞：Qualcomm 訴訟陪審團裁決對 Arm 有利 |
-| [[3529_力旺（市）]] | 安全 IP 供應 | PUFrt 為 Neoverse CSS RSE 硬體信任根；力旺董事稱 AGI CPU 信任根採用 PUFrt（內部人說法／中） |
+| [[META.US(meta)]] | AGI CPU 主要客戶 | 並參與共同開發；公司稱訂單不只來自 Meta |
+| [[AMZN.US(amazon)]] | 權利金客戶 | Graviton |
+| [[GOOGL.US(alphabet)]] | 權利金客戶 | Axion，並取代 TPU 伺服器的 x86 主控 CPU |
+| [[MSFT.US(microsoft)]] | 權利金客戶 | Cobalt，Cobalt 200 採 CSS V3 |
+| [[NVDA.US(nvidia)]] | 權利金客戶 | Grace、Vera |
+| [[AMD.US(amd)]] | 競爭 | x86 伺服器 CPU |
+| [[2330_台積電（市）]] | 晶圓代工、IPO 認股人 | AGI CPU 用 3 奈米；台積電 2023 年參與 Arm 上市認股，金額不超過 1 億美元（[[報告_群益_台積電投資Anthropic與OpenAI_20261111]]） |
+| [[MU.US(micron)]] | 記憶體供應 | 記憶體是 AGI CPU 主要成本壓力 |
+| [[005930.KR(samsung)]] | 記憶體供應 | 同上 |
+| [[000660.KR(sk_hynix)]] | 記憶體供應 | 同上 |
+| [[SMCI.US(supermicro)]] | 機櫃夥伴 | AGI CPU 伺服器機櫃 |
+| [[ORCL.US(oracle)]] | 部署客戶 | AGI CPU 導入 Oracle 雲端 |
+| [[QCOM.US(qualcomm)]] | 授權訴訟對手 | 公司公告陪審團裁決對 Arm 有利 |
+| [[3529_力旺（櫃）]] | 安全 IP 供應 | PUFrt 用於 CSS V3 的安全引擎；力旺稱雙方合作十年 |
 
-## 近期營運與研究更新
+## 時間軸
 
-### 2026-11-05 富邦 FY2Q27 財報會議紀要
+| 時間 | 事件 | 為什麼重要 |
+|------|------|------------|
+| 2026-03 | 發表 AGI CPU | 由只授權轉為也賣晶片 |
+| FY3Q27（2026 年 10–12 月） | AGI CPU 僅可能少量出貨 | 尚不是放量期 |
+| FY4Q27（2027 年 1–3 月） | 主要商業出貨開始 | 驗證產能取得與第一代獲利能力 |
+| FY4Q27 起 | 公司預期 Edge AI 權利金逐步復甦 | 手機業務由持平轉回成長 |
+| 約 2028 年 | 第二代 AGI CPU（推估） | 提高自主設計比重、改善毛利 |
 
-- FY2Q27 營收 US$14.4 億（YoY +27%，連續 5 季成長逾 20%）；授權及其他 US$7.73 億（YoY +50%，優於預期約 US$1 億，其中 SoftBank US$2.09 億）；權利金 US$6.70 億（YoY +8%：資料中心翻倍、Physical AI +50%、Edge AI 持平）。non-GAAP 營業費用 US$7.74 億（YoY +19%），營業利益 US$6.38 億（YoY +37%），營業利益率 44.2%（YoY +3ppt），EPS US$0.52（YoY +33%）；過去 12 個月自由現金流 US$11 億；QA 前未揭露毛利率（fact）。
-- FY3Q27 財測：營收 US$15.4 億（±US$5,000 萬）；授權及其他 YoY 略高於 +50%；權利金 QoQ 低雙位數、YoY 低個位數成長；營業費用 US$8.25 億；EPS US$0.56（±US$0.04）。
-- AGI CPU：FY27～FY28 累計營收目標由逾 US$10 億上修至最高 US$20 億；主要客戶 Meta，另有多家客戶延續至 2027 年訂單；主要商業出貨 FY4Q27 開始，FY3Q27 貢獻有限。Agentic AI 使每個 Agent 佔用 CPU 核心，核心數需求由 128 核升至 256 核甚至 500 核以上，帶動 ASP；第一代毛利率 30%～40%（初期偏低），後續世代目標 50% 以上；記憶體漲價為主要成本壓力，公司已展現調價能力。供應面與台積電、Micron、Samsung、SK 長期合作，已簽晶圓、封裝基板、測試設備、記憶體供應協議，但規模仍不及 AMD。
-- 資料中心：權利金 YoY 翻倍，主要來自 Amazon、Google、Microsoft，NVIDIA 快速成長；Hyperscaler 伺服器 Arm 占比 2026 年底預估逾 60%；資料中心占權利金前一年度接近 20%，FY27 結束前是否達三分之一不確定（市場預估 FY27 30%～35%、FY28 45%，管理層未確認）。
-- 其他：Arm 架構晶片單季出貨首次破 100 億顆；Arm PC 全球出貨占比 20%；手機明年 IDC 預估出貨 YoY 約 −1%，但 CSS 滲透與下一代 CSS 較高權利金率，管理層預期手機業務至少雙位數成長。2030 年 CPU 市場原估 US$1,000 億，Agentic AI 可能使規模再擴大。網通、高效能 I/O 與連接功能在研究範圍，尚未宣布產品。
-- 來源：[[報告_富邦_ArmARM財報CallMemo_20261105]]（富邦證券法人業務處，2026-11-05；非研究報告）。
+→ 跨公司節點見 [[時程_2026Q3Q4_AI網通與硬體催化劑]]。
 
-### 2026-10-08 力旺董事稱 AGI CPU 信任根採用 PUFrt
+## 風險與注意事項
 
-- [[3529_力旺（市）]] 董事陳莉菁在 Threads 稱，Arm 與 Meta 為 AI 代理共同開發的 Arm AGI CPU，安全信任根採用力旺子公司 PUFsecurity 的 PUFrt，並稱公司取得客戶同意後發布新聞稿。外部資料顯示 AGI CPU 基於 Neoverse CSS V3、以 RSE（Runtime Security Engine）為信任根，而 PUFrt 為 Neoverse CSS RSE 的硬體信任根，推論一致；Arm 官方未直接點名，屬供應方內部人說法（信心中）。
-- 來源：[[research_力旺3529_董事陳莉菁Threads貼文_2026-12-07]]（Threads @lijeng.chen，2026-10-08）。
+> [!warning] 風險
+> - **產能與成本**：AGI CPU 要和更大的對手搶晶圓、記憶體與載板，記憶體漲價直接壓低第一代毛利。
+> - **和客戶競爭**：自賣晶片可能讓授權客戶加速發展替代方案或其他架構。
+> - **手機依賴記憶體行情**：記憶體漲價壓抑中低階手機出貨；公司引用 IDC 預估 2027 年智慧型手機約年減 1%，但仍預期手機權利金靠 CSS 與費率提升至少雙位數成長。
+> - **AI 資本支出放緩**會同時影響授權、權利金與晶片銷售。
 
-### 2026-12-07 Neoverse CSS V3 架構定位、採用晶片與 PUFrt 整合（Web Research）
-
-- **架構定位（fact／高）**：Neoverse CSS V3（Compute Subsystems V3）為 Arm 首款效能導向 V 系列運算子系統，針對台積電 3nm／2nm 先進製程預先整合並驗證 Neoverse V3 核心、CMN S3 互連架構與運行時安全引擎（RSE），每插槽效能較前代提升逾 50%，並支援 Chiplet 外掛 AI 加速器與 PCIe Gen 6／7、CXL 高速介面，可大幅縮短 CSP 客製化晶片上市週期。
-- **採用晶片與生態系對照（fact／中）**：明確採用 Neoverse CSS V3 的代表包括 [[MSFT.US(microsoft)]] 第二代自研雲端 CPU **Azure Cobalt 200**（台積電 3nm、雙 Chiplet、132 核心，較採 CSS N2 的 Cobalt 100 效能提升最高 50%），以及透過 **Arm Total Design** 生態系開發次世代 AI 推論系統（REBEL 系列）的南韓新創 Rebellions 等客製化專案。對照組方面，AWS Graviton、Google Axion（C4A 採 Neoverse V2）與 NVIDIA Grace（客製化 V2）同屬 Neoverse 伺服器陣營，但非直接套用 CSS V3 公版子系統。
-- **安全整合（fact／高）**：[[3529_力旺（市）]] 旗下 PUFsecurity 的 PUFrt 已納入 Neoverse CSS V3 的 RSE 核心組件，免工廠預注金鑰即可提供硬體綁定身分與遠端認證，支援代理式 AI 與機密運算安全需求。
-- 來源：[[research_ArmNeoverseCSSV3與力旺PUFrt生態系_2026-12-07]]（Web Research，2026-12-07）。
-
-### 2026-12-17 力旺午茶會：Arm 帶動力旺 3nm 放量
-
-- [[3529_力旺（市）]] 董事陳莉菁稱 2026 年力旺 3nm 突然放量歸功於 Arm（雙方合作 10 年，Arm 被 SoftBank 推動自研晶片），並帶出國防與記憶體大廠訂單。Arm 用力旺 OTP 做四件事：取代 ROM、SRAM Repair（Arm 無 eFuse 歷史包袱）、類比校準加 PUF／TRNG／PQC，以及機密運算／Runtime Security，即以晶片指紋綁定運算核心與記憶體的隔離空間（稱是 Arm 賣給 Meta 的應用）。供應方內部人說法，信心中。
-- 來源：[[活動_力旺3529_午茶交流會_20261217]]（2026-12-17）。
+> [!warning] 資訊衝突（未裁定）
+> - **AGI CPU 放量時點**：公司稱主要商業出貨自 FY4Q27（2027 年 1–3 月）開始；永豐整理為 2026 年上半年早期出貨、下半年放量（[[報告_永豐投顧_2027電子產業投資展望_20261201]]）。以公司說法為準較穩妥。
+> - **Arm 伺服器滲透率**：公司稱超大型雲端業者已逾五成；凱基的全體伺服器 CPU 出貨估計中，Arm 類（不含 NVIDIA）2026／2027 年僅 21%／19%，NVIDIA 另占 12%／13%。兩者分母不同，不可直接比較。
+> - **權利金年增率**：紀要寫整體年增 8%，但同時寫資料中心翻倍、Physical AI 年增 50%、Edge AI 持平，數字間看起來不易對上，需回公司原始財報確認。
 
 ## 來源
 
-- [[活動_力旺3529_午茶交流會_20261217]]（2026-12-17；力旺稱 Arm 帶動其 3nm 放量、OTP 四種用途）
-- [[報告_MorganStanley_力旺3529_20261217]]（2026-12-17；Neoverse CSS V3 RSE 採 PUF）
-- [[報告_富邦_ArmARM財報CallMemo_20261105]] — 富邦證券法人業務處，2026-11-05；FY2Q27 財報會議紀要
-
+- [[報告_亞東_2027Q1展望_ASIC與IP產業_20261222]]（2026-12-22）
+- [[報告_國票_2027年電子展望_20261221]]（2026-12-21）
+- [[活動_力旺3529_午茶交流會_20261217]]（2026-12-17）
+- [[報告_MorganStanley_力旺3529_20261217]]（2026-12-17）
+- [[research_ArmNeoverseCSSV3與力旺PUFrt生態系_2026-12-07]]（2026-12-07）
+- [[research_力旺3529_董事陳莉菁Threads貼文_2026-12-07]]（2026-12-07）
+- [[報告_永豐投顧_2027電子產業投資展望_20261201]]（2026-12-01）
+- [[報告_凱基_伺服器CPU出貨展望_20261118]]（2026-11-18）
 - [[報告_群益_台積電投資Anthropic與OpenAI_20261111]]（2026-11-11）
-- [[research_力旺3529_董事陳莉菁Threads貼文_2026-12-07]]（力旺董事 Threads 發文，2026-10-08；AGI CPU 信任根採用 PUFrt）
-- [[research_ArmNeoverseCSSV3與力旺PUFrt生態系_2026-12-07]]（Web Research，2026-12-07；Neoverse CSS V3 子系統定位、Azure Cobalt 200 與 Arm Total Design 採用、PUFrt 納入 RSE 核心組件）
-- [[video_力旺_PUFiot安全協同處理器_2021-06-08]]（PUFsecurity Webinar，2021-06-08；PUFiot 可接 Arm TrustZone 開放式安全系統）
-- [[video_力旺_PUFiot硬體信任根與安全供應鏈_2021-09-29]]（PUFsecurity Webinar，2021-09-29；稱多數客戶採 Arm 平台、PUFiot 已與 Arm CryptoCell 安全 IP 整合，早於 Neoverse CSS RSE 合作）
+- [[報告_富邦_ArmARM財報CallMemo_20261105]]（2026-11-05）
+- [[報告_Aletheia_創意電子首次覆蓋_20260922]]（2026-09-22）
+- [[報告_Aletheia_7769鴻勁精密_20260510]]（2026-05-10）
+- [[video_力旺_PUFiot安全協同處理器_2021-06-08]]（2021-06-08）
+- [[video_力旺_PUFiot硬體信任根與安全供應鏈_2021-09-29]]（2021-09-29）
 
 ## 相關頁面
 
-- [[技術_後量子密碼PQC]]
-- [[分析_力旺PUF原理與SRAMPUF競爭_20261207]] — Neoverse CSS RSE 信任根採用的 PUFrt／NeoPUF 原理
-- [[技術_嵌入式非揮發性記憶體eNVM]] — PUFrt／PUFcc 架構與 TrustZone／CryptoCell 整合
-- [[AMD.US(amd)]]
-- [[NVDA.US(nvidia)]]
-- [[META.US(meta)]]
-- [[時程_2026Q3Q4_AI網通與硬體催化劑]]
-- [[供應鏈_先進封裝載板]]
-- [[3529_力旺（市）]]
+- [[OpenAI（未）]]
+- [[CBRS.US(cerebras)]]
+- [[分析_力旺PUF原理與SRAMPUF競爭_20261207]]

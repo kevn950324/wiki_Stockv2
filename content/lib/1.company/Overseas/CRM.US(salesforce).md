@@ -7,125 +7,153 @@ sector: 企業軟體/CRM
 tags:
   - 公司/Salesforce
   - 環節/AI軟體平台
-  - 環節/AI軟體平台
   - 產業/SaaS
   - 產業/AI軟體
-updated: 2026-07-01
+updated: 2026-12-25
 aliases:
   - Salesforce
   - salesforce.com
-related_companies: []
+related_companies:
+  - "[[OpenAI（未）]]"
+  - "[[Anthropic（未）]]"
+  - "[[MSFT.US(microsoft)]]"
+  - "[[AMZN.US(amazon)]]"
+  - "[[META.US(meta)]]"
+  - "[[CRWD.US(crowdstrike)]]"
+  - "[[OKTA.US(okta)]]"
 ---
 
 # CRM.US(salesforce)
 
 ## 基本資料
 
-Salesforce（CRM.US）是全球最大的 CRM（客戶關係管理）SaaS 廠商，產品涵蓋 Sales Cloud、Service Cloud、Marketing Cloud、Data Cloud 等主要企業應用，並以 **Agentforce** AI Agent 平台作為新一代增長引擎。以企業（ToB）AI 應用落地切入，強調「信任層」架構解決資安疑慮。
+Salesforce 是全球領先的 CRM（客戶關係管理）軟體公司，以訂閱制的雲端服務（SaaS）協助企業管理銷售、客服、行銷、電商等面對客戶的工作。旗下另有資料整合平台 Data 360（原名 Data Cloud）、串接各系統的 MuleSoft 與 Informatica、資料分析工具 Tableau，以及企業通訊軟體 Slack。營收幾乎都來自訂閱與支援：3QFY27（會計年度第三季）營收 116 億美元，其中訂閱與支援 111 億美元（[[活動_SalesforceCRM_國泰CallMemo_20261202]]）。
 
-**核心論點**：2025 年為 AI Agent 元年，Salesforce 作為最早導入 AI 的 CRM 廠商，結合既有資料積累（Data Cloud）與 Agentforce，形成飛輪效應（資料 → AI 效率提升 → 更多資料），是 ToB 端 AI 應用領先受益者。
-
----
+它目前要回答的產業問題是：當員工改由 ChatGPT、Claude 這類 AI 介面辦事、甚至由 agent（能自行呼叫工具完成工作的 AI）代勞，傳統按人頭收費的企業軟體會不會被架空（市場稱為「SaaSpocalypse」）。公司的答案是把自己退到底層，讓任何 AI 介面都得透過它取得客戶資料、權限與業務流程，並在按人頭訂閱之外加上按用量收費。
 
 ## 核心技術／競爭優勢
 
-- **Agentforce AI Agent 平台**：推出不到一年，付費客戶超過 4,000 家，ARR > $1 億美元；每筆交易平均搭配 4 個雲端產品
-- **Data Cloud 整合飛輪**：Data Cloud + Agentforce ARR 突破 $10 億美元（YoY+120%），前百大訂單中近 60% 同時包含 Data Cloud + AI
-- **RPO 長能見度**：FY1Q26 剩餘履行義務（RPO）$609 億美元，YoY+13%
-- **企業信任層架構**：解決企業 AI 落地的資安層面疑慮，差異化於通用 LLM 方案
+**1. 企業的客戶資料與業務流程已經在它上面。** AI 模型本身不知道某家公司的客戶是誰、合約走到哪一步、誰有權限看什麼。這些累積在 CRM 裡的資料與流程，搬家成本高。公司稱 3QFY27 客戶續約連續兩季健康、合約期間拉長，2QFY27 流失率接近歷史低點（公司說法，[[活動_SalesforceCRM_國泰CallMemo_20261202]]、[[活動_Salesforce_FY2027Q2法說_20260826]]）。
 
----
+**2. 信任層與權限管理。** 早期的 Agentforce 即以「Trust Layer」作為差異化：遮蔽敏感資料、控管權限，讓企業敢把內部資料交給 AI（[[報告_中信證券_Salesforce_20250618]]）。多 agent 時代延伸為 Salesforce Guardian（資料與 agent 的安全管理）、MuleSoft Agent Fabric（連接與管理不同來源的 agent），並計畫讓每個 agent 有可辨識的身分與記憶。
+
+**3. 中立的底座，不綁定單一模型。** Headless（沒有自家畫面、只開放資料與功能的介面）讓其他 AI 工具直接執行 Salesforce 流程，主要透過 MCP（讓 AI 模型呼叫外部工具的通用協定）。其呼叫量在 2QFY27 增加六倍，3QFY27 再增加六倍。代價是使用者不再看到 Salesforce 的畫面，定價權得靠資料與流程本身維持。
+
+**4. 銷售通路放大併購產品。** 公司有逾 5 萬人的銷售及通路組織、約 1.6 萬名銷售人員，小型併購產品掛上這套通路後，部分成長率提升至原先的 2–3 倍。Informatica 併購前營收成長僅低個位數，整合後部分季度的成長率超過原先兩倍。
+
+（第 3、4 點見 [[活動_SalesforceCRM_國泰CallMemo_20261202]]，公司說法。）
 
 ## 產品與應用
 
-| 產品 | 說明 | YoY |
-|------|------|-----|
-| Sales Cloud | 銷售自動化 CRM | +6.7% |
-| Service Cloud | 客服解決方案 | +7.0% |
-| Data Cloud | 企業資料整合平台 | — |
-| Agentforce | AI Agent（客服/銷售/內部流程自動化） | ARR > $1 億 USD |
-| MuleSoft / Tableau | 資料整合 / BI | — |
+公司把策略分成三條主軸（[[活動_SalesforceCRM_國泰CallMemo_20261202]]）。
 
----
+### AI CRM：在既有應用裡放進 agent
 
-## EPS 記錄
+- **Sales Cloud**：銷售管理，年營收約 100 億美元。加入併購來的 Qualified（其 AI 銷售 agent Piper 可全天回答潛在客戶、安排會議與建立商機，逾 1,000 家客戶使用）。
+- **Service Cloud**：客服。Fin（AI 客服，原屬 Intercom；公司 2026 年 8 月稱數週內完成收購）在 Salesforce 自家客服網站 16 天上線、處理全部流量、解決率 76%；另同意收購 Cresta，補上複雜語音通話與即時輔助真人客服的能力。
+- **Marketing、Commerce、Revenue Cloud 與 Field Service**：同意收購 Braze（依即時行為做個人化行銷）；Listen Labs 把範圍延伸到 AI 客戶訪談。Commerce 相對疲弱，Revenue Cloud 與 Field Service 維持雙位數成長。
+- **往後台與 IT 擴張**：Agentforce 延伸到供應鏈、製造、財務與採購；2025 年 11 月推出的 IT 服務產品到 2026 年 8 月有逾 450 家客戶，包括由 ServiceNow 轉換者（[[活動_Salesforce_FY2027Q2法說_20260826]]）。
 
-| 期間 | 營收（$B）| EPS（$）| 備註 |
-|------|----------|---------|------|
-| FY2025 全年 | — | — | — |
-| FY1Q26（2025Q1）| 9.83 | 2.58 | YoY+7.6%；優於預期（$9.75B / $2.55） |
+### Agentic Infrastructure：讓 agent 進得來、管得住
 
-**FY2026F 全年展望（公司上修）**：$41.0–41.3 億（$40.5–40.9B 升至），優於市場 $40.8B。
+包含 Headless、Guardian、Agent Fabric，以及協助移轉舊系統的 Maestro（初期支援由 ServiceNow 移轉，逾 1,000 家參與測試，後續加入 Microsoft、Oracle、SAP，預計 2027 年初全面開放）。
 
----
+Slack 在這裡的角色由聊天工具變成員工與 agent 共事的地方：歷史對話提供 agent 執行任務所需的背景。3QFY27 前十大交易都包含 Slack，新增客戶年增 41%；內建助理 Slackbot 月活躍逾 200 萬、季增 75%。Meta 於該季把 Slack 定為標準協作平台。
 
-## EPS 預估
+### Salesforce Intelligence：客戶自主掌控的模型
 
-| 年度 | 營收（$B）| 備註 |
-|------|----------|------|
-| FY2026F | 41.11 | 中信 2025-06-18 |
-| FY2027F | 44.89 | 中信 2025-06-18 |
+依客戶的流程與產業資料建立專用模型，以降低使用成本、提高可靠度。其中 Mission Force Foundry 是面向政府與受管制產業的主權 AI 平台（模型與資料由客戶自己控制）。
 
----
+### 與模型公司的合作
 
-## 目標價與評等
+| 產品 | 夥伴 | 現況 |
+|------|------|------|
+| Claude Force | [[Anthropic（未）]] | 逾 2,600 家參與 Beta，含 CrowdStrike、RH、Kawasaki |
+| ChatGPT Force | [[OpenAI（未）]] | ChatGPT 內的 Salesforce plugin 進入 Beta，Tableau plugin 可用 |
+| Copilot Force | [[MSFT.US(microsoft)]] | 整合進 Copilot |
+| Quick Force | [[AMZN.US(amazon)]] | 已推出合作 |
 
-| 來源 | 日期 | 評等 | 目標價 | 評價方法 |
-|------|------|------|--------|---------|
-| 中信證券 | 2025-06-18 | 增加持股（OW） | $296.60 | FY2026F Revenue × 7x PSR |
+*來源：[[活動_SalesforceCRM_國泰CallMemo_20261202]]、[[research_產業合作技術發表_2026-12-03]]、[[research_產業合作技術發表_2026-11-18]]。*
 
----
+OpenAI 的合作是雙向的：Salesforce 也替開發者與知識工作者導入 ChatGPT Enterprise 與 Codex，Slack 語音功能採 OpenAI 模型。這些介面產品多在 Beta，公司稱 4QFY27 陸續正式推出，主要營收貢獻在 FY28。
 
-## 時間軸
+### 收費方式與採用情形
 
-| 時間 | 事件 | 類型 | 重要性 | 備註 |
-|------|------|------|--------|------|
-| 2025Q1 | FY1Q26 財報優預期 | 財報 | ⭐⭐⭐ | Revenue $9.83B，EPS $2.58，均優預期 |
-| 進行中 | Agentforce 擴張 | 業務 | ⭐⭐⭐ | 付費客戶 4,000+，ARR > $1 億 |
-| 進行中 | Data Cloud + AI ARR > $10 億 | 業務 | ⭐⭐⭐ | YoY+120%；企業 AI 落地指標 |
-| 2025 | 增加日語介面 | 市場擴張 | ⭐ | 擴大亞太使用族群 |
+- **代表個人的 agent**：用量包在既有訂閱內，不夠再升級到最高階的 Salesforce Max 方案（AI 功能不限量）。Max 占既有客戶基礎比重一季內由 4.4% 升至 5.7%；升級案約 80% 是為員工生產力，約 60% 涉及產品整併採購。
+- **跨部門執行工作的企業 agent**：不對應單一員工帳號，以 Flex Credits（預購點數）按完成的工作量收費。
+- **採用數字**：3QFY27 AI 產品訂單年增 180%，Flex Credits 用量季增近 150%。2QFY27 時 Agentforce 年化經常性收入（ARR）15 億美元（2025 年 6 月時僅逾 1 億美元），AI 與資料合計接近 40 億美元；單季 AI 訂單約一半來自客戶把用完的點數再買回來（[[活動_Salesforce_FY2027Q2法說_20260826]]、[[報告_中信證券_Salesforce_20250618]]）。
 
----
+## 圖片 / 架構圖
+
+![[報告_中信證券_Salesforce_20250618_original_003.png]]
+
+*圖：Salesforce 平台分層。底層是平台與 MuleSoft 整合，中央是資料層 Data Cloud 與信任層，往外是各項 CRM 應用，最外圈是各職能的 Agentforce agent。圖為 2025 年版本，產品名稱與範圍之後已擴充。（中信投顧引公司資料，2025-06-18）*
+
+```mermaid
+flowchart TB
+    U["使用者介面<br/>Salesforce 畫面／Slack／ChatGPT／Claude／Copilot"] --> H["Headless／MCP<br/>權限與 agent 管理"]
+    H --> A["業務流程<br/>銷售、客服、行銷、IT"]
+    A --> D["資料層<br/>Data 360、Informatica、MuleSoft"]
+    M["模型<br/>外部模型＋自建專用模型"] --> H
+```
+
+*圖：公司的定位是讓前端介面與模型可以替換，資料與流程留在自己手上。*
 
 ## 供應鏈位置
 
-- Salesforce 本身是純軟體/SaaS 公司，無硬體製造環節
-- 與 AWS、Azure、GCP 合作部署；受惠全球 AI 企業化浪潮
+- **上游**：模型公司（Anthropic、OpenAI）與雲端業者。雲端同時是通路，AWS Marketplace 上的累計銷售逾 80 億美元，其中近七個月增加 30 億美元（[[活動_SalesforceCRM_國泰CallMemo_20261202]]）。
+- **下游**：各產業的大型與中小企業、政府。3QFY27 大型企業與小型企業優於預期，中型商業客戶壓力較大；科技與公部門表現較佳（涵蓋美國 60 個聯邦機構）；美國、歐陸、巴西訂單雙位數成長，英國、日本、加拿大合計個位數衰退（[[活動_SalesforceCRM_國泰CallMemo_20261202]]）。
+- **競爭**：IT 服務管理直接搶 ServiceNow；移轉工具 Maestro 後續也鎖定 Microsoft、Oracle 與 SAP 的既有客戶。更大的變數是模型公司：2026 年 9 月一位受訪專家認為通用模型正快速削弱法律等垂直軟體的護城河，但大型客戶的 Salesforce 固定收入仍在成長，原因是既有資料、使用習慣與合規體系難以拆解（[[memo_notion_20260908_anthropic_openai_ai應用]]，專家說法）。
+- **產業聯盟**：2026 年 9 月加入 [[OKTA.US(okta)]] 發起的 Blueprint Alliance，測試跨廠商的 agent 安全互通（[[分析_資安十強Agent端防護比較_20261005]]）。
+- 相關技術：[[技術_大模型推理經濟學]]。本庫目前沒有對應企業軟體的供應鏈頁。
 
----
+## 相關公司
 
-> [!warning] 風險與注意事項
-> - **企業 AI 落地速度不如預期**：Agentforce 成長高度依賴企業 AI 導入意願，若進程放緩將影響 ARR
-> - **費用管控**：研發與行銷費用若增速超過營收，利潤空間壓縮
-> - **競爭**：Microsoft Dynamics/Copilot、ServiceNow、HubSpot 等競爭者強化 AI 功能
+| 公司 | 關係 | 說明 |
+|------|------|------|
+| [[Anthropic（未）]] | 模型夥伴／潛在替代者 | Claude Force；也是 Slack 與 Listen Labs 的客戶 |
+| [[OpenAI（未）]] | 模型夥伴／潛在替代者 | ChatGPT Force、內部導入 ChatGPT Enterprise 與 Codex |
+| [[MSFT.US(microsoft)]] | 夥伴兼競爭者 | Copilot Force；同時是 Maestro 規劃支援移轉的對象之一 |
+| [[AMZN.US(amazon)]] | 雲端與通路夥伴 | AWS Marketplace、Quick Force |
+| [[META.US(meta)]] | 客戶 | 以 Slack 為標準協作平台 |
+| [[CRWD.US(crowdstrike)]] | 客戶 | Claude Force Beta 客戶 |
+| [[OKTA.US(okta)]] | 資安聯盟夥伴 | Blueprint Alliance 發起者 |
 
----
+## 時間軸
 
-## 本次 ingest 更新（2026-08-31）
+| 時間 | 事件 | 為什麼重要 |
+|------|------|------------|
+| 2025-11 | 推出 Agentforce IT 服務 | 跨入 ServiceNow 的地盤 |
+| 2026-08 | 宣布 Claude Force（原訂 9 月推出，12 月時仍為 Beta） | 確立「任何 AI 介面都接得上」的路線 |
+| 2026-12 | 公布 ChatGPT Force 擴大合作與用量計價 | 收費由人頭擴到工作量 |
+| 4QFY27（約至 2027-01） | 各 Force 產品陸續正式推出 | 從 Beta 走向收費 |
+| 2027-02 | 約 20 億美元合約到期續約（約 12 億集中在前 15 天） | 是否提前續約影響季末在手訂單數字 |
+| 2027 年初 | Maestro 全面開放 | 降低從競品移轉的門檻 |
+| FY28 | 營收進入 500 億美元級距 | AI 產品主要貢獻期 |
+| FY30 | 公司營收目標 630 億美元 | 長期目標，12 月法說維持不變 |
 
-- FY2027Q2（2026-08-26）營收 $11.35bn、FCF $1.1bn、Agentforce ARR $1.5bn、CRPO $33.5bn；FY27 營收指引上調至 $46.1–46.4bn。
-- Agentic 使用量季增約 6 倍、Slackbot 用戶季增 150% 為管理層指標；Claudeforce／AIforce 預計 9 月推出，仍屬產品展望。
-- 來源：[[活動_Salesforce_FY2027Q2法說_20260826]]。
+→ 跨公司時程見 [[時程_2026Q3Q4_AI網通與硬體催化劑]]
 
-## FY3Q27 法說（國泰 Call Memo，2026-12-02）
+## 風險與注意事項
 
-- **實績（fact／高）：** 3QFY27 營收 US$116 億（YoY +13%）、訂閱及支援 US$111 億（+14%），cRPO US$336 億（固定匯率 YoY +15%，高於財測 1ppt）；Non-GAAP／GAAP 營益率 36.4%／22.8%；FCF US$15 億；完成 US$250 億加速回購，流通股數累計減少約 14%。新增訂單逾 US$100 萬客戶數 YoY +27%、逾 US$1,000 萬達 8 家（YoY +167%）。
-- **AI 指標：** AI 產品訂單 YoY +180%、Flex Credits 用量 QoQ 近 +150%；Headless 平台 MCP 呼叫量 2QFY27 增 6 倍、3QFY27 再增 6 倍；Slackbot 月活逾 200 萬（QoQ +75%）、Slack 新增客戶 YoY +41%；Max 方案滲透率 4.4% → 5.7%，升級原因約 80% 為員工生產力、約 60% 涉及產品整合採購；AWS Marketplace 累計銷售逾 US$80 億。
-- **三大主軸與產品：** AI CRM、Agentic Infrastructure（Headless、Guardian、MuleSoft Agent Fabric）、Salesforce Intelligence（專用模型、Mission Force Foundry 主權 AI）。與 [[OpenAI（未）]] 推出 ChatGPT Force、與 [[MSFT.US(microsoft)]] 推 Copilot Force、與 [[AMZN.US(amazon)]] 推 Quick Force；Claude Force（[[Anthropic（未）]]）Beta 客戶逾 2,600 家（含 [[CRWD.US(crowdstrike)]]）。[[META.US(meta)]] 3QFY27 以 Slack 為標準協作平台。
-- **併購：** Intercom Fin（導入 16 天、處理 100% 客服網站流量、解決率 76%）、同意收購 Cresta（AI 語音）與 Braze（個人化行銷）、Qualified（Piper，原持股約 10%）、Listen Labs、完成 Rune Technologies；Informatica 整合後部分季度成長達原先 2–3 倍。
-- **定價轉向：** 個人 Agent 使用既有訂閱額度、超額升級 Max；跨企業工作流程 Agent 以 Flex Credits 依完成工作量計價，cRPO 未必完整反映用量型收入。
-- **財測（guidance／高）：** FY27 營收上修至 US$462.5–464 億（中位數名目上修 US$0.75 億、固定匯率 US$1.75 億，已含新增約 US$1 億匯率不利）、訂閱及支援 YoY 略高於 12%、Non-GAAP 營益率 34.3%、GAAP 20%；4QFY27 cRPO 固定匯率 YoY 約 10%（Informatica 基期約 4ppts、匯率不利約 US$3 億）。FY28 新增約 US$2.5–3 億匯率不利；FY28 營收進入 US$500 多億規模，FY30 目標 US$630 億不變；2027 年 2 月約 US$20 億合約到期可續約（約 US$12 億集中於前 15 天）。
-- 來源：[[活動_SalesforceCRM_國泰CallMemo_20261202]]（國泰證期，2026-12-02；公司說法／高）。
+> [!warning] 風險
+> - **介面被取代**：Headless 讓使用者在別人的 AI 工具裡工作，客戶關係與加值部分可能被模型公司拿走，Salesforce 淪為資料庫。
+> - **按人頭收費的基礎**：agent 若減少員工人數，座位數會受壓。公司稱 2QFY27 銷售、客服與 Slack 座位仍年增，趨勢需持續追蹤。
+> - **訂單能見度下降**：用量收費（例如 Fin 全按實際使用認列）不會反映在 cRPO（未來 12 個月內待履行的合約金額），不能只看這個指標。
+> - **併購整合**：短期內連續收購多家公司，4QFY27 起 Informatica 併購滿一年，cRPO 固定匯率年增預估由 15% 降到約 10%，其中約 4 個百分點來自基期。
+> - **匯率**：美元升值壓低海外營收換算，公司估 FY28 再多 2.5–3 億美元逆風。
+> - **資料品質**：2QFY27 法說紀錄為 AI 轉錄生成，個別數字與人名可能有誤。
 
 ## 來源
 
-- [[活動_SalesforceCRM_國泰CallMemo_20261202]]（國泰證期 call memo，2026-12-02；FY3Q27、FY27 營收財測 US$462.5–464 億、AI Force 與用量計價）
-
-- [[報告_中信證券_Salesforce_20250618]]（中信，2025-06-18；OW TP $296.6，FY1Q26 財報回顧）
-
+- [[活動_SalesforceCRM_國泰CallMemo_20261202]]（2026-12-02）
+- [[memo_notion_20260908_anthropic_openai_ai應用]]（2026-09-08）
+- [[活動_Salesforce_FY2027Q2法說_20260826]]（2026-08-26）
+- [[報告_中信證券_Salesforce_20250618]]（2025-06-18）
 - [[報告_Nomura_中國AI全球生成式AI發展映射_20230917]]（2023-09-17）
+- [[research_產業合作技術發表_2026-11-18]]（2026-11-18）
+- [[research_產業合作技術發表_2026-12-03]]（2026-12-03）
 
 ## 相關頁面
 
 - [[分析_20260826_AI軟體與晶片平台法說]]
-- [[時程_2026Q3Q4_AI網通與硬體催化劑]]
