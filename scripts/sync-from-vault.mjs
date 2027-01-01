@@ -121,6 +121,12 @@ if (existsSync(path.join(vault, raw))) {
       skipped.push({ source, reason: "PDF 超過 25 MiB" })
       continue
     }
+    // A sibling Markdown marked "僅限本機" keeps its original file off the site.
+    const note = inside(vault, source.replace(/(_original)?\.[^./]+$/, ".md"))
+    if (existsSync(note) && /^distribution:.*僅限本機/m.test(await readFile(note, "utf8"))) {
+      skipped.push({ source, reason: "標示僅限本機" })
+      continue
+    }
     const destination = path.posix.join("raw-data", path.posix.relative(raw, source))
     add(memoDocx ? "原始資料 DOCX" : "原始資料 PDF", source, destination)
     add("原檔下載頁", source, destination + ".md", downloadPage(source))
