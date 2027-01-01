@@ -196,8 +196,13 @@ flowchart LR
 - [[memo_Notion_AceCamp_新雲授信收緊與整櫃代工墊資_70570892_20261227]]（2026-12-27）
 - [[memo_Notion_AceCamp_東南亞置換GPU與美國並網下修_70569970_20261204]]（2026-12-04）
 
+- [[memo_Notion_AceCamp_CoreWeave_融資條件與_GPU_租賃定價_70570748_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_流動性危機與Microsoft退出延誤全球GPU_70570839_20270101]]（2027-01-01）
+
 ## 相關頁面
 
+- [[供應鏈_AI雲算力租賃與AIDC電力]]
+- [[Nscale（未）]]
 - [[285A.JP(kioxia)]]
 - [[技術_GPU_Backstop]]
 - [[分析_AI商業化從交付到變現的五項檢查_20261118]]

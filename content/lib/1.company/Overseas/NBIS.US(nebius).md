@@ -9,11 +9,12 @@ tags:
   - 產業/AI雲端
   - 產業/AI伺服器
   - 環節/GPU雲端
-updated: 2026-12-30
+updated: 2027-01-01
 aliases:
   - Nebius
   - Nebius Group
 related_companies:
+  - "[[NET.US(cloudflare)]]"
   - "[[OpenAI（未）]]"
   - "[[NVDA.US(nvidia)]]"
   - "[[BE.US(bloom_energy)]]"
@@ -50,6 +51,13 @@ AI Cloud 占營收約 98%（2Q26）。集團另有自駕車 Avride、線上教�
 2Q26 簽下四筆平均總合約值超過 10 億美元的大單，客戶包括 AI 模型公司 Reflection 與 Cohere、一家美國 AI 實驗室和大型量化交易機構。每 MW 合約收入提高到 2,000–2,500 萬美元，投資回收期由 2–3 年縮短到 1 年 10 個月。[[Nebius（NBIS US）0813]]
 
 雲端大廠是另一塊。Dell 通路專家指 Nebius 的需求主要來自 [[MSFT.US(microsoft)]]，有明確的 2027 年交付時程。[[memo_AceCamp_Dell_Rubin與Neocloud出貨_20260829]]（expert）[[META.US(meta)]] 也向它租算力，匿名專家稱它是合作的 Neocloud 中唯一按時交付年初承諾容量的一家，但創辦團隊的俄羅斯背景可能影響後續合作。[[memo_notion_20260908_AI_Lab_CSP_商業化]]（expert）
+
+匿名專家另稱（均為信心中低）：
+
+- 長約租金大客戶（Microsoft、Meta）約 2,000 萬美元／MW／年，一般客戶 2,300–2,400 萬，4Q26 新簽 2,500 萬起（[[memo_Notion_AceCamp_北美頭部NeoCloud_70570626_20270101]]）。
+- Reflection、Cohere 簽多年專用算力，Databricks、Palantir 由平台試用轉專屬叢集；少於 3 年稱中期長約，南卡以 2 年約為主；歐洲主權需求約 60% 為推理（[[memo_Notion_AceCamp_北美AI_Cloud電力上線符合預期_70570773_20270101]]）。
+- 客戶測試 Google TPU v5e／v5p；Anysphere、Revolut 因 SDK 已適配而測 Trainium 2，固定模型推理上 Trainium 3 性價比優於 Trainium 2，GB300 仍為主力（70570773）。
+- 與 Cloudflare 合作打包邊緣網路、安全與推理鏈路，短期偏產品能力，2027 上半年前不易帶來大單（70570773）。
 
 ### 短期租用與現貨價
 
@@ -91,6 +99,14 @@ flowchart LR
 - **現場發電**：[[BE.US(bloom_energy)]] 供應約 300MW 燃料電池，按區塊交付，Bloom 稱電力不會是瓶頸。[[報告_永豐_BloomEnergy3Q26財報_20261023]]（供應商說法）
 - **年底容量估計**：GFHK 估 2025／2026／2027 年底實際容量約 0.3／0.9／2.1GW，NVL72 整櫃出貨 2026、2027 年約 2,500、4,000 櫃。[[報告_GFHK_VR200展望_20261026]]（estimate）
 
+**匿名專家口徑（受訪者身分為推測，信心低至中）：**
+
+- 紐澤西託管站點延遲：開發商 DataOne 無許可運轉近 50 台天然氣發電機，遭罰約 110 萬美元並提前撤掉臨時供電，Bloom 燃料電池仍在爬坡；受訪者估 2026 年底 Active Power 僅約 550–600MW、4Q 增量不足 100MW，2027 年目標逾 1GW（[[memo_Notion_AceCamp_北美頭部NeoCloud_70570626_20270101]]，[原文](https://www.acecamptech.com/article/detail/70570626)）。
+- 另一位稱 Vineland 改用 Bloom 燃料電池，Microsoft 剩餘容量年底前交付過半、其餘 2027Q2；卡點為社區訴訟與空氣許可，Block 3 尚未送件（[[memo_Notion_AceCamp_北美AI_Cloud電力上線符合預期_70570773_20270101]]，[原文](https://www.acecamptech.com/article/detail/70570773)）。
+- 密蘇里 Independence 規劃 1.2GW，首批 250MW 約 2027 年 9–10 月投運、1Q28 滿載；賓州 Hybrid 首批 260MW 約 2027 年 10 月投運、1Q28 滿載；阿拉巴馬 2027 年約貢獻 100MW；過渡電力只撐到 11 月，電廠延期有斷檔風險（70570626）。
+- 歐美其他：英國 Surrey 2027 年 70MW、上下半年各半；法國 Q1 上線 100MW、其餘 140MW 按季均分；愛沙尼亞 45MW 約 Q2；堪薩斯城 40MW 無法年內全上線（70570773）。
+- 北美 2027 年可接通電力估不超過 25GW，瓶頸是通電而非 GPU（thesis，70570626）。
+
 資本支出擴張很快：2026 年指引上調到約 270 億美元，2027 年 400–450 億美元，預計 2027 年底稅前損益兩平。[[報告_國金證券_通訊週報Anthropic路演與平頭哥分拆_20261115]]
 
 ## 供應鏈位置
@@ -101,7 +117,7 @@ flowchart LR
 
 **競爭：** [[CRWV.US(coreweave)]] 是最直接的 Neocloud 對手；SpaceX 大幅擴建、Meta 傳出轉售多餘算力，引發供給過剩疑慮。BofA 認為需求遠超供給，瓶頸是誰能接上電，而不是客戶選誰。[[2026-07-20-NBIS.OQ-BofA Global Research-Nebius Group N.V. 2Q26 Preview focus is on capacity, capex...-123251711]]（2026-07 觀點）
 
-- 所屬供應鏈：本庫尚無 GPU 雲的供應鏈頁
+- 所屬供應鏈：[[供應鏈_AI雲算力租賃與AIDC電力]]
 - 相關主題：[[技術_GPU_Backstop]]、[[分析_Neocloud電力轉換率與融資成本驗證_20261112]]
 
 ## 相關公司
@@ -114,6 +130,7 @@ flowchart LR
 | [[MSFT.US(microsoft)]] | 客戶 | 主要大單來源之一，盯交付進度 |
 | [[META.US(meta)]] | 客戶 | 租用第三方算力 |
 | [[CRWV.US(coreweave)]] | 同業 | 同為 Neocloud |
+| [[NET.US(cloudflare)]] | 合作夥伴 | 邊緣網路、安全與推理鏈路打包（匿名專家說法） |
 | [[OpenAI（未）]] | 待查證 | 既有關聯保留；本頁來源未見雙方直接合約 |
 
 ## 時間軸
@@ -140,11 +157,14 @@ flowchart LR
 
 > [!warning] 資訊衝突（未裁定）
 > - **交付表現**：Meta 端的匿名專家稱 Nebius 是唯一按時交付年初承諾容量的 Neocloud；SemiAnalysis 記錄紐澤西多次延後，Azure 專家稱其交付延遲影響 Microsoft 開支。三者可能針對不同客戶與專案。
+> - **2026 年底併網量**：公司目標 0.8–1GW，匿名專家稱僅約 550–600MW（[[memo_Notion_AceCamp_北美頭部NeoCloud_70570626_20270101]]）；Active Power 與併網口徑可能不同，待公司揭露核對。
 > - **預付款比例**：2Q26 券商稱約 70% 新約附預付款、覆蓋 50–60% 資本支出；3Q26 股東信稱新簽合約價值逾 90% 附預付款、覆蓋超過 100%。時點與口徑（合約數或合約價值）都可能不同，後者較新。
 > - **券商來源重複**：[[Nebius（NBIS US）0813]] 與 [[報告_國泰_Nebius2Q26財報_20260813]] 兩份原文內容相同但署名不同，只能算一個來源。
 
 ## 來源
 
+- [[memo_Notion_AceCamp_北美頭部NeoCloud_70570626_20270101]]（2027-01-01；[原文](https://www.acecamptech.com/article/detail/70570626)）
+- [[memo_Notion_AceCamp_北美AI_Cloud電力上線符合預期_70570773_20270101]]（2027-01-01；[原文](https://www.acecamptech.com/article/detail/70570773)）
 - [[memo_閱讀筆記_EvercoreISI_NVIDIA新興雲端曝險_20261213]]（2026-12-13）
 - [[memo_閱讀筆記_MorganStanley_2027軟體展望_20261217]]（2026-12-17）
 - [[報告_中信_AI資本循環評析_20261223]]（2026-12-23）
@@ -171,3 +191,9 @@ flowchart LR
 - [[memo_Notion_AceCamp_NVIDIA延長帳期與賣轉租_MI455與Trainium3SR_70570620_20261229]]（2026-12-29）
 - [[memo_Notion_AceCamp_新雲授信收緊與整櫃代工墊資_70570892_20261227]]（2026-12-27）
 - [[memo_Notion_AceCamp_東南亞置換GPU與美國並網下修_70569970_20261204]]（2026-12-04）
+
+- [[memo_Notion_AceCamp_CoreWeave_融資條件與_GPU_租賃定價_70570748_20270101]]（2027-01-01）
+
+## 相關頁面
+
+- [[供應鏈_AI雲算力租賃與AIDC電力]]

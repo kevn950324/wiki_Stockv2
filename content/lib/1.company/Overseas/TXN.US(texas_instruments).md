@@ -181,6 +181,9 @@ flowchart LR
 - [[Analog IC Anchor 240412 Nomura China Taiwan recovery]]（2024-04-12）
 - [[memo_使用者_Analog載板資料中心與AI晶片_日期待確認_收錄20261114]]（原日期未標）
 
+- [[memo_Notion_AceCamp_AI_伺服器電源調研_70570549_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_OCS調研_70571083_20270101]]（2027-01-01）
+
 ## 相關頁面
 
 - [[分析_功率漲價與AI晶片出貨部署落差_日期待確認_收錄20261114]]

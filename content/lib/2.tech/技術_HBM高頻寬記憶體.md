@@ -6,7 +6,7 @@ tags:
   - 產業/記憶體
   - 產業/AI伺服器
 maturity: developing
-updated: 2026-12-30
+updated: 2027-01-01
 aliases:
   - HBM
   - High Bandwidth Memory
@@ -129,12 +129,17 @@ flowchart TB
 > - [[報告_MS_AI供應鏈_20260810]]（2026-08-10）：NVIDIA 預計 2026Q3 末前才決定 HBM4／HBM4E 分級 SKU。
 > - [[memo_廣發海外電子通信月度電話會議_20260814]]（2026-08-14）：稱 8-Hi 路線已在韓國主要 HBM 供應商完成設計定案，並列出四種可選容量。
 > - [[報告_Edgewater_記憶體與儲存需求追蹤_20261215]]（2026-12-15）：稱規格到 1H27 才可能定案，選項為 HBM4 12Gbps 或 HBM4E 14Gbps、8-Hi 或 12-Hi；單顆 GPU 容量傾向下修到約 256GB，也可能推出 192GB 的 HBM4 8-Hi 版，賣點改為速度。
-> - 狀態：較新 channel check 支持 8-Hi 降配方向，但正式產品規格仍待 NVIDIA／供應商公告；信心中。
+> - [[memo_Notion_AceCamp_記憶體調研_70570786_20270101]]（2027-01-01，匿名原廠專家）：只列兩版本，標準版 HBM4E 12-Hi 384GB 占出貨 80% 以上，Light 版 HBM4 8-Hi 192GB 不足 20%（Light 降容量是因搭配跨櫃 CPO／NPO 互聯）。與上列「192GB 推論主流、傾向下修到約 256GB」相反。
+> - 狀態：較新 channel check 支持 8-Hi 降配方向，但占比說法分歧，正式產品規格仍待 NVIDIA／供應商公告；信心中低。
+
+### 為什麼回到 8 層：晶圓不夠時，層數愈少、出貨愈多
+
+HBM 要在晶粒上打穿矽通孔、再多層堆疊，每 GB 耗用的矽面積在 HBM3E 約為一般 DRAM 的 3 倍，HBM4 接近 4 倍。在晶圓有限、HBM 已占旗艦 AI 晶片物料成本一半以上的情況下，把 12 層降為 8 層，同樣晶圓可多支撐約五成的 AI 卡出貨，代價是單卡容量下降。[[000660.KR(sk_hynix)]] 在 2026-12-27 宣布 8 層 32GB HBM4E 提前量產，是這條路線第一個量產訊號（[[memo_閱讀筆記_國泰君安期貨_HBM4E與MATCH法案記憶體展望_20261229]] 引述，倍數為 estimate）。
 
 ## 關鍵參數 / 判斷指標
 | 指標 | 意義 | 投資觀察 |
 |------|------|----------|
-| DRAM→HBM trade ratio | 生產 HBM 排擠標準 DRAM 的倍率 | 約 3:1，HBM4E 更高 → 放大 DRAM 缺口；[[CXMT（未）]] 因良率低估約 8:1（[[報告_Edgewater_記憶體與儲存需求追蹤_20261215]]，estimate） |
+| DRAM→HBM trade ratio | 生產 HBM 排擠標準 DRAM 的倍率 | 約 3:1，HBM4E 更高 → 放大 DRAM 缺口；匿名專家稱 2.0–3.0 倍（量產初期約 3、成熟約 2，中樞 2.5，[[memo_Notion_AceCamp_記憶體調研_70570786_20270101]]）；[[CXMT（未）]] 因良率低估約 8:1（[[報告_Edgewater_記憶體與儲存需求追蹤_20261215]]，estimate） |
 | Logic die 製程 | base die 效能／良率 | N3 難取得者（如 Hynix）競爭力受限 |
 | HBM4E 定價 | 次世代 ASP | 大和估 2027 HBM 價格顯著上漲，HBM4 價約前代 2x |
 | NVIDIA 供應占比 | 綁定最大買方 | 三星目標 HBM4 供應占比 > 50% |
@@ -146,6 +151,15 @@ flowchart TB
 - **2027 為 HBM 漲價年**：HBM 2025.9 一年一約、2026 價格偏弱，2027.9 改約後大和預期顯著上漲。2026 年底已可驗證：美光稱 2027 年的量與價全數談定並售罄，新價自 1 月 1 日生效（[[報告_元大韓國_美光MU_20261223]]，公司說法）；通路稱部分合約價約為前一年的 2 倍，追加量另收高溢價（[[報告_Edgewater_記憶體與儲存需求追蹤_20261215]]，estimate）。
 - **漲價是補漲，不是常態**：匿名中國專家稱即使簽五年長約，HBM 價格也只鎖一年，2028 年價格要到 2027 年第三、四季才談；同一世代產品正常每年降價約 20%，平均單價靠換代拉高。2027 年上漲是因為 2026 年一般 DRAM 大漲、HBM 沒跟上（[[報告_PEquityResearch_上游記憶體專家訪談_20261206]]，傳聞／信心低至中）。
 - **2027 年供需與買方結構**：Edgewater 估全球 HBM 供給由 2026 年 360–370 億 Gb 增至 2027 年約 550 億 Gb（年增逾 40%），仍會被需求用完；NVIDIA 的需求由 310–320 億 Gb 下修到不到 300 億 Gb，部分改用 HBM3E、減少 HBM4E（estimate）。NVIDIA 2026 年約占 HBM 需求或供給的 55–60%，Edgewater 與上述專家的數字一致。專家並推測，NVIDIA 高層異動後供應商可能把其 2027 年配額再減約一成、轉給其他客戶（推測，需求本身尚未改變）。
+- **2027 年價格預期鬆動（匿名專家，2027-01-01，estimate／低）**：HBM3E 價格穩定；CSP 削減 Vera Rubin 訂單預期釋出約 7–10% 供給，HBM4E 可能轉弱；2027 年 HBM4 16-Hi 預期由近 1,800 美元降到 1,500–1,550、12-Hi 約 1,150–1,175；Samsung 與 SK 海力士基準價差 15–20%。Google 目前可見的 HBM4E 供應僅 30 萬顆，估 2027 年末 Samsung 可供 680–810 萬顆、Micron 上限 380–400 萬顆（[[memo_Notion_AceCamp_TPU調研_70571026_20270101]]）。
+
+> [!warning] 資訊衝突：HBM4E 價格走向
+> - [[memo_閱讀筆記_PEquityResearch_OpenAI採用TPU與ASIC轉移專家訪談_20261224]]：HBM4E 缺貨，三星新產線 2027 年 3 月中開出時可能搶標漲價。
+> - [[memo_Notion_AceCamp_TPU調研_70571026_20270101]]：HBM4E 可能走軟、HBM4 16-Hi 漲價預期難實現。
+> - 狀態：均為匿名專家，並列未裁定。
+
+- **Broadcom 平台與晶圓配置（匿名原廠專家，研判為三星；estimate／中低）**：TPU v7／v8 與 Trainium 3／4 均用 HBM3E，Broadcom 2027 年主力仍是 HBM3E；TPU v9 改用 HBM4、量產由 2027 延至 2028。受訪原廠未通過 NVIDIA 的 HBM3E 認證，對 NVIDIA 主供 HBM4／HBM4E，對 Broadcom 已導入 HBM3E 與 HBM4。原廠新增晶圓至少一半給 HBM，使 DRAM 整體位元成長僅約 25%；單片晶圓產值 2026 年價格下 HBM 僅 DDR 的 40–50%，2027 年 HBM 提價後可達 80% 以上（[[memo_Notion_AceCamp_記憶體調研_70570786_20270101]]）。
+- **中國 HBM 瓶頸（匿名專家，estimate／低至中）**：國產 GPU 2025–2026 年交付約 400–450 萬片（原文未分清是合計或單年）、2027 年約 500 萬片出頭，瓶頸是 HBM；[[CXMT（未）]] 的 HBM3E 最快 2027 下半年至 4Q27 放量，中芯／華虹擴產到 2028 年才明顯貢獻（[[memo_Notion_AceCamp_中國國產卡叢集利用率和27年出貨更新_70570662_20270101]]）。昇騰因 HBM 受限而降規（950DT 由 144GB 降到 96GB、950PR 部分改 DDR），字節可能透過三星取得部分 HBM3E 配額，長鑫 HBM3E 儲備有限，2027 年仍難解（[[memo_Notion_AceCamp_國產AI伺服器調研_70570948_20270101]]）。
 - **HBM4E 樣品競賽**：三星 HBM4E 用 1C DRAM + N4 logic die、效能 +20%；Hynix 樣品已出但 logic die 受限；美光可能用 N3（見各公司頁）。
 - **Hybrid bonding 導入**：三星、美光已採 hybrid bonding，設備商 BESI 受惠（[[供應鏈_記憶體]]）。
 - **容量分級而非單一路線**：Rubin Ultra 可能以 192／256GB 支援主流推論、288／384GB 支援高容量或訓練，單機 HBM content 需按 workload 拆分觀察。
@@ -215,6 +229,11 @@ flowchart TB
 
 ## 來源
 
+- [[memo_Notion_AceCamp_TPU調研_70571026_20270101]]（2027-01-01，匿名專家；[原文](https://www.acecamptech.com/article/detail/70571026)）
+- [[memo_Notion_AceCamp_國產AI伺服器調研_70570948_20270101]]（2027-01-01，匿名專家；[原文](https://www.acecamptech.com/article/detail/70570948)）
+- [[memo_Notion_AceCamp_記憶體調研_70570786_20270101]]（2027-01-01，匿名原廠專家；[原文](https://www.acecamptech.com/article/detail/70570786)）
+- [[memo_Notion_AceCamp_中國國產卡叢集利用率和27年出貨更新_70570662_20270101]]（2027-01-01，匿名專家；[原文](https://www.acecamptech.com/article/detail/70570662)）
+- [[memo_閱讀筆記_國泰君安期貨_HBM4E與MATCH法案記憶體展望_20261229]]（2026-12-29）
 - [[報告_元大韓國_美光MU_20261223]] — 元大證券（韓國），2026-12-23；美光 2027 年 HBM 售罄與 1 月 1 日重設價格。
 - [[報告_Edgewater_記憶體與儲存需求追蹤_20261215]] — Edgewater Research，2026-12-15；通路查核，HBM 供需位元、Rubin Ultra 規格選項、base die 節點與長鑫的晶圓交換比。
 - [[報告_PEquityResearch_上游記憶體專家訪談_20261206]] — P Equity Research 刊登的匿名中國專家訪談，2026-12-06；HBM 議價機制與 NVIDIA 配額，傳聞／信心低至中。
@@ -232,6 +251,8 @@ flowchart TB
 
 ## 相關頁面
 
+- [[供應鏈_中國AI超節點]]
+- [[688256.CN(cambricon)]]
 - [[8110_華東（市）]]
 - [[分析_TPU架構卸載與ASIC合約口徑_日期待確認]]
 - [[分析_封裝設備驗證與OSAT價值分工_20260706]]

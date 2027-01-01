@@ -228,6 +228,8 @@ flowchart LR
 
 ## 相關頁面
 
+- [[技術_RSI遞迴自我改進]]
+- [[技術_UALink與Scale-up互聯]]
 - [[COHR.US(coherent)]]
 - [[LITE.US(lumentum)]]
 - [[分析_2026Q3_AI硬體需求與供應限制_20260903]]

@@ -10,7 +10,7 @@ tags:
   - 技術/CPO
   - 技術/矽光子
   - 環節/光纖與光通訊
-updated: 2026-12-29
+updated: 2027-01-01
 aliases:
   - Marvell
   - 邁威爾
@@ -102,6 +102,12 @@ Marvell 在 2025 年底宣布、2026 年初完成收購 Celestial AI，前期對
 
 **機櫃內交換器已放棄 UALink 專用路線。** UALink 是業界為對抗 NVIDIA NVLink 推出的開放協定，Marvell 原本兩邊下注。2026 年第三季主要客戶明確轉向乙太網路，因為 PCIe 架構只能連數百顆 XPU，乙太網路方案可連數千到數萬顆。公司認為專用 UALink 交換器已無市場，已把團隊與矽智財轉到乙太網路，並以「UALink over Ethernet」支援既有客戶，最快 FY28 貢獻營收。
 
+匿名專家的解讀是放棄的只是全棧 UALink 匯流排型交換器（併購 XConn 後研發未成），上層協定仍保留（[[memo_Notion_AceCamp_AI超節點互聯調研_70570650_20270101]]，2027-01-01，estimate／低）：
+
+- Marvell 115 交換器底層走 OCP 的 ESUN（簡化的非標準乙太網路），承載 UALink 傳輸層；至少三家客戶需要此方案。
+- UALink over Ethernet 預計 1Q27 交樣，首發搭 Google TPU V8 Max／V8i Max；對標 Tomahawk 6 Ultra 級，落後 Tomahawk 7 約一代。
+- 微軟 Maia（2028 上市的產品，4 顆運算晶粒、4 顆 I/O 晶粒、12 顆 HBM）互聯採 Marvell 的 UALink over ESUN。
+
 ### 客製晶片
 
 客製業務分成兩類。**XPU 是主加速器，單案金額大但毛利較低；XPU attach 是圍繞加速器的周邊晶片**，例如智慧網卡、CXL 記憶體擴充與儲存控制器。後者取代過去由標準品供應的位置，已在美國四大雲端業者取得設計案。
@@ -115,6 +121,8 @@ Marvell 在 2025 年底宣布、2026 年初完成收購 Celestial AI，前期對
 | 未具名 Tier 1 | 新 XPU | 設計夥伴 | FY28 下半年起放量 |
 
 *來源：[[報告_凱基_ASIC設計服務聯發科創意世芯_20261110]]、[[報告_中信_ASIC產業近況_20261021]]、[[報告_JPM_台積電2330_CoWoS與先進封裝_20261218]]、[[報告_GFHK_Marvell_20260828]]、[[活動_MarvellMRVL_國泰CallMemo_20261202]]。客戶與專案對應多為券商整理，公司未具名。*
+
+匿名專家稱 Marvell 在 Google 已確認三個案子：Merope 推理晶片、TIA（支援高速光模組的放大與輔助晶片）與 MPU（記憶體擴充處理器），另兩案未確認；若取得足夠 HBM4E 並接受時程，可能接下 TPU v9x（[[memo_Notion_AceCamp_ASIC調研_70571043_20270101]]，2027-01-01，estimate／低；原文另稱 TIA 也曾考慮作內部備選推理平台，語意不清）。
 
 公司預期客製業務 FY28 成長逾一倍，FY29 超過 120 億美元，由 XPU 與周邊晶片平均貢獻。記憶體缺貨是額外推力：雲端業者用 CXL 把記憶體擴充或共用，以提高利用率。
 
@@ -224,12 +232,18 @@ flowchart LR
 > [!warning] 資訊衝突（未裁定）
 > - **ASIC 市占**：中信投顧稱 2026 年達 25%；亞東引 Counterpoint 估 2027 年設計服務市占僅 8%。兩者範圍可能不同（[[報告_亞東_2027Q1展望_ASIC與IP產業_20261222]]）。
 > - **Trainium4**：JPM 12 月稱未見 Marvell 配置；廣發香港 8 月認為 Marvell 會因光互連能力提高份額，估 2028 年貢獻逾 30 億美元（[[GHHK - ASIC Outlook Wrap-up]]）。AceCamp 筆記則稱 Marvell 負責其中 NVLink 相關晶片的生產（[[memo_Notion_AceCamp_TPUv9與Trainium交換價值_70562031_日期待確認]]）。
-> - **Google TPU v10**：JPM 7 月稱代號 Merope 的推論晶片已交給 Marvell；凱基 12 月認為仍可能由 Broadcom 取得；中信投顧列 Marvell 為潛在設計廠之一（[[報告_JPM_聯發科TPUASIC問答_20260701]]、[[報告_凱基_聯發科2454_20261207]]）。
+> - **Google TPU v10**：JPM 7 月稱代號 Merope 的推論晶片已交給 Marvell；凱基 12 月認為仍可能由 Broadcom 取得；中信投顧列 Marvell 為潛在設計廠之一（[[報告_JPM_聯發科TPUASIC問答_20260701]]、[[報告_凱基_聯發科2454_20261207]]）；匿名專家 2027-01-01 稱 Merope 已確定與 Marvell 合作（[[memo_Notion_AceCamp_ASIC調研_70571043_20270101]]，低）。
 > - **Cobalt 300（Microsoft 下一代 CPU）**：凱基列為 Marvell 的專案，Morgan Stanley 則稱由創意協助。
 > - **Maia 300 於 2027 年的出貨量**：各家估計由約 17 萬顆到 300 萬顆不等，對照見 [[MSFT.US(microsoft)]]。
 
 ## 來源
 
+- [[memo_Notion_AceCamp_ASIC調研_70571043_20270101]]（2027-01-01）[原文](https://www.acecamptech.com/article/detail/70571043)
+- [[memo_Notion_AceCamp_TPU調研_70571026_20270101]]（2027-01-01）[原文](https://www.acecamptech.com/article/detail/70571026)
+- [[memo_Notion_AceCamp_光模組產業調研_70570652_20270101]]（2027-01-01）[原文](https://www.acecamptech.com/article/detail/70570652)
+- [[memo_Notion_AceCamp_光模組調研_70570931_20270101]]（2027-01-01）[原文](https://www.acecamptech.com/article/detail/70570931)
+- [[memo_Notion_AceCamp_台系晶片巨頭ASIC業務爆發_70570754_20270101]]（2027-01-01）[原文](https://www.acecamptech.com/article/detail/70570754)
+- [[memo_Notion_AceCamp_AI超節點互聯調研_70570650_20270101]]（2027-01-01）[原文](https://www.acecamptech.com/article/detail/70570650)
 - [[報告_UBS_美國半導體SemiBytes_20261227]]（2026-12-27）
 - [[報告_亞東_2027Q1展望_ASIC與IP產業_20261222]]（2026-12-22）
 - [[報告_JPM_台積電2330_CoWoS與先進封裝_20261218]]（2026-12-18）
@@ -288,8 +302,12 @@ flowchart LR
 
 - [[memo_Notion_AceCamp_北美算力調研_微軟採購與TPU出貨及ScaleUp互連_70570456_20261221]]（2026-12-21）
 
+- [[memo_Notion_AceCamp_AI互聯及ASIC調研_70570703_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_頭部CSP_70570564_20270101]]（2027-01-01）
+
 ## 相關頁面
 
+- [[技術_UALink與Scale-up互聯]]
 - [[分析_FMS2026_CXL記憶體池與光互連受惠邏輯]]
 - [[分析_AgenticAI需求到供電與材料獲利的驗證_20260929]]
 - [[分析_創意COT獲利與營運資金驗證_20260922]]

@@ -9,7 +9,7 @@ tags:
   - 產業/AI雲端
   - 產業/AI半導體
   - 環節/AI軟體平台
-updated: 2026-12-30
+updated: 2027-01-01
 aliases:
   - OpenAI
   - Codex Security
@@ -38,6 +38,8 @@ related_companies:
   - "[[CRM.US(salesforce)]]"
   - "[[CSCO.US(cisco)]]"
   - "[[ARM.US(arm)]]"
+  - "[[CRWD.US(crowdstrike)]]"
+  - "[[PANW.US(palo alto networks)]]"
 ---
 
 # OpenAI（未）
@@ -50,17 +52,19 @@ OpenAI 是美國的前沿模型公司，開發 GPT 系列模型，經營 ChatGPT
 
 年化營收約 500 億美元，消費者與企業組織大致各半，企業營收在 3Q26 季增約 100%（CFO 口述）。2025 年 Gartner 的統計仍是消費端約占 77%，可見企業端在一年內快速追上，主要靠 Codex（[[AI_Vendor_Race_Cons_854892_ndx]]）。年化營收是以單月推算的速度，不等於已認列營收；市場流傳的 680–700 億美元則把合作夥伴的總營收也算進去（[[memo_大叔美股筆記_野村GlobalMemory_AI營收與記憶體_20261021]]）。
 
+匿名專家另稱目前 ARR 約 560 億美元、總用戶 12.3 億、付費 1.23 億；2027 年的營收來源列為 ChatGPT 廣告、消費硬體、企業私有化推理與主權 AI、網路安全（ChatGPT Cyber，直接競爭 [[CRWD.US(crowdstrike)]] 與 [[PANW.US(palo alto networks)]]）、Skydive 與 Dots（[[memo_Notion_AceCamp_北美大模型調研_70571018_20270101]]，[原文](https://www.acecamptech.com/article/detail/70571018)，2027-01-01，estimate／rumor，信心低）。另一位匿名專家把近期 ARR 疲軟歸因於 Terra、Luna、Sol 大幅降價（旗艦 Astra 6.2 僅占企業任務量 10–12%），以及 12 月 12 日後兩次計費系統故障漏記收入（[[memo_Notion_AceCamp_北美頭部模型廠商調研_70571028_20270101]]，[原文](https://www.acecamptech.com/article/detail/70571028)，estimate，信心低至中）。
+
 ## 核心技術／競爭優勢
 
-**1. 推理能力與成本效率同時領先，但寫程式不是第一。** SemiAnalysis 自建的 GDPx 評測涵蓋晶片設計、資安、法律等 11 個專業領域。2026 年 11 月的結果中，GPT-6.2 Astra 以 19.3% 居首，Anthropic 的 Fable 5.2 為 16.4%；同樣花費下得分最高的模型幾乎都是 OpenAI 的。弱點是軟體工程得分只有 Fable 5.2 的一半，而且指令照字面執行、不會推測使用者意圖。SemiAnalysis 認為原因是強化學習做得很重，但示範資料品質不佳。（[[報告_SemiAnalysis_GDPx近期模型評測_20261126]]）
+**1. 推理能力與成本效率同時領先，但寫程式不是第一。** SemiAnalysis 自建的 GDPx 評測涵蓋晶片設計、資安、法律等 11 個專業領域。2026 年 11 月的結果中，GPT-6.2 Astra 以 19.3% 居首，Anthropic 的 Fable 5.2 為 16.4%；同樣花費下得分最高的模型幾乎都是 OpenAI 的。弱點是軟體工程得分只有 Fable 5.2 的一半，而且指令照字面執行、不會推測使用者意圖。SemiAnalysis 認為原因是強化學習做得很重，但示範資料品質不佳。（[[報告_SemiAnalysis_GDPx近期模型評測_20261126]]）匿名專家另稱 OpenAI、Anthropic、Google 公開模型最強與最弱的差距約 2–3 個月，OpenAI 與 Anthropic 據稱不用企業客戶資料訓練（[[memo_Notion_AceCamp_海外大模型與_AI_搜尋年末調研_70570992_20270101]]，[原文](https://www.acecamptech.com/article/detail/70570992)，estimate，信心低）。下一代預訓練模型據傳向 10T 參數推進（Astra 逾 4T），發布節奏受美國監管趨嚴影響（[[memo_Notion_AceCamp_海外頭部模型廠商調研_70571073_20270101]]，[原文](https://www.acecamptech.com/article/detail/70571073)，rumor，信心低）。
 
-**2. 用模型分級來控制服務成本。** 模型由便宜到昂貴分為 Luna、Terra、Sol 與最前沿的 Astra，讓簡單任務不必動用最貴的模型。GPT-6.2 Astra 的 API 價格比前一代 GPT-6 Astra 低 20%，為每百萬 token 輸入 8 美元、輸出 40 美元；Sol 為 2 美元與 10 美元（[[research_產業合作技術發表_2026-11-21]]）。CFO 稱 Sol 的服務成本比最接近的 Anthropic 模型低約 68%，此說法沒有第三方同口徑驗證。
+**2. 用模型分級來控制服務成本。** 模型由便宜到昂貴分為 Luna、Terra、Sol 與最前沿的 Astra，讓簡單任務不必動用最貴的模型。GPT-6.2 Astra 的 API 價格比前一代 GPT-6 Astra 低 20%，為每百萬 token 輸入 8 美元、輸出 40 美元；Sol 為 2 美元與 10 美元（[[research_產業合作技術發表_2026-11-21]]）。CFO 稱 Sol 的服務成本比最接近的 Anthropic 模型低約 68%，此說法沒有第三方同口徑驗證。匿名專家稱 12 月 11 日發布的 GPT-6.3 Astra 任務處理速度提升約 25%，價格維持每百萬 token 輸入 8、輸出 40 美元但提高使用配額；Terminal Bench 4.1 得分 67.3、單任務成本約 US$4.40；長影片處理基準 90.6%，單任務影片剪輯成本由 US$5.11 降至 US$0.26。客戶調整工作流需 3–4 週，營收反映有時滯（[[memo_Notion_AceCamp_北美大模型調研_70571018_20270101]]，[原文](https://www.acecamptech.com/article/detail/70571018)，estimate，信心低）。
 
 **3. 通路規模讓同一項研究突破可以賣很多次。** 同一個模型能同時推給消費者、小型商家、開發者、企業與政府。它也讓 OpenAI 有別家沒有的議價籌碼：UnitedHealth 這類直接面對消費者的企業，想透過 ChatGPT 接觸自己的會員。
 
 **4. 開始把模型用在自己的晶片與研究上。** 公司用模型改寫自研晶片 Jalapeño 的運算電路，向量單元的標準元件面積約降 13%、矩陣單元約降 10%（[[research_產業合作技術發表_2026-11-21]]，公司說法）。CFO 稱研究部門每 1 個人工日對應 8 個代理工作日，前 10% 的研究員同時執行 32 個以上代理。
 
-研究端也在加速：11 月每名活躍實驗人員的實驗數是 2025 年的 2.83 倍，內部模型約領先公開版本 11 週。但公司首席科學家認為，2026 年的進步主要來自多年研究與算力，自動化研發貢獻仍小；內部工具只占研究算力 2.0%（[[memo_Notion_AceCamp_OpenAI與Anthropic以AI做研發的程度_70570893_20261227]]，引述公司揭露）。
+研究端也在加速：11 月每名活躍實驗人員的實驗數是 2025 年的 2.83 倍，內部模型約領先公開版本 11 週。但公司首席科學家認為，2026 年的進步主要來自多年研究與算力，自動化研發貢獻仍小；內部工具只占研究算力 2.0%（[[memo_Notion_AceCamp_OpenAI與Anthropic以AI做研發的程度_70570893_20261227]]，引述公司揭露）。匿名專家稱公司訓練與推理算力約 40／60、長期目標 30／70，逾 3,000 人投入模型最佳化；模型自我改進（RSI）仍無法獨立開發 6.4／6.5，完全自主至少還要 2–3 年（[[memo_Notion_AceCamp_北美頭部模型廠商調研_70571028_20270101]]，[原文](https://www.acecamptech.com/article/detail/70571028)，estimate，信心低至中）。
 
 ## 產品與應用
 
@@ -68,7 +72,11 @@ OpenAI 是美國的前沿模型公司，開發 GPT 系列模型，經營 ChatGPT
 
 Codex 是把任務整段交給 AI 執行的程式代理，也是企業營收的主要動力。CFO 承認 2026 年初在這個市場落後，內部發出緊急動員（Code Red）後才追回。她認為滲透仍低：一家北美大型企業檢查後發現，四成工程師幾乎沒有用到 token。
 
-企業端仍是兩強對峙。Menlo Ventures 估 2025 年美國企業的模型 API 支出，Anthropic 占 40%、OpenAI 占 27%；但 2026 年 9 月 Ramp 的付費採用率已接近，分別為 43.8% 與 40.6%（[[報告_ShentonResearch_Anthropic上市前首評_20261027]]）。Menlo 是 Anthropic 的投資人，解讀時應留意立場。
+企業端仍是兩強對峙。Menlo Ventures 估 2025 年美國企業的模型 API 支出，Anthropic 占 40%、OpenAI 占 27%；但 2026 年 9 月 Ramp 的付費採用率已接近，分別為 43.8% 與 40.6%（[[報告_ShentonResearch_Anthropic上市前首評_20261027]]）。Menlo 是 Anthropic 的投資人，解讀時應留意立場。匿名專家稱企業客戶做多供應商配置時，OpenAI 約占 25%、Anthropic 約 75%（[[memo_Notion_AceCamp_北美頭部模型廠商調研_70571028_20270101]]，[原文](https://www.acecamptech.com/article/detail/70571028)，estimate，信心低；口徑與上述採用率、支出占比不同，不能直接比較）。
+
+### 垂直專用模型：法律
+
+匿名專家稱 OpenAI 推出法律專用模型 GPT-6.3 Astra for Law（內建逾 2.3 億筆判例法規索引），同時支撐法律 AI 公司 Harvey（估值 150–160 億美元）與 Leya（90 億美元）；直接在自家產品加法律功能會和大客戶衝突（[[memo_Notion_AceCamp_北美頭部模型廠商_70570928_20270101]]，[原文](https://www.acecamptech.com/article/detail/70570928)，estimate，信心低）。
 
 ### 資安：Daybreak 與 Codex Security
 
@@ -78,9 +86,17 @@ Codex 是把任務整段交給 AI 執行的程式代理，也是企業營收的�
 
 ### 虛擬同事：Dots
 
-Dots 是持續在背景工作的主動式代理。2026 年 12 月起開放給約 1 億付費用戶，由英、美先上線，目標是推到全部 12 億用戶。它先從企業做起，因為任務價值較高，也能先把隱私與安全做對。Salesforce 的例行工作流程已可交給 Dots 處理（[[research_產業合作技術發表_2026-12-03]]）。這類代理全天運作，耗用的算力遠多於問答，普及速度因此受服務成本限制。
+Dots 是持續在背景工作的主動式代理。2026 年 12 月起開放給約 1 億付費用戶，由英、美先上線，目標是推到全部 12 億用戶。它先從企業做起，因為任務價值較高，也能先把隱私與安全做對。Salesforce 的例行工作流程已可交給 Dots 處理（[[research_產業合作技術發表_2026-12-03]]）。這類代理全天運作，耗用的算力遠多於問答，普及速度因此受服務成本限制。匿名專家稱企業端採用受阻：獨立瀏覽器與雲端架構引發合規、資安與主權 AI 疑慮，銀行、法律、政府需 3–6 個月審批，部分直接停用；Dots 自 2027-01-14 起改按量計費，主動與背景執行分別計費（[[memo_Notion_AceCamp_北美大模型調研_70571018_20270101]]，[原文](https://www.acecamptech.com/article/detail/70571018)，expert，信心中低）。
+
+定價方向上，另一位匿名專家稱公司打算由 token 計價轉向按任務、工作流或員工當量成本（以美國時薪 US$12–20 為基準）收費，2027 年 2 月起在美國部分企業部門分階段推行；並稱 1 月初發布 6.4 版、用戶由 12.4 億拓至 13.0–13.5 億（[[memo_Notion_AceCamp_北美頭部模型廠商調研_70571028_20270101]]，[原文](https://www.acecamptech.com/article/detail/70571028)，rumor，信心低）。
 
 2026-12-14 推出的 **Skydive** 則是即時操作電腦：把連續的螢幕影片直接當輸入，不再逐張截圖，野村整理的測試任務時間由約 11 分鐘縮到約 2 分鐘。代價是算力，最快模式的消耗為預設模式的 9.3 倍（[[memo_閱讀筆記_Nomura_GPT6.3與Skydive_20261217]]）；一位專家試用約 20 分鐘，就用掉 Pro 方案每週額度的 9%（[[memo_閱讀筆記_OpenAI_Skydive專家訪談_20261230]]）。運算全在雲端，所以它推升的是推論算力，不是終端晶片。
+
+匿名專家稱 Skydive 源自收購 macOS 產品 Sky 的團隊，macOS 版以即時畫面處理，約每分鐘 300 次點擊、比截圖版快 26 倍；Windows 版已可運行但較慢，Windows／Android 版數週內推出（[[memo_Notion_AceCamp_北美頭部模型廠商調研_70571028_20270101]]，[原文](https://www.acecamptech.com/article/detail/70571028)）。另一位受訪者稱底座是約一個半月前的輕量模型 GPT-6.1 Terra，全雙工持續上傳畫面、閒置也耗 token，延遲較前降 25–30 倍（十多分鐘縮到數十秒）；Pro 用戶每週僅 5 小時配額、token 消耗速率為寫程式場景的 10 倍以上、尚無 API，需蒸餾更小模型後 2027 年正式推出（[[memo_Notion_AceCamp_海外頭部模型廠商調研_70571073_20270101]]，[原文](https://www.acecamptech.com/article/detail/70571073)）。皆為 estimate，信心低至中；延遲改善倍數來源不一（25–30 倍、26 倍、野村約 11 分鐘縮到 2 分鐘），底座也有 6.1 Terra 與 6.1 後訓練兩說。
+
+### 機器人
+
+匿名專家稱 OpenAI 重啟曾放棄的機器人業務，採購硬體並收集場景資料微調模型，意圖用於自家算力中心的機器人運維（[[memo_Notion_AceCamp_北美具身智慧調研_70570844_20270101]]，[原文](https://www.acecamptech.com/article/detail/70570844)，rumor，信心低）。
 
 ### 廣告與商務
 
@@ -100,7 +116,7 @@ Jalapeño 是與 [[AVGO.US(broadcom)]] 共同開發的第一代推論晶片，�
 - **限制**：矩陣運算以 MXFP4（低精度數字格式）為主，需要較高精度的工作不適合。下一代 Serrano 預計補上（[[報告_廣發證券_博通AVGO_20261201]]）。
 - **改版**：目前出貨的是第一版 A0，改良版 B0 預計 2027 年部署，每瓦效能約再高 25%，機櫃也更密集（[[報告_Mizuho_ASIC路線圖_20261223]]，estimate）。
 - **開發速度**：由電路設計到送交製造只花 9 個月，一般需 12–18 個月（[[報告_Aletheia_2027AI加速器關鍵變化_20261001]]）。
-- **規模**：Broadcom 稱 3Q26 已開始出貨，2027 年部署約 1.3GW，2028 年連同下一代合計超過 5GW（[[memo_國泰證期_BroadcomCallMemo_20260903]]）。CFO 的說法是 2027 年底前會實際用它服務推論。瑞穗指首批可能有 300MW 裝在德州（estimate）。
+- **規模**：Broadcom 稱 3Q26 已開始出貨，2027 年部署約 1.3GW，2028 年連同下一代合計超過 5GW（[[memo_國泰證期_BroadcomCallMemo_20260903]]）。CFO 的說法是 2027 年底前會實際用它服務推論。瑞穗指首批可能有 300MW 裝在德州（estimate）。匿名專家（推測為 Celestica 側人士）稱流片延遲，原訂 11 月的發布改到 1 月試產，但 2027 年仍規劃 3,000 套（每套 2 個運算櫃＋2 個交換櫃、128 顆 ASIC，約 38.4 萬顆），Celestica 交付 L10–L11（[[memo_Notion_AceCamp_AI_硬體_2026-2027_展望_70570840_20270101]]，[原文](https://www.acecamptech.com/article/detail/70570840)，estimate，信心低）。
 
 ## 圖片 / 架構圖
 
@@ -148,6 +164,8 @@ OpenAI 的「產能」是簽下的算力合約。真正具約束力的金額，�
 
 **合約可以改。** OpenAI 曾取消 Oracle 德州 Abilene 園區的 2.1GW 擴建，也退出挪威 Stargate 案，兩處後來都由 Microsoft 參與接手。Abilene 原有的 8 棟共 1.2GW 電力（約 820MW 可供 IT 使用）仍由 Oracle 營運供其使用（[[memo_SemiAnalysis_中國內蒙古Galaxy園區800VDC與SGLS_20261107]]）。
 
+**需求仍在追加。** 匿名專家稱 OpenAI 2026 年 11 月向 Microsoft 追加 2027 年底交付的算力需求而無法滿足；訓練需求另轉向與軟銀合作的俄亥俄州派克郡（800MW 起、規劃 4–8GW）（[[memo_Notion_AceCamp_AI算力租賃調研_70570991_20270101]]，[原文](https://www.acecamptech.com/article/detail/70570991)，rumor，信心低至中）。
+
 **開始嘗試自建。** 喬治亞州的 Project Camellia 規劃投資 200 億美元、供電 3.2GW，2028–2032 年分期交付。Bernstein 認為這是試驗場，不代表會大舉自建（[[報告_Bernstein_OpenAI算力承諾_20261103]]）。同一機構估，與 OpenAI 相關且較可能成案的機房容量約 5.8GW，僅次於 AWS 的 9.2GW（[[報告_Bernstein_北美資料中心可信容量_20261110]]）。
 
 ## 供應鏈位置
@@ -156,7 +174,7 @@ OpenAI 的「產能」是簽下的算力合約。真正具約束力的金額，�
 
 **供應商同時是金主。** Amazon、NVIDIA 與 SoftBank 都參與了 2026 年 3 月的 1,220 億美元募資（[[報告_廣發證券_博通AVGO_20261201]]）；台積電 11 月核准以最高 5 億美元認購特別股，群益解讀為了解算力需求，並不等於取得訂單（[[報告_群益_台積電投資Anthropic與OpenAI_20261111]]）。國票整理 NVIDIA 對外的正式擔保最高曝險為 1,180 億美元，約 89% 集中在 OpenAI 的俄亥俄園區，至今沒有實際賠付（[[報告_國票_2027年電子展望_20261221]]）。這代表 OpenAI 的信用風險已部分轉到供應商身上。
 
-**下游：雲端通路擴大。** 模型原本只在 Microsoft Azure 上提供，現在也在 AWS 上架。Oracle 則同時是它的客戶、算力供應商與模型經銷商，並表示產能供不應求，必要時可轉給其他客戶（[[報告_富邦_OracleORCL_20261215]]）。
+**下游：雲端通路擴大。** 模型原本只在 Microsoft Azure 上提供，現在也在 AWS 上架。Oracle 則同時是它的客戶、算力供應商與模型經銷商，並表示產能供不應求，必要時可轉給其他客戶（[[報告_富邦_OracleORCL_20261215]]）。Google 的 Gemini Enterprise 也接入 OpenAI 模型：匿名專家稱 2026-12-09 起私有預覽、2027 年 1 月起計費（[[memo_Notion_AceCamp_Gemini_4_Neon顯著帶動Enterpr_70570684_20270101]]，[原文](https://www.acecamptech.com/article/detail/70570684)，estimate，信心低）。
 
 **競爭：前兩名自成一檔。** SemiAnalysis 認為 OpenAI 與 Anthropic 明顯領先，Google 居第三。Google 的優勢在於自有機房與 TPU，若電力或建設受限，受到的影響可能較小；這是未具名筆記的推論，尚未反映在市占上（[[memo_使用者_Analog載板資料中心與AI晶片_日期待確認_收錄20261114]]）。
 
@@ -181,7 +199,9 @@ OpenAI 的「產能」是簽下的算力合約。真正具約束力的金額，�
 | [[CSCO.US(cisco)]] | 資安合作 | 共同推出開源防護工具 Shirudo |
 | [[ARM.US(arm)]] | CPU 夥伴 | 瑞穗列為 Arm 自有資料中心 CPU（1Q27 上市）的合作夥伴，採用規模未揭露（[[報告_Mizuho_ASIC路線圖_20261223]]） |
 | [[Anthropic（未）]] | 主要競爭者 | 企業端與寫程式領域較強 |
-| [[GOOGL.US(alphabet)]] | 競爭者 | 自有機房與 TPU；OpenAI 是否採用 TPU 說法不一 |
+| [[GOOGL.US(alphabet)]] | 競爭者、模型通路 | 自有機房與 TPU；OpenAI 是否採用 TPU 說法不一；Gemini Enterprise 接入 OpenAI 模型（專家說法） |
+| [[CRWD.US(crowdstrike)]] | 資安競爭（傳聞） | 專家稱 ChatGPT Cyber 直接競爭 |
+| [[PANW.US(palo alto networks)]] | 資安競爭（傳聞） | 同上 |
 
 ## 時間軸
 
@@ -215,11 +235,22 @@ OpenAI 的「產能」是簽下的算力合約。真正具約束力的金額，�
 > - **Jalapeño 功耗**：瑞穗正文寫單顆 700W，另處寫 550W，且 550W 究竟指 A0 還是 B0 前後不一致；UBS 為 700W。
 > - **Broadcom 合約約束力**：Bernstein 同一份報告前段稱沒有固定數量與時程，後段又稱相信屬不可取消。
 > - **是否採用 TPU**：SemiAnalysis 稱 OpenAI 已是 TPU 客戶（[[memo_SemiAnalysis_GoogleTPUv7推論AgentX_20261105]]）；Bernstein 稱僅知測試，查無明確合約。瑞穗則預期 OpenAI 2027 年起同時放量 Jalapeño 與 TPU（[[報告_Mizuho_ASIC路線圖_20261223]]）。
+> - **2027-01 專家口徑**：ARR 560 億美元、總用戶 12.3 億、付費 1.23 億（[[memo_Notion_AceCamp_北美大模型調研_70571018_20270101]]），對照 CFO 的約 500 億美元、付費訂閱約 1 億、週活 12 億，分母可能不同。同一專家稱硬體含手機、3–4 款於 1Q27 推出、首款 1 月亮相（上海設採購辦公室），與郭明錤量產延到 2Q27 不一致。
+> - **Jalapeño 進度（2027-01）**：Celestica 側專家稱流片延遲、1 月才試產（[[memo_Notion_AceCamp_AI_硬體_2026-2027_展望_70570840_20270101]]），與 Broadcom 稱 3Q26 已出貨不一致。
 > - **年化營收**：前述 CFO 口述約 500 億美元；平台彙總的匿名專家則稱年底約 700 億美元，與 9 月大致持平，並比第四季目標少約 100 億美元（[[memo_Notion_AceCamp_OpenAI近30日20位專家分歧彙總_70570880_20261226]]，信心低）。
 > - **TPU 合約的新說法**：同一彙總稱已簽下聯發科版 TPU v8e，但大部分交付延到 2029 年；公司未公告。另稱 Jalapeño 2026 年最多出貨約 10 萬顆、2027 年部署 100 萬顆以上，單價約 7,500–8,000 美元（[[memo_Notion_AceCamp_OpenAI近30日20位專家分歧彙總_70570880_20261226]]，信心低）。12 月 23 日的訪談說法一致：已下正式訂單、部分買硬體部分租用，OpenAI 要求 2028 年交完，但專家認為多數會落到 2029 年（[[memo_閱讀筆記_PEquityResearch_OpenAI採用TPU與ASIC轉移專家訪談_20261224]]，匿名、低，可能與前者同源）。
 
 ## 來源
 
+- [[memo_Notion_AceCamp_Gemini_4_Neon顯著帶動Enterpr_70570684_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_北美具身智慧調研_70570844_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_北美頭部模型廠商_70570928_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_海外大模型與_AI_搜尋年末調研_70570992_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_北美大模型調研_70571018_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_北美頭部模型廠商調研_70571028_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_海外頭部模型廠商調研_70571073_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_AI_硬體_2026-2027_展望_70570840_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_AI算力租賃調研_70570991_20270101]]（2027-01-01）
 - [[memo_閱讀筆記_Nomura_GPT6.3與Skydive_20261217]]（2026-12-17）
 - [[memo_閱讀筆記_PEquityResearch_OpenAI硬體時程與物料成本專家訪談_20261216]]（2026-12-16）
 - [[memo_閱讀筆記_PEquityResearch_OpenAI端側硬體路線圖專家訪談_20261220]]（2026-12-20）
@@ -295,8 +326,20 @@ OpenAI 的「產能」是簽下的算力合約。真正具約束力的金額，�
 - [[memo_Notion_AceCamp_OpenAI近30日20位專家分歧彙總_70570880_20261226]]（2026-12-26）
 - [[memo_Notion_AceCamp_PaloAlto平台化與PQC換機專家訪談_70570512_20261218]]（2026-12-18）
 
+- [[memo_Notion_AceCamp_AI_大模型調研_70570568_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_AI互聯及ASIC調研_70570703_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_ASIC調研_70571043_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_TPU調研_70571026_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_中國頭部模型調研_70570713_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_北美大模型調研_70570790_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_北美模型調研_70570712_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_北美雲端廠商AIDC自建和租賃比例趨勢_70570569_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_北美頭部模型廠商_70571074_20270101]]（2027-01-01）
+
 ## 相關頁面
 
+- [[供應鏈_AI雲算力租賃與AIDC電力]]
+- [[技術_RSI遞迴自我改進]]
 - [[時程_2027-2029十二月法說與券商催化劑]]
 - [[分析_AI驅動資安支出2026]]
 - [[分析_DevSecOps_AI安全衝擊]]

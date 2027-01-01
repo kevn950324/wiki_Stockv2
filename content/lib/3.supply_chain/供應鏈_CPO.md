@@ -114,7 +114,7 @@ FAU（未建頁）：TFC Optical（300394.SH，與 Nvidia 合作 3-4 年、Q3450
 ### Shuffle Box / MPO / MT Ferrule（外部材料）
 | 環節 | 廠商（未建頁） | 備註 |
 |------|------|------|
-| Shuffle Box | T&S Communications（300570.SH）、Molex | T&S 主供、自動對位專利；Corning 分包給 T&S |
+| Shuffle Box | [[300570.CN(t&s communications)\|T&S Communications]]（300570.SZ）、Molex | T&S 主供、自動對位專利；Corning 分包給 T&S |
 | MPO 連接器 | US Conec、T&S、Senko、Broadex、Optec | X800-Q3450 需 144 個 |
 | MT Ferrule | US Conec、Fukushima、Senko、FOCI、Sumitomo、TFC、T&S | US Conec 三十年經驗，Q3450 主供之一 |
 
@@ -167,6 +167,7 @@ CPO 鏡頭廠商利用精密光學製造優勢切入 OE 模組所需鏡頭，為
 
 ## 相關頁面
 
+- [[300570.CN(t&s communications)]]
 - [[供應鏈_FAU.canvas]] — FAU 子鏈圖譜：零組件 → FAU 成品 → 貼上 PIC（2026-11-07）
 - [[Ayar_Labs（未）]]
 - [[3406_玉晶光（市）]]

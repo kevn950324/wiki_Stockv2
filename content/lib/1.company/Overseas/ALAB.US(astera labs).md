@@ -11,7 +11,7 @@ tags:
   - 技術/光互連
   - 環節/PCIe交換
   - 環節/UAL互連
-updated: 2026-12-30
+updated: 2027-01-01
 aliases:
   - Astera Labs
   - ALAB
@@ -57,6 +57,8 @@ Astera Labs 2017 年成立、總部在美國加州聖克拉拉、2024 年上市�
 - 320 lane（傳輸通道數）版本加入 Hypercast 與網路內運算（讓交換晶片分擔部分運算），部分集合通訊效能最高改善 2 倍。
 
 以上出自 [[報告_富邦_AsteraLabsALAB財報CallMemo_20261104]]。客戶名稱公司未揭露；Morgan Stanley 看的是 AWS Trainium 3 scale-up 放量（[[Semiconductors 260615 MS public company bus tour ALAB MRVL INTC]]）。
+
+**UALink 交換器進度（匿名專家，estimate，信心低）**：Astera 堅持全棧 UALink 匯流排型交換晶片，已流片、除錯測試中，結果預計 1Q27 顯現；Amazon 緊密合作，單晶片最高支援 512 卡超節點。另稱 Google TPU V9 原計畫採 Astera 的純 UALink 交換器，該類交換器預計 2H27 才開始銷售（rumor）（[[memo_Notion_AceCamp_AI超節點互聯調研_70570650_20270101]]，[原文](https://www.acecamptech.com/article/detail/70570650)，2027-01-01）。
 
 ### 訊號調節 Aries 與 Taurus
 
@@ -178,6 +180,8 @@ UALink 的 2027 年首批部署、2028 年擴大，出自 2026 年 6 月管理�
 
 ## 來源
 
+- [[memo_Notion_AceCamp_AI超節點互聯調研_70570650_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_頭部CSP_70570564_20270101]]（2027-01-01）
 - [[memo_閱讀筆記_PEquityResearch_12月科技與AI會議彙整_20261209]]（2026-12-09）
 - [[memo_閱讀筆記_Wolfe_AsteraLabs首次覆蓋_20261218]]（2026-12-18）
 - [[報告_富邦_AsteraLabsALAB財報CallMemo_20261104]]（2026-11-04）
@@ -196,5 +200,6 @@ UALink 的 2027 年首批部署、2028 年擴大，出自 2026 年 6 月管理�
 
 ## 相關頁面
 
+- [[技術_UALink與Scale-up互聯]]
 - [[分析_記憶體介面晶片的根數世代與單價驗證_日期待確認]]
 - [[SMTC.US(semtech)]]

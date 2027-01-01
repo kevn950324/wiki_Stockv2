@@ -11,7 +11,7 @@ tags:
   - 環節/AI訓練
   - 環節/API服務
 maturity: public
-updated: 2026-12-30
+updated: 2027-01-01
 aliases:
   - ANT
   - Anthropic
@@ -90,6 +90,14 @@ Mythos 與 Fable 是同一個底層模型的兩種發布方式。2026-11-09 發�
 - **Claude Cowork**：把同樣的代理架構用在一般知識工作，可讀檔案、操作軟體。管理層稱上線後同期採用程度高於早期的 Claude Code，但付費轉換尚未揭露。
 - **垂直方案**：金融、醫療、生命科學、法律與政府。
 
+### 定價、產業別與遷移成本（匿名專家口徑）
+
+- **收費**：token 費率之外另收代理執行時間費（每工作階段小時 0.08 美元）與網搜費（每千次 10 美元）；隨新模型每 2–4 個月調價，不逐一跟降，2Q／3Q26 降價影響營收約 6 億美元（estimate，信心中低；[[memo_Notion_AceCamp_北美頭部模型廠商_70570928_20270101]]，[原文](https://www.acecamptech.com/article/detail/70570928)）。另一位受訪者稱公司有意提價，但受 Google 降價與中國開源模型壓制而無法上調（信心低；[[memo_Notion_AceCamp_Gemini與雲端業務調研_70571032_20270101]]，[原文](https://www.acecamptech.com/article/detail/70571032)）。
+- **產業排序**：軟體工程、金融、醫療生科、法律、資安、電商、公部門與零售。受訪者提到的大客戶關係含 Deloitte（逾 47 萬員工）、Cognizant（35 萬）、Accenture（3 萬人專組）、Salesforce、BMS、樂天與全球大型金融機構。法律領域不訓專用模型，靠通用模型加 Claude for Legal 插件與 MCP，弱點是缺集中治理與自有判例索引（同上 70570928）。
+- **遷移成本**：純 API 約一小時、提示密集流程 1–2 週、RAG／agent 約 6–7 週、Claude Code 深度環境數月；淨流向是 OpenAI 客戶流向 Anthropic（同上 70570928）。
+- **亞太**：布建東京、班加羅爾、首爾、雪梨、新加坡五個樞紐（同上 70570928）。
+- **經 Google 通路**：Claude 在 Gemini Enterprise 的用量較上月約 3.2 倍、營收增約 26.5%（折扣與快取降價），Opus 5.5 呼叫量排第三（匿名專家，信心低；[[memo_Notion_AceCamp_Gemini_4_Neon顯著帶動Enterpr_70570684_20270101]]，[原文](https://www.acecamptech.com/article/detail/70570684)）。
+
 ### 資安：下一個被看好的用途，也是最敏感的能力
 
 模型找漏洞的能力大幅提升後，公司選擇先給防守方。Project Glasswing 於 2026 年 4 月啟動，讓審核過的機構用 Mythos 找出並修補漏洞，成員由約 50 家擴大到約 200 家；12 家創始夥伴中的資安公司包括 CrowdStrike 與 Palo Alto Networks（[[Cybersec 260608 Truist_The age of Mythos & Daybreak]]）。
@@ -149,6 +157,8 @@ flowchart LR
 **長期方向是 Anthropic Direct。** 做法是把機房與晶片分開租：先以營運租賃鎖定已供電的機房，等機房上線才開始支付晶片租金。這樣可以早早卡住電力與場地，又不必太早為折舊快的晶片付錢。首個案場是與 TeraWulf、Fluidstack 合作的紐約 Lake Mariner，3Q26 以 TPU 上線。Morgan Stanley 估 Direct 占算力支出由 2027 年約兩成升到 2031 年近一半（[[報告_MorganStanley_Anthropic首次覆蓋_20261214]]）。J.P. Morgan 估這樣比雲端長約便宜約 20%，2031 年占一半容量（[[memo_閱讀筆記_JPM_Anthropic首次覆蓋_20261214]]）；高盛估既有約 9,000 億美元承諾中約一半屬於這種模式（[[memo_閱讀筆記_GoldmanSachs_Anthropic首次覆蓋_20261214]]，estimate）。
 
 **多數算力用在研發，不是服務客戶。** 3Q26 算力費用由前一季的 55.6 億美元跳升到 98.6 億美元，其中約 74 億美元用於訓練與內部使用（M 報推算）。Morgan Stanley 估未來仍有 75–80% 的算力用於研究與訓練。所以總算力建設不能直接當成付費推論需求。
+
+**匿名口徑的補充。** 受訪者估 2027 年訓練端仍占 70–80% 算力，大量用於資料清洗、影片切片與對齊，Opus 占收入份額較高（信心低；[[memo_Notion_AceCamp_北美頭部模型廠商_70571074_20270101]]，[原文](https://www.acecamptech.com/article/detail/70571074)），與招股書顯示的研發導向方向一致。另一位疑似 Nscale 人士稱 Anthropic 簽有 Nscale 美國 Monarch（460MW）容量，並承接 Microsoft 退出的德州容量，該項目受 Nscale 資金缺口影響；原文對綁定哪一州站點敘述不一致（rumor，信心低至中；[[memo_Notion_AceCamp_流動性危機與Microsoft退出延誤全球GPU_70570839_20270101]]，[原文](https://www.acecamptech.com/article/detail/70570839)）。資料端，受訪者稱 Anthropic 約比 Google 早 2–3 個月開始自動掃描日誌、用模型修訓練資料，個人用戶資料保留做法較 OpenAI 激進、企業資料不用於訓練（rumor，信心低；[[memo_Notion_AceCamp_海外大模型與_AI_搜尋年末調研_70570992_20270101]]，[原文](https://www.acecamptech.com/article/detail/70570992)）。
 
 ## 供應鏈位置
 
@@ -215,11 +225,21 @@ flowchart LR
 > - **Broadcom TPU 出貨**：廣發估 2027 年 5 GW 以上、2028 年 10 GW 以上；國票只提 2027 年起新增約 3.5 GW。
 > - **4,516 億美元的意義**：中信寫成 2030 年底前須支付的金額；富邦寫成已簽約但尚未開始、預計 2030 年底前啟用的租賃（約 4,515 億）。
 > - **算力承諾總額**：招股書更新後為 9,009 億美元；較早的整理有約 5,870 億（2026 年 6 月底，租賃加最低採購）與約 7,800–8,100 億美元（逐項加總），時點與計入項目不同。
+> - **2027 年成長目標**：匿名專家稱內部基準為 2027 年 ARR 成長 4 倍、年底 4,000 億美元（外部預期 2,000–2,500 億美元，2028 年目標未定），並稱 2027 年智能無上限、2029 年末至 2030 年才趨平，瓶頸先在美國電力（2027 年約 80GW 上限）。此目標隱含 2026 年底約 1,000 億美元，高於下方 10 月底約 810–823 億美元的年化追蹤（rumor，信心低；[[memo_Notion_AceCamp_北美頭部模型廠商_70570928_20270101]]）。
 > - **SpaceXAI 延續期**：Evercore ISI 假設用到 2029 年；AceCamp 作者假設 2028 年起歸零。
 > - **營收年化**：第三方追蹤機構 TickerTrends 估 2026 年 10 月底約 823 億美元，國金引招股材料為約 810 億美元（[[memo_TickerTrends_Anthropic營收年化追蹤_截至20261030]]）。
 
 ## 來源
 
+- [[memo_Notion_AceCamp_北美頭部模型廠商_70570928_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_北美頭部模型廠商_70571074_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_Gemini_4_Neon顯著帶動Enterpr_70570684_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_Gemini與雲端業務調研_70571032_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_流動性危機與Microsoft退出延誤全球GPU_70570839_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_海外大模型與_AI_搜尋年末調研_70570992_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_中國頭部模型調研_70570713_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_AI算力租賃調研_70570991_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_AI_大模型調研_70570568_20270101]]（2027-01-01）
 - [[memo_閱讀筆記_BofA_前沿AI企業問卷_20261214]]（2026-12-14）
 - [[memo_閱讀筆記_GoldmanSachs_Anthropic首次覆蓋_20261214]]（2026-12-14）
 - [[memo_閱讀筆記_JPM_Anthropic首次覆蓋_20261214]]（2026-12-14）
@@ -306,8 +326,19 @@ flowchart LR
 - [[memo_Notion_AceCamp_OpenAI近30日20位專家分歧彙總_70570880_20261226]]（2026-12-26）
 - [[memo_Notion_AceCamp_PaloAlto平台化與PQC換機專家訪談_70570512_20261218]]（2026-12-18）
 
+- [[memo_Notion_AceCamp_ASIC調研_70571043_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_TPU調研_70571026_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_北美大模型調研_70570790_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_北美大模型調研_70571018_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_北美模型調研_70570712_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_北美頭部模型廠商調研_70571028_20270101]]（2027-01-01）
+
 ## 相關頁面
 
+- [[供應鏈_AI雲算力租賃與AIDC電力]]
+- [[技術_RSI遞迴自我改進]]
+- [[Nscale（未）]]
+- [[SNOW.US(snowflake)]]
 - [[3529_力旺（櫃）]]
 - [[2344_華邦電子（市）]]
 - [[分析_AI驅動資安支出2026]]

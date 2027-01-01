@@ -14,7 +14,7 @@ tags:
   - 供應鏈/AI伺服器PCB
   - 環節/AI晶片設計
   - 產業/AI伺服器
-updated: 2026-12-30
+updated: 2027-01-01
 aliases:
   - Broadcom
   - 博通
@@ -114,6 +114,15 @@ Google 刻意引進第二供應商，以降低成本。v8 世代由兩家分工�
 下一代 200T 的 Tomahawk 7 已設計定案，公司預計 2027 年底推出。
 
 現行 Tomahawk 6 的產能，J.P. Morgan 稱已售罄到 2027 年底；新加坡的自有載板廠正在放量，有助緩解供應限制（[[memo_閱讀筆記_JPM_博通財報前瞻_20261204]]，estimate，信心中）。
+
+**中國市場（匿名專家，estimate，信心低）：**
+
+- 頭部雲端業者的 102.4T 與單晶片 51.2T 交換晶片基本仍由博通供應，國產替代集中在 25.6T 以下與雙晶片拼接（[[memo_Notion_AceCamp_頭部CSP_70570564_20270101]]，[原文](https://www.acecamptech.com/article/detail/70570564)）。
+- Tomahawk 6 在 2026 年約 80–90% 出給北美雲端客戶，出中國極少（受台積電 3nm 產能與晶片管制限制）；2027 年中國 TH6 不會明顯起量，TH5 需求可能翻倍（[[memo_Notion_AceCamp_AI互聯及ASIC調研_70570703_20270101]]，[原文](https://www.acecamptech.com/article/detail/70570703)）。
+- 供中國的是功能調整版 TH6（限制政策出台前即存在），向阿里供完整版的時間未定；中國 2027 年主流仍是 800G、交換托盤停在 51.2T（[[memo_Notion_AceCamp_中國國產算力及超節點產業調研_70570695_20270101]]，[原文](https://www.acecamptech.com/article/detail/70570695)）。
+- 百度昆侖芯 M100 超節點採 TH5 的 SUE（Scale-up Ethernet）小批量出貨，燧原亦備援採 SUE；盛科 51.2T 延至 2027 年中才可能測完。TH5 在中國仍大批量出貨，但部分訂單無法準時交付；Meta 也採 SUE（[[memo_Notion_AceCamp_中國AI互聯市場調研_70570742_20270101]]，[原文](https://www.acecamptech.com/article/detail/70570742)）。
+
+另一位受訪者稱 TPU v9 大量採用 Scale-up Ethernet，櫃內互連由 OCS 轉向乙太網路，OpenAI 自研推理 ASIC 也大量採用，有利 Broadcom（70570703；與本庫對 TPU OCS／ICI 架構的既有描述需對照）。
 
 AMD Helios 是另一個意外收穫。AMD 的 SerDes 較弱，機櫃背板約 85% 的連線需要重整訊號，SemiAnalysis 估每櫃需要逾 550 顆 Broadcom 重定時器（retimer）。
 
@@ -226,10 +235,21 @@ JPMorgan 估 Broadcom 的 CoWoS（台積電先進封裝）用量由 2026 年 25 
 > - **TPU v9 是否仍有 Broadcom**：廣發列聯發科獨家；瑞穗稱 v9 會有兩個版本，Broadcom 版採台積電 CoWoS-L、聯發科版採 Intel EMIB-T（[[報告_Mizuho_ASIC路線圖_20261223]]）。
 > - **Merope 規格**：廣發稱 16 顆 N2P 運算核心、採 CoWoS-L；Aletheia 同為 16 顆，但稱採 Intel EMIB-T；JPMorgan 稱 8 顆 N2 運算晶粒，搭配堆疊 SRAM 與 CoWoS-L。
 > - **Anthropic 自有 ASIC**：富邦稱 2027 年中設計定案、2H28 量產；JPMorgan 則預期第一代沒有顯著量。兩者都未經公司證實。
+> - **Tomahawk 7 時點**：公司口徑為 2027 年底推出；匿名受訪者稱 2027 年 2 月推出、交期長價高（[[memo_Notion_AceCamp_中國AI互聯市場調研_70570742_20270101]]），可能是發表與出貨口徑之差。同一受訪者稱 TH6 已大批量出貨、為中國客戶首選，與另兩位「出中國極少／僅功能調整版」的說法不同。
 > - **代號混用**：中信報告把 Sunfish 標為 v8t、Zebrafish 標為 v8i，與廣發的路線圖相反；本頁採廣發版本。
 
 ## 來源
 
+- [[memo_Notion_AceCamp_頭部CSP_70570564_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_AI互聯及ASIC調研_70570703_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_中國國產算力及超節點產業調研_70570695_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_中國AI互聯市場調研_70570742_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_AI網路設備調研_70571047_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_AI超節點互聯調研_70570650_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_台系晶片巨頭ASIC業務爆發_70570754_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_AI_硬體_2026-2027_展望_70570840_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_AI伺服器調研_70570836_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_27年寒武紀天數交付挑戰和預期變動_70570775_20270101]]（2027-01-01）
 - [[memo_閱讀筆記_JPM_Anthropic首次覆蓋_20261214]]（2026-12-14）
 - [[memo_閱讀筆記_PEquityResearch_OpenAI採用TPU與ASIC轉移專家訪談_20261224]]（2026-12-24）
 - [[memo_閱讀筆記_Citi_Anthropic首次覆蓋_20261222]]（2026-12-22）
@@ -333,8 +353,16 @@ JPMorgan 估 Broadcom 的 CoWoS（台積電先進封裝）用量由 2026 年 25 
 
 - [[memo_Notion_AceCamp_OpenAI近30日20位專家分歧彙總_70570880_20261226]]（2026-12-26）
 
+- [[memo_Notion_AceCamp_ASIC調研_70571043_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_TPU調研_70571026_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_光模組產業調研_70570652_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_記憶體調研_70570786_20270101]]（2027-01-01）
+
 ## 相關頁面
 
+- [[供應鏈_中國AI超節點]]
+- [[技術_UALink與Scale-up互聯]]
+- [[688256.CN(cambricon)]]
 - [[分析_AgenticAI需求到供電與材料獲利的驗證_20260929]]
 - [[分析_2027加速器供電與ASIC價值移轉_20261001]]
 - [[技術_MPO]]

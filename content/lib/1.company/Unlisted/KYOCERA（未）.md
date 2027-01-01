@@ -68,3 +68,5 @@ image_status: "待補來源圖"
 ## 來源
 
 - [[research_simpletechtrend_CPO矽光子ECTC2026_20260629]]（KYOCERA ECTC 2026 兩篇研究，2026-06-29）
+
+- [[memo_Notion_AceCamp_ABF載板_供需、材料與漲價_70562119_日期待確認]]

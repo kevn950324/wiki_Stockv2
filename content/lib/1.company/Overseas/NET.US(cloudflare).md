@@ -10,7 +10,7 @@ tags:
   - 環節/基礎建設
   - 主題/SASE
   - 主題/AI基礎建設
-updated: 2026-12-29
+updated: 2027-01-01
 aliases:
   - Cloudflare
   - NET
@@ -71,6 +71,8 @@ Cloudflare 另推出 Cloudflare One Stack，用 AI 代理協助客戶把 Zscaler
 來源：[[memo_notion_20260908_LLM_Agent_邊緣AI_CDN]]、[[memo_notion_20260908_Kimi_智譜_AI_Infra]]、[[報告_Truist_MythosAndDaybreak_20260608]]。
 
 邊緣推論的商業需求還沒成形。可行場景是語意快取（問法不同、意思相同的問題共用答案）、簡單請求分流到小模型，以免每次都呼叫大模型。Akamai 走集中大型 GPU 叢集的重資產路線，Cloudflare 則隨需求線性擴充。面向 AI 代理的開發框架仍在預覽階段，團隊級正式使用估要半年到一年（9 月時點）。[[memo_notion_20260908_LLM_Agent_邊緣AI_CDN]]、[[memo_notion_20260908_Kimi_智譜_AI_Infra]]
+
+匿名專家稱 Cloudflare 與 Nebius 合作，把全球邊緣節點、AI Gateway 與安全功能打包給推論客戶，做就近探測與故障切換，短期營收貢獻有限（[[memo_Notion_AceCamp_北美AI_Cloud電力上線符合預期_70570773_20270101]]，中低）。
 
 **大型算力合約讓公司變重。** 兆豐整理，公司簽下 86 億美元的大型合約，須先投入 23 億美元資本支出，硬體驗收後才開始計算 84 個月付款承諾，並採照付不議（不用也要付）。風險由「產能閒置」轉為「單一客戶履約」：該客戶 2028 年估占營收約兩成。每 1 美元資本支出對應 3.4 美元合約收入，高於 Akamai 同類合約的 2.1 美元（[[報告_兆豐_2027資安產業展望_20261224]]，estimate）。
 
@@ -159,6 +161,7 @@ flowchart LR
 
 ## 來源
 
+- [[memo_Notion_AceCamp_北美AI_Cloud電力上線符合預期_70570773_20270101]]（匿名訪談，日期欄 2027-01-01；https://www.acecamptech.com/article/detail/70570773）
 - [[報告_兆豐_2027資安產業展望_20261224]]（2026-12-24）
 - [[報告_康和_矽智財PUF市場擴張_20261223]]（2026-12-23）
 - [[活動_統一投顧_資安產業PQC遷移_20261216]]（2026-12-16）
@@ -190,6 +193,7 @@ flowchart LR
 
 ## 相關頁面
 
+- [[NBIS.US(nebius)]]
 - [[Anthropic（未）]]
 - [[分析_AI商業化從交付到變現的五項檢查_20261118]]
 - [[8932_智通（櫃）]]

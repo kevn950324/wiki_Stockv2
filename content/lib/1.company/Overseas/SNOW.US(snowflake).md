@@ -9,7 +9,7 @@ tags:
   - 環節/雲端資料平台
   - 環節/AI資料治理
   - 產業/資料基礎設施
-updated: 2026-12-26
+updated: 2027-01-01
 aliases:
   - Snowflake
   - SNOW
@@ -21,6 +21,7 @@ related_companies:
   - "[[DDOG.US(datadog)]]"
   - "[[MSFT.US(microsoft)]]"
   - "[[OpenAI（未）]]"
+  - "[[Anthropic（未）]]"
 ---
 
 # SNOW.US(snowflake)
@@ -115,6 +116,7 @@ flowchart LR
 
 - **Databricks**（未上市）：最直接的對手，強項在資料工程與機器學習。
 - **雲端自家資料庫**：AWS Redshift、Google BigQuery。匿名專家稱 BigQuery 有壓力但尚無可量化的份額流失，也有客戶從 BigQuery 轉回 Snowflake。
+- **BigQuery 的增速與模型依賴**：匿名專家（疑似曾任職 BigQuery 相關團隊）稱北美 BigQuery 的數倉與儲存增速高於 Snowflake 相應部分（Snowflake 財報增速含資料庫、CoCo 等，口徑不同）；Snowflake 則在多雲中立與傳統數倉易用性占優，背後模型以 [[Anthropic（未）]] 的 Claude Opus 用最多，若客戶追求最強模型可能受益（[[memo_Notion_AceCamp_Claude和Gemini或加深折扣_70570952_20270101]]，[原文](https://www.acecamptech.com/article/detail/70570952)，2027-01-01，信心低至中）。
 - **Oracle、MongoDB**：在企業 AI 資料層與代理控制層的定位上重疊（本頁依各公司定位歸納）。
 
 本庫目前沒有對應企業軟體的供應鏈頁。相關技術見 [[技術_大模型推理經濟學]]。
@@ -127,6 +129,7 @@ flowchart LR
 | [[MSFT.US(microsoft)]] | 雲端平台 | Azure 為主要部署環境之一（專家說法） |
 | [[GOOGL.US(alphabet)]] | 雲端平台／競爭 | 部署在 Google Cloud 的客戶少；BigQuery 為競品 |
 | [[OpenAI（未）]] | 模型合作夥伴 | 合作規模 2 億美元 |
+| [[Anthropic（未）]] | 模型供應（專家說法） | Claude Opus 在 Snowflake 上用最多 |
 | [[ORCL.US(oracle)]] | 夥伴／競爭 | 資料雲進駐 OCI，資料平台又彼此競爭 |
 | [[MDB.US(mongodb)]] | 相鄰／競爭 | 同樣爭取企業 AI 資料層 |
 | [[DDOG.US(datadog)]] | 相鄰的資料平台 | 同為按用量收費，需求常同向；非已確認的供應關係 |
@@ -152,9 +155,11 @@ flowchart LR
 
 > [!warning] 資訊衝突（未裁定）
 > - **RPO 年增率**：同一份凱基報告內文寫 38%（RPO 92.1 億美元），表格寫 37%。
+> - **BigQuery 壓力**：9 月匿名專家稱 BigQuery 有壓力但無可量化份額流失；2027-01-01 另一專家稱 BigQuery 成長較快（[[memo_Notion_AceCamp_Claude和Gemini或加深折扣_70570952_20270101]]），兩者均未量化。
 
 ## 來源
 
+- [[memo_Notion_AceCamp_Claude和Gemini或加深折扣_70570952_20270101]]（2027-01-01）
 - [[活動_OracleORCL_國泰CallMemo_20261215]]（2026-12-15）
 - [[memo_Notion_AceCamp_Snowflake_CoCo使用到付費轉換_70567677_20260930]]（2026-09-30）
 - [[報告_凱基投顧_美國軟體產業_ORCL_SNOW_MDB_20260611]]（2026-06-11）

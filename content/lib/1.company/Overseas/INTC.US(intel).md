@@ -13,7 +13,7 @@ tags:
   - 環節/先進封裝服務
   - 產業/半導體
   - 產業/AI伺服器
-updated: 2026-12-30
+updated: 2027-01-01
 aliases:
   - Intel
   - 英特爾
@@ -79,6 +79,10 @@ Intel 是全球最大的 x86 CPU 廠，也是少數仍同時設計晶片、自�
 Panther Lake 與低成本的 Wildcat Lake 都用 18A。18A 產品占客戶端 CPU 營收由 1Q26 不到 5% 升到 3Q26 近三分之一。下一代 Nova Lake 涵蓋筆電與桌機，用來補足高階桌機的缺口。
 
 PC 市場正在去庫存。Intel 預期產業出貨 2026 年減約 12%、2027 年再減約 10%。這會讓 18A 稼動率暫時偏低，公司因此把俄勒岡部分 18A 產能改做伺服器用的 Intel 3。
+
+### 推論用 GPU
+
+匿名專家稱字節跳動測試 Intel B70，用於搜尋廣告推薦（低延遲、小模型可單卡部署），作為寒武紀產能不足的補充，不是用於 PD 分離（prefill 與 decode 分開部署）；採購份額與數量尚未確定（[[memo_Notion_AceCamp_27年寒武紀天數交付挑戰和預期變動_70570775_20270101]]，2027-01-01，estimate／低）。
 
 ### 客製化晶片（ASIC）
 
@@ -229,6 +233,9 @@ flowchart LR
 
 ## 來源
 
+- [[memo_Notion_AceCamp_27年寒武紀天數交付挑戰和預期變動_70570775_20270101]]（2027-01-01）[原文](https://www.acecamptech.com/article/detail/70570775)
+- [[memo_Notion_AceCamp_台系晶片巨頭ASIC業務爆發_70570754_20270101]]（2027-01-01）[原文](https://www.acecamptech.com/article/detail/70570754)
+- [[memo_Notion_AceCamp_ABF載板_供需、材料與漲價_70562119_日期待確認]]（原日期未標）[原文](https://www.acecamptech.com/article/detail/70562119)
 - [[memo_閱讀筆記_PEquityResearch_12月科技與AI會議彙整_20261209]]（2026-12-09）
 - [[報告_MorganStanley_MLCC與ABF_20261221]]（2026-12-21）
 - [[報告_JPM_台積電2330_CoWoS與先進封裝_20261218]]（2026-12-18）
@@ -321,6 +328,8 @@ flowchart LR
 - [[memo_Notion_AceCamp_MATCH法案與中國六條算力渠道_70570886_20261226]]（2026-12-26）
 - [[memo_Notion_AceCamp_美國晶片補貼與出口管制對中美AI影響_70570868_20261225]]（2026-12-25）
 
+- [[活動_由田3455_國泰CallMemo_20261230]]（2026-12-30）
+
 ## 相關頁面
 
 - [[分析_中國基礎模型_Token經濟與算力瓶頸_20260905]]
@@ -350,3 +359,4 @@ flowchart LR
 - [[分析_聯發科AI_ASIC]]
 - [[6770_力積電（市）]]
 - [[3529_力旺（櫃）]]
+- [[3455_由田（櫃）]]

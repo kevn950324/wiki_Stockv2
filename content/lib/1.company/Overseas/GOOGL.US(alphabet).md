@@ -14,7 +14,7 @@ tags:
   - 主題/Gemini
   - 主題/Waymo
   - 環節/雲端服務
-updated: 2026-12-30
+updated: 2027-01-01
 aliases:
   - Google
   - Alphabet
@@ -76,7 +76,7 @@ Alphabet 是 Google 的母公司，靠搜尋廣告賺錢，再把錢投入雲端
 
 **2. 用光路交換機（OCS）連接數千顆晶片。** OCS 像人工電話總機，直接把兩端的光纖接成專線，不經過電子交換晶片，所以省電、延遲低。缺點是不能逐一轉送資料包，流量要先排好。瑞穗稱 v8 靠它把約 9,600 顆晶片連成一個低延遲叢集（[[報告_Mizuho_ASIC路線圖_20261223]]，estimate）。TPU 叢集的通訊對象固定，剛好適合；GPU 叢集的任務變動大，導入就慢得多（[[memo_Notion_AceCamp_Google_OCS價值分配_70568710_20261102]]，產業文章）。
 
-**3. 流量入口難以複製。** 在搜尋與生成式 AI 網站的比較中，Google.com 仍占全球流量 85% 以上。Gemini App 使用者達 10 億人，可透過 Android、Chrome 與 Workspace 推送新功能。
+**3. 流量入口難以複製。** 在搜尋與生成式 AI 網站的比較中，Google.com 仍占全球流量 85% 以上。Gemini App 使用者達 10 億人，可透過 Android、Chrome 與 Workspace 推送新功能。代理產品也沿用同一批入口：匿名專家稱 Gemini Agent 依託 Gmail、日曆、地圖與 Android 分發，D30 留存約 37%（高於 Muse 的 28%），Google 預計 6–12 個月內在持久記憶技術上追平（[[memo_Notion_AceCamp_北美CSP調研_70570706_20270101]]，estimate／低）。
 
 **4. 軟體障礙正在降低。** 過去外部開發者習慣 NVIDIA 的 CUDA，TPU 難用。Google 現在支援原生 PyTorch，並和 vLLM、SGLang 等開源推論工具合作。Meta 已在生產環境部署 TPU v7，是轉換門檻下降的實例。
 
@@ -97,9 +97,17 @@ Alphabet 是 Google 的母公司，靠搜尋廣告賺錢，再把錢投入雲端
 
 *來源：[[報告_GFHK_博通AVGO_20261210]]、[[報告_凱基_聯發科2454_20261207]]、[[報告_亞東_2027Q1展望_ASIC與IP產業_20261222]]，皆為券商推估；Google 未公布供應商分工。另有 v8tx，與 v8t 同一顆晶片，改搭 AMD EPYC 主機以支援機密運算（[[research_產業合作技術發表_2026-11-10_2]]，官方）。*
 
+**超節點互聯改版（匿名專家，estimate／低）。** 因 v8 後訓練效率問題，Anthropic 在 2026 年 8–9 月要求改超節點架構，催生 V8 Max；超節點內部的 V8／V9 走乙太網上的 UALink（UALink over Ethernet，Marvell），對外仍走 OCS。Google 因定價與協定控制權談判破裂，否決 Broadcom 交換器加 SUE 的路線（[[memo_Notion_AceCamp_AI超節點互聯調研_70570650_20270101]]，rumor／低）。
+
+**V9 導入 CXL 共享記憶體，版本未定案。** 另一位匿名專家描述兩種方案：單晶片 HBM 由 v8 的 288GB 降到 256GB、不足部分調用遠端 CXL 記憶體；或外售版 Triggerfish 拿掉 HBM、取消 OCS 改用乙太網。他估 2028 年 TPU 總量 3,000–3,500 萬顆，其中搭載 HBM 的板卡約 2,000 萬顆（[[memo_Notion_AceCamp_AI_硬體_2026-2027_展望_70570840_20270101]]，estimate／低）。
+
 **出貨量正在快速上升。** J.P. Morgan 估 TPU 由 2026 年 460 萬顆增到 2027 年 910 萬顆、2028 年 1,130 萬顆。2027 年受封裝載板供應限制而小幅下修；2028 年則因 v9 放量較慢，由 v8 補上（[[報告_JPM_台積電2330_CoWoS與先進封裝_20261218]]，estimate）。
 
+匿名專家稱 Google 下調 2026 年出貨目標是供應限制、不是需求轉弱：Google 獨用的 CoWoS-S 產能不足（目標下修約 10%）；2MW 冷卻液分配裝置（CDU）漏液，使 v8t 需求減約 50 萬顆、v8i 減約 8 萬顆（[[memo_Notion_AceCamp_AI_硬體_2026-2027_展望_70570840_20270101]]，estimate／低）。另一位電源專家稱 2026 年以 v7 為主（約 6 萬多櫃、400 多萬卡），2027 年僅 v8 就超過 400 萬卡、對應約 150 萬顆電源，v8 放量順延（[[memo_Notion_AceCamp_AI_伺服器電源調研_70570549_20270101]]，estimate／低至中；櫃數、卡數與電源顆數的換算口徑不易對上）。
+
 **外銷是新的成長來源。** 主要客戶已超過 100 家，Oracle、OpenAI、Anthropic 與 Meta 都在 SemiAnalysis 的客戶名單上。銷售方式也由雲端租用，擴大到放進客戶自有資料中心，以及 2027 年起由 Oracle 雲端提供。Crux AI 也規劃在 2027 年部署 500MW。瑞穗預期 2027–2028 年外部部署量將超過 Google 自用，主要來自 Anthropic 與 OpenAI（[[報告_Mizuho_ASIC路線圖_20261223]]，estimate）。2026 年的系統收入仍小，既有合約多數在 2027 年認列。Google 要先買零件、建庫存，交付後才認列收入，所以會先消耗現金。
+
+**地端部署分兩類。** 匿名專家稱一類是把含水冷的 TPU 整櫃放進客戶機房做訓練與推論；另一類是完全隔離的 GDC Air-gapped（Vertex AI 加 Gemini／Gemma，不含 TPU，模型只支援到 Gemini 3.8）。地端 TPU 是賣方市場，出貨量由產能決定，2027 年投入量約為 2026 年的 1 點幾倍（受訪者認為偏保守）；歐洲與北美需求最大、達數萬卡級（[[memo_Notion_AceCamp_Gemini和TPU私有部署仍處賣方市場_70571065_20270101]]，estimate／低至中）。同一受訪者稱，因美國出口管制（BIS）風險無法交給原客戶的 Super Pod 產能，已轉給一家印度能源公司（rumor／低）。
 
 **單價遠低於 GPU，但每一代都在漲。** 亞東整理的單價為 v8t 約 4,500–4,900 美元、v9 約 13,000 美元；NVIDIA Rubin 約 55,000 美元。兩者口徑不同，ASIC 的報價多不含雲端業者自購的 HBM。
 
@@ -113,15 +121,32 @@ Axion 是 Google 以 Arm 架構設計的伺服器 CPU，由創意電子承接後
 
 自研晶片並沒有取代 NVIDIA。Google Cloud 的 A5X 服務採用 Vera Rubin NVL72 機櫃，並規劃最多擴充到 96 萬顆 Rubin GPU，因為許多雲端客戶仍指定使用 GPU（[[research_產業合作技術發表_2026-10-22]]）。
 
+**Gemini Enterprise 與代管第三方模型。** 匿名專家稱 Gemini 4 Neon（11 月 17 日發布）後一週，Gemini Enterprise 亞太客戶翻倍（含模型蒸餾帶來的影響，Google 已封部分帳號），按席位與按 token 付費的客戶約各半。公司推行模型中立（Gemini、Claude、GPT 皆可路由），用 FSP 折扣引導，Gemini 折扣最大（[[memo_Notion_AceCamp_Gemini_4_Neon顯著帶動Enterpr_70570684_20270101]]，estimate／中低）。Claude 在 GCP／Gemini Enterprise 上 11–12 月平均折扣約三成、預期再加深（[[memo_Notion_AceCamp_Claude和Gemini或加深折扣_70570952_20270101]]，低至中）。另一受訪者稱 GCP 代管分銷 Anthropic 的 token 抽成約 10%，雲端部門因此有動機開放第三方模型，和 DeepMind 推 Gemini 的目標有拉扯（[[memo_Notion_AceCamp_Gemini與雲端業務調研_70571032_20270101]]，estimate／低至中）。模型 API 年化收入的專家題目口徑約 300 億美元（僅 API、不含 Gemini Enterprise，受訪者稱是否穩健不清楚）；OpenRouter 支出占比中 Claude Opus 5.5 約二成以上、Gemini 中杯模型 10–15%（[[memo_Notion_AceCamp_海外大模型與_AI_搜尋年末調研_70570992_20270101]]，信心低）。
+
+**客群結構。** 同一受訪者估量化金融客戶（年消耗常逾 10 億美元）年增約 100%；年採購 1–10 億美元的大型傳統企業可望 5–8 年維持 30–40% 成長；0.5–1 億美元級的製造業滲透有限；小客戶增速快，GCP 在 2025–2026 年靠調整組織、返點與自動階梯折扣爭取。他估 2027 年 AI 安全（安全服務、API、現場實施）約占模型收入 25–35%（[[memo_Notion_AceCamp_Gemini與雲端業務調研_70571032_20270101]]，estimate／低）。
+
+**BigQuery 轉為代理的資料底座。** 9 月推出 Fluid Scaling（擴展單位由 50 slot 降到 1 slot、按秒計費），部分客戶節省 28–37%、壓低營收；公司推單價高約四成的 Enterprise Plus（每 slot 小時 0.10 美元對 0.06 美元）彌補，滲透率仍低。增量主要來自內嵌 Gemini 的 AI 函數（用量年增約 30 倍）與非結構化資料處理（約 25 倍），代理經 MCP server 發起的查詢增約 20 倍。風險是客戶偏好 Iceberg 開放格式、不願用原生儲存，且 BigQuery 增速依賴 Gemini 能否保持前沿（[[memo_Notion_AceCamp_Claude和Gemini或加深折扣_70570952_20270101]]，匿名專家，estimate／中低）。
+
 ### 搜尋廣告：用得更多，但單次賺得較少
 
 3Q26 搜尋查詢成長率是近五年最高，營收年增率卻由前一季約 17% 降到 12%。公司說明匯率是最大因素，另一個原因是 AI Mode（對話式搜尋）的變現效率較低。
 
 一份前線訪談解釋了機制：使用者直接從 AI 答案得到結果，點擊廣告的次數減少；AI 摘要出現時附廣告的比率平均只有 3–4%，傳統搜尋在高價值行業可達 80–90%（[[memo_Notion_AceCamp_Google_AI搜尋廣告與歸因_70569349_20261118]]，單一訪談）。公司正把 AI Mode 廣告擴到美國以外，並認為代理功能最終可增加訂閱與支付收入。
 
+年底的匿名訪談補充：AI Overviews 的廣告覆蓋已高，AI Mode 受算力補貼限制還沒大推，查詢量成長略高於正常年（[[memo_Notion_AceCamp_北美模型調研_70570712_20270101]]，estimate／低）；4Q26 查詢量增逾 4%、11 月中後略快，但 AI Mode 的變現難達傳統搜尋。約 6 月清理廣告主後，Temu、SHEIN 的廣告大減，2027 年廣告收入有壓力（[[memo_Notion_AceCamp_海外大模型與_AI_搜尋年末調研_70570992_20270101]]，estimate／中低）。另一受訪者稱 AI Mode 沒有激進變現，使 2026 年搜尋收入未達內部目標（[[memo_Notion_AceCamp_Gemini與雲端業務調研_70571032_20270101]]，低）。
+
 ### Gemini 與 Waymo
 
 **Gemini 的流量擴張比技術排名更亮眼。** 它在生成式 AI 網站的流量份額一年內由 9% 升到 28%（2026 年 7 月，[[報告_BNP_Google_2Q26Preview_20260709]]）。模型能力則看評測而定：Gemini 4 Carbon 在 Artificial Analysis 指數得 59 分，與 Claude Opus 5.5、GPT-6 Astra 相當；在 SemiAnalysis 的測試中只排第五，明顯落後 OpenAI 與 Anthropic 的最新模型。
+
+**模型研發與算力分配（以下皆匿名專家說法，estimate／中低或更低）：**
+
+- **訓練規模**：預訓練 teacher model 叢集約 21 萬張 TPU；C 端應用算力由 2026 年上半年的約 120–130 萬片降到約 90 萬片，2027 年上半年仍有缺口（[[memo_Notion_AceCamp_北美大模型調研_70570790_20270101]]，低）。2027 年訓練算力需求為 2026 年的數倍，晶片分配已大致完成（[[memo_Notion_AceCamp_北美頭部模型廠商_70571074_20270101]]）。
+- **並行預訓練與自我改進**：Gemini 3 時期約 6 條獨立預訓練 pipeline，現為 17 條（11 條 Transformer、6 條 Loop Transformer），同步訓練十幾個模型。訓練端用員工的長任務紀錄自動分析找錯、合成變異資料，隔天回流預訓練，再由另一模型的代理流程每數百 batch 重評能力、調整資料配方；4Q26 起大幅削減外包資料採購與標註，近三個月外部面試名額大減。受訪者之一稱 Loop Transformer 尚未用於現役模型、下一代才可能採用（[[memo_Notion_AceCamp_海外大模型與_AI_搜尋年末調研_70570992_20270101]]、[[memo_Notion_AceCamp_北美頭部模型廠商_70571074_20270101]]）。
+- **發布節奏**：受線上算力限制，取代 Carbon（大尺寸）與 Neon（中尺寸）的兩款新模型已研發完成但延後，預計先發新版中杯、再發大杯。專家稱內部評測新版中杯的 AA 分數高於 GPT Astra 6.3、同任務 token 費用約三分之一；另有領先約 20 分的超大教師模型不對外發布（rumor／低）。
+- **收入結構**：Google 模型收入 60% 以上仍來自 Flash／Lite（語音、單據與影片審核），Neon 成長快但非主流（[[memo_Notion_AceCamp_北美頭部模型廠商_70571074_20270101]]）。2027 年路線偏重後訓練、人類回饋與評測資料集（內部稱 AI Pill）（[[memo_Notion_AceCamp_Gemini_4_Neon顯著帶動Enterpr_70570684_20270101]]）。
+- **內部使用**：2026 年 Q2–Q3 內部開發者大量使用 Claude，Q4 推出 Neon／Carbon 後 Gemini 內部用量回升（[[memo_Notion_AceCamp_Gemini與雲端業務調研_70571032_20270101]]）。
+- **代理產品**：Minis（Agent Teams）尚未全面開放企業客戶，最大障礙是 Anti-Gravity 與 Gemini 兩個入口的資料不互通，12 月初戰略會議上 Pichai 把統一入口列為 2027 年重點；框架也支援 Claude 等第三方模型（[[memo_Notion_AceCamp_Gemini與雲端業務調研_70571032_20270101]]）。消費端代理策略保守：Gemini Task（原 Spark）安全護欄較嚴，表明 AI 身分使部分網站擋下存取，在 Google 生態內成功率較高；Google One 約 2 億用戶。另稱 Google 正與 Anthropic 推進個人理財代理、整合在 Chrome 側欄（[[memo_Notion_AceCamp_北美大模型調研_70570790_20270101]]、[[memo_Notion_AceCamp_海外大模型與_AI_搜尋年末調研_70570992_20270101]]，低）。
 
 **Waymo 是商業化最快的自駕計程車之一**，每週乘車次數在 2025 年底約 45 萬趟。公司表示目前優先擴大營運規模，沒有分拆計畫。
 
@@ -158,7 +183,7 @@ flowchart LR
 
 **代價是現金流轉負。** 自由現金流已連兩季流出，3Q26 為 91 億美元。公司 2026 年宣布 850 億美元股權籌資，其中 447.5 億已完成，另 400 億採市價分批發行、預計 3Q26 起進行（[[報告_BofA_Google_2Q26Preview_20260716]]），並持續發債；國金指出股票回購也已暫停。資金面仍比多數同業寬裕，3Q26 底現金與有價證券有 2,651 億美元。
 
-**電力靠長約自備。** AEP 將在懷俄明州附近投資約 40 億美元興建 702MW 燃料電池電廠，並與 Google 簽訂 20 年購電協議（[[報告_永豐_BloomEnergy3Q26財報_20261023]]）。
+**電力靠長約自備。** AEP 將在懷俄明州附近投資約 40 億美元興建 702MW 燃料電池電廠，並與 Google 簽訂 20 年購電協議（[[報告_永豐_BloomEnergy3Q26財報_20261023]]）。匿名專家稱缺口仍大：2027 年資料中心規劃需約 25GW，實際只能取得 11–12GW，Google 正與 Meta 討論聯合開發電廠（[[memo_Notion_AceCamp_AI_硬體_2026-2027_展望_70570840_20270101]]，rumor／低）。
 
 ## 供應鏈位置
 
@@ -173,6 +198,8 @@ flowchart LR
 **散熱與電源隨功耗上升。** UBS 估每櫃功耗由 v5e 的 28kW 升到 v9 的 200kW。2026 年 v7 水冷板份額估為古河 63%、奇鋐 23%、Boyd 15%，v8 時奇鋐可能升到 35%（[[memo_Notion_AceCamp_TPU液冷份額與效能口徑_70568564_20261028]]，匿名訪談）。
 
 **光通訊：OCS 需求直接由 TPU 出貨決定。** 每台 OCS 對應約 100–200 顆 TPU，據此推估 2026 年需求約 1.5–2.5 萬台。整機供應商以 Lumentum 與 Coherent 為主，液晶路線是 Google 自製微鏡方案之外的第二來源。能做的廠很多，但核心網路不能失效，資格門檻才是障礙。
+
+匿名專家稱 Google 正把 OCS 整機自製大幅轉向外購：2027 年總需求 3 萬多至 3.6 萬台（2026 年約 1.7–2 萬台），自製降到約 1 萬台、外購約 2.6 萬台，主因是外購方案插入損耗低於 1.5dB，優於自製的 1.7–1.8dB。訓練用 3D Torus 拓撲（例：16 個 Pod、近 14 萬卡配 1,024 台 OCS），推論用 Butterfly 拓撲，1,152 卡只配約 5 台 300／320 埠 OCS；Anthropic 等外部客戶的推論多改用乙太網交換器（[[memo_Notion_AceCamp_OCS_追蹤－2027_年_Google、NV__70570682_20270101]]，estimate／低）。
 
 **測試端**：京元電承接 TPU 與 Axion 測試，2026 年第四季起放量。創意、矽格與致茂的角色見下表。
 
@@ -249,9 +276,31 @@ flowchart LR
 > - **2027 年資本支出**：國泰一則快訊稱公司預告突破 3,000 億美元，但同機構的法說紀錄只寫「顯著增加」，應以後者為準。
 > - **Anthropic 承諾金額**：Morgan Stanley 為 1,213 億美元；FOMOSoc 解讀上市文件為至少約 1,145 億美元。
 > - **2027 年 TPU 分項**：匿名專家估 8t 60 萬、8tx 80–90 萬、8i Max 350 萬、8i 230 萬顆，合計約 720–730 萬顆，低於券商的 790–910 萬顆（[[memo_Notion_AceCamp_北美算力調研_微軟採購與TPU出貨及ScaleUp互連_70570456_20261221]]，低中）。同一份訪談稱 Marvell 為 8tx 提供 I/O 與 SerDes 晶片。
+> - **2027 年 OCS 需求**：PEquity 2026-12-11 訪談稱逾 5 萬台（見 [[技術_光互連]] 另記 4–5 萬台）；12 月底另一份匿名訪談稱 3–3.6 萬台（[[memo_Notion_AceCamp_OCS_追蹤－2027_年_Google、NV__70570682_20270101]]，低），明顯偏低。
+> - **外售版 TPU 是否保留 HBM 與 OCS**：一份匿名訪談稱 V9 外售版 Triggerfish 方案之一是去 HBM、去 OCS 改乙太網，但版本未定案（[[memo_Notion_AceCamp_AI_硬體_2026-2027_展望_70570840_20270101]]）；另一份稱 Google 2026–2027 年 OCS 總需求未縮減（[[memo_Notion_AceCamp_OCS_追蹤－2027_年_Google、NV__70570682_20270101]]）。
+> - **Google 持有 Anthropic 股份**：既有媒體口徑約 14%；一份匿名訪談稱約 20%（[[memo_Notion_AceCamp_Gemini與雲端業務調研_70571032_20270101]]，低）。
 
 ## 來源
 
+以下 AceCamp 匿名專家訪談均為 Notion 儲存本，日期欄 2027-01-01，原訪談日未確認：
+
+- [[memo_Notion_AceCamp_北美CSP調研_70570706_20270101]]（https://www.acecamptech.com/article/detail/70570706）
+- [[memo_Notion_AceCamp_Gemini_4_Neon顯著帶動Enterpr_70570684_20270101]]（https://www.acecamptech.com/article/detail/70570684）
+- [[memo_Notion_AceCamp_北美模型調研_70570712_20270101]]（https://www.acecamptech.com/article/detail/70570712）
+- [[memo_Notion_AceCamp_北美大模型調研_70570790_20270101]]（https://www.acecamptech.com/article/detail/70570790）
+- [[memo_Notion_AceCamp_海外大模型與_AI_搜尋年末調研_70570992_20270101]]（https://www.acecamptech.com/article/detail/70570992）
+- [[memo_Notion_AceCamp_Gemini與雲端業務調研_70571032_20270101]]（https://www.acecamptech.com/article/detail/70571032）
+- [[memo_Notion_AceCamp_北美頭部模型廠商_70571074_20270101]]（https://www.acecamptech.com/article/detail/70571074）
+- [[memo_Notion_AceCamp_AI超節點互聯調研_70570650_20270101]]（https://www.acecamptech.com/article/detail/70570650）
+- [[memo_Notion_AceCamp_OCS_追蹤－2027_年_Google、NV__70570682_20270101]]（https://www.acecamptech.com/article/detail/70570682）
+- [[memo_Notion_AceCamp_AI_硬體_2026-2027_展望_70570840_20270101]]（https://www.acecamptech.com/article/detail/70570840）
+- [[memo_Notion_AceCamp_Claude和Gemini或加深折扣_70570952_20270101]]（https://www.acecamptech.com/article/detail/70570952）
+- [[memo_Notion_AceCamp_Gemini和TPU私有部署仍處賣方市場_70571065_20270101]]（https://www.acecamptech.com/article/detail/70571065）
+- [[memo_Notion_AceCamp_AI_伺服器電源調研_70570549_20270101]]（https://www.acecamptech.com/article/detail/70570549）
+- [[memo_Notion_AceCamp_OCS調研_70571083_20270101]]（https://www.acecamptech.com/article/detail/70571083）
+- [[memo_Notion_AceCamp_光模組產業調研_70570652_20270101]]（https://www.acecamptech.com/article/detail/70570652）
+- [[memo_Notion_AceCamp_光通訊產業調研_70570919_20270101]]（https://www.acecamptech.com/article/detail/70570919）
+- [[memo_Notion_AceCamp_北美具身智慧調研_70570844_20270101]]（https://www.acecamptech.com/article/detail/70570844）
 - [[memo_閱讀筆記_BMO_網路產業週報_20261211]]（2026-12-11）
 - [[memo_閱讀筆記_MorganStanley_AI實驗室算力分配_20261217]]（2026-12-17）
 - [[memo_閱讀筆記_Nomura_亞洲AI半導體與伺服器_20261201]]（2026-12-01）
@@ -419,8 +468,21 @@ flowchart LR
 
 - [[memo_Notion_AceCamp_CP與FT測試差異及AI晶片測試成本_70570894_20261227]]（2026-12-27）
 
+- [[memo_Notion_AceCamp_ABF載板_供需、材料與漲價_70562119_日期待確認]]
+- [[memo_Notion_AceCamp_ABF需求_晶片尺寸與薄膜用量_70561203_日期待確認]]
+- [[memo_Notion_AceCamp_AI互聯及ASIC調研_70570703_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_ASIC調研_70571043_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_Muse_調研_70571069_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_TPU調研_70571026_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_台系晶片巨頭ASIC業務爆發_70570754_20270101]]（2027-01-01）
+- [[memo_Notion_AceCamp_記憶體調研_70570786_20270101]]（2027-01-01）
+
 ## 相關頁面
 
+- [[技術_RSI遞迴自我改進]]
+- [[2301_光寶科（市）]]
+- [[2345_智邦（市）]]
+- [[索爾思光電（未）]]
 - [[300308.CN(innolight)]]
 - [[3037_欣興（市）]]
 - [[5274_信驊（櫃）]]

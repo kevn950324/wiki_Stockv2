@@ -10,7 +10,7 @@ tags:
   - 產業/半導體
   - 產業/資安
   - 技術/PQC
-updated: 2026-12-09
+updated: 2027-01-01
 aliases:
   - Lattice
   - Lattice Semiconductor
@@ -31,6 +31,7 @@ Lattice Semiconductor 是低功耗、中小型 FPGA 供應商，產品用在伺�
 
 - **低功耗 FPGA**：GFHK 稱其為領先的低功耗 FPGA 供應商，適合伺服器板上控制與安全功能（thesis，中）。
 - **可重組安全**：FPGA 不需重新設計晶片就能更新密碼演算法，對工業、航太、國防與關鍵基礎設施等長生命週期產品特別有價值（GFHK，2026-12-07）。
+- **網通設備的硬體級 PQC**：匿名專家稱思科的硬體級 PQC 加密晶片主要用 Lattice FPGA（單顆約 100 美元）；軍方與政府敏感部門自 1 月 1 日招標起強制採硬體級 PQC（年份與法規依據原文未載明，需查證；estimate，2027-01-01，信心低；[[memo_Notion_AceCamp_AI網路設備調研_70571047_20270101]]，[原文](https://www.acecamptech.com/article/detail/70571047)）。
 - **伺服器生態**：與信驊合作開發 FPGA 整合 SoC，進入 BMC／周邊控制路徑（[[活動_信驊法說_20260601]]，2026-06-01）。
 
 ## 產品與應用
@@ -81,11 +82,12 @@ flowchart LR
 | [[SILC.US(silicom)]] | PQC 同題材 | GFHK 同列加密加速受惠 |
 
 > [!warning] 風險與注意事項
-> - PQC 受惠目前只有 GFHK 一份券商點名，公司未揭露 PQC 相關營收，屬 thesis。
+> - PQC 受惠來自 GFHK 一份券商點名與一則匿名專家訪談，公司未揭露 PQC 相關營收，屬 thesis。
 > - 本頁尚無財務數據；FPGA 市場面對 AMD（Xilinx）、Intel（Altera）、Microchip 等競爭。
 
 ## 來源
 
+- [[memo_Notion_AceCamp_AI網路設備調研_70571047_20270101]] — AceCamp 匿名專家，2027-01-01；思科硬體級 PQC 採用 Lattice FPGA。
 - [[報告_GFHK_資安產業_20261208]] — 廣發證券（香港），2026-12-07；低功耗 FPGA 受惠 PQC 可重組安全與信任根需求。
 - [[活動_信驊法說_20260601]] — 信驊法說，2026-06-01；與 Lattice 合作 FPGA 整合 SoC。
 

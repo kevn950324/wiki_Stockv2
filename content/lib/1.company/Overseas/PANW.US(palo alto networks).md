@@ -261,6 +261,7 @@ flowchart LR
 
 ## 相關頁面
 
+- [[OpenAI（未）]]
 - [[分析_AI商業化從交付到變現的五項檢查_20261118]]
 - [[分析_RBRK_Rubrik]]
 - [[分析_Check Point_GTM轉型與AI資安2026]]
